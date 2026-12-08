@@ -1,0 +1,22 @@
+module
+
+public import TuranUniversality.Density.PinnedSamplingAvoidance
+public import TuranUniversality.Density.WeightedHomWeightDistance
+
+/-! Integration and axiom inventory for the independent V5 continuation.
+This file does not assert that the unavailable stage2 V5 entry point builds.
+-/
+
+#print axioms TuranUniversality.Density.weightedMean_eval
+#print axioms TuranUniversality.Density.sampleHitCost_nonneg
+#print axioms TuranUniversality.Density.one_le_sampleHitCost_of_mem
+#print axioms TuranUniversality.Density.weightedMean_sampleHitCost
+#print axioms TuranUniversality.RGraph.one_le_pinnedFailureCost_of_mem
+#print axioms TuranUniversality.RGraph.exists_hom_avoiding_pinned_edges_and_vertices
+#print axioms TuranUniversality.RGraph.exists_hom_avoiding_pinned_difference_and_vertices
+#print axioms TuranUniversality.RGraph.exists_embedding_avoiding_pinned_difference_and_vertices
+#print axioms TuranUniversality.RGraph.exists_hom_avoiding_pinned_difference_and_vertices_uniform
+#print axioms TuranUniversality.RGraph.IsHom.update_of_avoiding_difference
+#print axioms TuranUniversality.Density.productWeight_l1_le
+#print axioms TuranUniversality.Density.weightedMean_weights_abs_sub_le
+#print axioms TuranUniversality.RGraph.weightedHomDensity_weights_abs_sub_le
