@@ -1,6 +1,8 @@
 module
 
 public import TuranUniversality.Weighted.Baseline
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
+public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-! # Finite elementary symmetric sums and root variance
 
