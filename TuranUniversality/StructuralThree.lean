@@ -12,6 +12,15 @@ public import TuranUniversality.StructuralThree.MacroAlgebraicity
 public import TuranUniversality.StructuralThree.MacroEffectiveApproximation
 public import TuranUniversality.StructuralThree.PhysicalAmbiguityRemoval
 public import TuranUniversality.StructuralThree.AmbiguousExtremalStructure
+public import TuranUniversality.StructuralThree.ProtectedRandomReduction
+public import TuranUniversality.StructuralThree.RootedRandomReduction
+public import TuranUniversality.StructuralThree.ReductionCertificateTransfer
+public import TuranUniversality.StructuralThree.RandomReductionConvergence
+public import TuranUniversality.StructuralThree.ActiveFirstRigidity
+public import TuranUniversality.StructuralThree.ActiveFirstReduction
+public import TuranUniversality.StructuralThree.ActiveFirstCompletion
+public import TuranUniversality.StructuralThree.ProtectedActiveRigidity
+public import TuranUniversality.StructuralThree.InnerEndpoints
 
 /-! Verified finite codes, actual declared/ambiguous graph scores, root
 averaging, explicit fine localization, the unique positive macro maximizer,
@@ -19,5 +28,9 @@ its actual second-derivative bound, quantitative macro stability, algebraicity,
 executable rational approximations with prescribed dyadic error, actual
 ambiguity deletion with logarithmic gain for both inner support branches,
 global mass deficits, and the physical equality structure in the V5
-three-uniform base. The concrete causal family and final structural
+three-uniform base. Finite random endpoint selection and uncovered-pair
+merging now retain the actual normalized inner graph, preserve outer-score
+and category expectations, and transfer linear and cubic deficits. Active-first
+merging has an exact third-moment gain. The concrete guarded grammar, its
+legality under these operations, the limiting passage, and the final structural
 classification remain separate obligations. -/
