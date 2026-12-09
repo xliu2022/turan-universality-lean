@@ -1,5 +1,7 @@
 # Structural suspension: a finite replacement-frame lemma
 
+> 历史阶段记录：后续已完成 Theorem 9.1 四项结论的 Lean 证明。最新状态及验证范围见 [结构悬挂总报告](v5-structural-suspension-2026-12-09.md)。下文的“待完成”仅描述当时状态。
+
 This is a proof and implementation note for V5 `lem:ss-replacement`, not a
 claim that the Lean formalization below already exists. The manuscript being
 checked is

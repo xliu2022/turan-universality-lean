@@ -13,6 +13,10 @@ manuscript dated 8 November 2026. The source is included in
 
 中文使用说明：[README.zh-CN.md](README.zh-CN.md).
 
+## V5 continuation
+
+This branch additionally proves all four conclusions of V5 structural suspension (Theorem 9.1), through `TuranUniversality.StructuralSuspension.structural_suspension`. See the [current proof and verification report](docs/v5-structural-suspension-2026-12-09.md). The strengthened V5 Theorem 1.3 still needs its new three-uniform structural base. The existing registry/comparator entry and results below remain the V4 statements.
+
 ## Results
 
 | Paper result | Formal theorem in `Solution.lean` | Mathematical content |

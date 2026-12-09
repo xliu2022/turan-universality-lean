@@ -1,5 +1,7 @@
 # Canonical suspension：完整 profile 误差界与 canonical 层分类
 
+> 历史阶段记录：后续已完成 Theorem 9.1 四项结论的 Lean 证明。最新状态及验证范围见 [结构悬挂总报告](v5-structural-suspension-2026-12-09.md)。下文的“待完成”仅描述当时状态。
+
 ## 状态与范围
 
 这是 2026-12-09（Asia/Shanghai）的续作证明设计。stage2 源码归档当前尚未恢复；下文关于 stage2

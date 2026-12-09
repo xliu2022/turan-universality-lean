@@ -1,0 +1,22 @@
+{
+  "modules": 53,
+  "theorems": 370,
+  "declarations": 447,
+  "kernel_build": "passed",
+  "axiom_audit": "passed",
+  "source_policy": "passed",
+  "new_module_warnings": 0,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiom_free_declarations": 9,
+  "legacy_challenge_statement_placeholders": 3,
+  "new_proof_holes": 0,
+  "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "manuscript_sha256": "9a6245512416551ffdd1897fce782cb6bf7d52aaab1ba83e26d21bf79f41e291",
+  "theorem_1_4": "excluded",
+  "palomar_comparator": "not_run",
+  "new_primrec_compiler": "not_claimed"
+}

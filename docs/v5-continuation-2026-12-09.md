@@ -1,5 +1,7 @@
 # V5 形式化续作：replacement sampling 与 profile 权重扰动
 
+> 历史阶段记录：后续已完成 Theorem 9.1 四项结论的 Lean 证明。最新状态及验证范围见 [结构悬挂总报告](v5-structural-suspension-2026-12-09.md)。下文的“待完成”仅描述当时状态。
+
 日期：2026-12-09（Asia/Shanghai）
 
 ## 1. 本轮完成情况
