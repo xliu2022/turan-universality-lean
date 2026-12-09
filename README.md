@@ -17,7 +17,9 @@ manuscript dated 8 November 2026. The source is included in
 
 This branch additionally proves all four conclusions of V5 structural suspension (Theorem 9.1), through `TuranUniversality.StructuralSuspension.structural_suspension`. See the [suspension proof and verification report](docs/v5-structural-suspension-2026-12-09.md).
 
-The three-uniform development now proves the actual matching/time-star link identities, the normalized raw-score identity with actual missing-edge loss, root averaging for the actual finite graph, and the first coarse localization bound under an explicit inner Lagrangian gap. See the [physical-score progress and verification report](docs/v5-physical-score-2026-12-09.md). The strengthened V5 Theorem 1.3 remains incomplete: the concrete causal grammar, fine localization, and final structural classification still need to be connected. Theorem 1.4 is excluded. The existing registry/comparator entry and results below remain the V4 statements.
+The three-uniform development proves the actual matching/time-star link identities, the normalized raw-score identity with actual missing-edge loss, and root averaging for the actual finite graph. See the [physical-score progress report](docs/v5-physical-score-2026-12-09.md). It now also proves the actual graph score with ambiguous vertices, fine localization with explicit constants and thresholds, and positivity of every root/type coordinate of every macro maximizer. See the [fine-localization and positivity report](docs/v5-fine-localization-2026-12-09.md).
+
+The strengthened V5 Theorem 1.3 remains incomplete: uniqueness and algebraicity of the macro maximizer, the concrete causal grammar, the uniform inner gap from the target forbidden family, and the final structural classification still need proofs. The current fine-localization theorem explicitly takes finite code data and the actual inner graph's Lagrangian gap as inputs. Theorem 1.4 is excluded. The existing registry/comparator entry and results below remain the V4 statements.
 
 ## Results
 

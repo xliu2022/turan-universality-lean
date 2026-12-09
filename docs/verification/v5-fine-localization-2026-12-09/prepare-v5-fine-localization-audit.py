@@ -1,0 +1,732 @@
+#!/usr/bin/env python3
+"""Generate and verify the full StructuralThree #print-axioms inventory.
+
+The lexer follows scripts/check-lean-sources.py: comments (including nested
+ones), strings, raw strings, and quoted identifiers cannot impersonate Lean
+commands. Quoted identifiers are retained separately when reading real names.
+Namespace and section scopes are distinct; private declarations are excluded.
+This is a source inventory, not a substitute for Lean elaboration or its kernel.
+Unrecognized declaration placement fails closed instead of dropping a name.
+
+Commands (all paths have useful defaults relative to this script):
+  python3 prepare-v5-fine-localization-audit.py selftest
+  python3 prepare-v5-fine-localization-audit.py generate
+  python3 prepare-v5-fine-localization-audit.py check --log LOG
+
+Only generate writes the Lean driver and expected inventory. Check verifies
+exact log coverage, no duplicated records, standard axioms only, the fixed
+259-name baseline, and unchanged source/driver hashes. It optionally writes a
+machine-readable result using --result. No command invokes Lean or lake.
+"""
+
+from __future__ import annotations
+
+import argparse
+from collections import Counter
+from dataclasses import dataclass
+import hashlib
+import json
+from pathlib import Path
+import re
+import sys
+
+
+RUNTIME = Path(__file__).resolve().parent
+DEFAULT_REPO = RUNTIME.parent / "recovery-v4-baseline"
+SOURCE_SUBDIR = Path("TuranUniversality/StructuralThree")
+ALLOWED_AXIOMS = frozenset({"propext", "Classical.choice", "Quot.sound"})
+DECLARATION_KINDS = frozenset({"theorem", "lemma", "def", "abbrev", "structure", "inductive"})
+BASELINE_COUNT = 259
+BASELINE_DRIVER_SHA256 = "49578bb60603dc6e1404732b226c41c8fe3a91ceab6d2bdec9cb920a7ba0f8ef"
+BASELINE_NAMES = (
+    'TuranUniversality.StructuralThree.CoarseEnvelope.pairLink_bound',
+    'TuranUniversality.StructuralThree.CoarseEnvelope.code_sum_bound',
+    'TuranUniversality.StructuralThree.CoarseEnvelope.one_root_sum_bound',
+    'TuranUniversality.StructuralThree.CoarseEnvelope.typedModel_bound',
+    'TuranUniversality.StructuralThree.CoarseEnvelope.cubic_expansion',
+    'TuranUniversality.StructuralThree.CoarseEnvelope.expanded_le_relaxed',
+    'TuranUniversality.StructuralThree.CoarseEnvelope.typedModel_expanded_bound',
+    'TuranUniversality.StructuralThree.CoarseEnvelope.typedModel_relaxed_bound',
+    'TuranUniversality.StructuralThree.CoarseEnvelope.typedModel_dataMass_sq_le',
+    'TuranUniversality.StructuralThree.CoarseEnvelope.typedModel_dataMass_le_sqrt',
+    'TuranUniversality.StructuralThree.CodeCandidates.candidates',
+    'TuranUniversality.StructuralThree.CodeCandidates.mem_candidates',
+    'TuranUniversality.StructuralThree.CodeCandidates.candidates_empty',
+    'TuranUniversality.StructuralThree.CodeCandidates.candidates_antitone',
+    'TuranUniversality.StructuralThree.CodeCandidates.not_mem_candidates_iff',
+    'TuranUniversality.StructuralThree.CodeCandidates.completion',
+    'TuranUniversality.StructuralThree.CodeCandidates.mem_completion',
+    'TuranUniversality.StructuralThree.CodeCandidates.completion_subset',
+    'TuranUniversality.StructuralThree.CodeCandidates.subset_completion',
+    'TuranUniversality.StructuralThree.CodeCandidates.candidates_completion',
+    'TuranUniversality.StructuralThree.CodeCandidates.completion_idempotent',
+    'TuranUniversality.StructuralThree.CodeCandidates.completion_of_singleton',
+    'TuranUniversality.StructuralThree.CodeCandidates.completion_of_no_candidates',
+    'TuranUniversality.StructuralThree.CodeCandidates.exists_certificate',
+    'TuranUniversality.StructuralThree.CodeCandidates.exists_declaration_certificate',
+    'TuranUniversality.StructuralThree.CodeCandidates.exists_illegal_certificate',
+    'TuranUniversality.StructuralThree.CodeCandidates.certificates',
+    'TuranUniversality.StructuralThree.CodeCandidates.mem_certificates',
+    'TuranUniversality.StructuralThree.CodeCandidates.certificates_nonempty',
+    'TuranUniversality.StructuralThree.CodeCandidates.candidates_subset_of_certificate',
+    'TuranUniversality.StructuralThree.CodeCandidates.declaration_persists',
+    'TuranUniversality.StructuralThree.CodeCandidates.illegality_persists',
+    'TuranUniversality.StructuralThree.CodeCandidates.matchingCode',
+    'TuranUniversality.StructuralThree.CodeCandidates.matchingCode_subset',
+    'TuranUniversality.StructuralThree.CodeCandidates.rootLink_subset_pairs',
+    'TuranUniversality.StructuralThree.CodeCandidates.matching_candidates_eq',
+    'TuranUniversality.StructuralThree.CodeCandidates.present_exclusion_iff',
+    'TuranUniversality.StructuralThree.CodeCandidates.matching_declaration_certificate',
+    'TuranUniversality.StructuralThree.CodeCandidates.matching_illegal_certificate',
+    'TuranUniversality.StructuralThree.CodeCandidates.completedModel',
+    'TuranUniversality.StructuralThree.CodeCandidates.completedModel_rootLink',
+    'TuranUniversality.StructuralThree.CodeCandidates.completedModel_candidates',
+    'TuranUniversality.StructuralThree.CodeCandidates.completedModel_rootTriples',
+    'TuranUniversality.StructuralThree.CodeCandidates.completedModel_dataLink',
+    'TuranUniversality.StructuralThree.CodeCandidates.completedModel_dataTriples',
+    'TuranUniversality.StructuralThree.CodeCandidates.edges_subset_completedModel',
+    'TuranUniversality.RGraph.missingEdgeWeight',
+    'TuranUniversality.RGraph.missingEdgeWeight_eq_sum',
+    'TuranUniversality.RGraph.missingEdgeWeight_eq_sub',
+    'TuranUniversality.RGraph.edgePolynomial_eq_add_missingEdgeWeight',
+    'TuranUniversality.RGraph.edgePolynomial_eq_sub_missingEdgeWeight',
+    'TuranUniversality.RGraph.missingEdgeWeight_nonneg_on_edges',
+    'TuranUniversality.RGraph.missingEdgeWeight_nonneg',
+    'TuranUniversality.RGraph.edgePolynomial_le_of_subset_on_edges',
+    'TuranUniversality.RGraph.missingEdgeWeight_mono_left',
+    'TuranUniversality.RGraph.missingEdgeWeight_antitone_right',
+    'TuranUniversality.RGraph.missingEdgeWeight_pos',
+    'TuranUniversality.RGraph.missingEdgeWeight_eq_zero_iff',
+    'TuranUniversality.RGraph.edges_eq_of_edgePolynomial_eq',
+    'TuranUniversality.RGraph.eq_of_edgePolynomial_eq',
+    'TuranUniversality.StructuralThree.inner_reward_bound_of_lagrangian_gap',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_coarseEnvelope',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_coarseEnvelope_of_sublinks',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.dataMass_sq_le_of_sublinks',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.dataMass_le_sqrt_of_sublinks',
+    'TuranUniversality.StructuralThree.innerMass',
+    'TuranUniversality.StructuralThree.innerWeights',
+    'TuranUniversality.StructuralThree.innerCoefficient',
+    'TuranUniversality.StructuralThree.innerMass_nonneg',
+    'TuranUniversality.StructuralThree.innerWeights_nonneg',
+    'TuranUniversality.StructuralThree.innerWeights_zero_off',
+    'TuranUniversality.StructuralThree.innerWeights_probability',
+    'TuranUniversality.StructuralThree.edgePolynomial_restrict_inner',
+    'TuranUniversality.StructuralThree.edgePolynomial_innerWeights',
+    'TuranUniversality.StructuralThree.edgePolynomial_eq_innerCoefficient_mul_of_ne_zero',
+    'TuranUniversality.StructuralThree.edgePolynomial_eq_zero_of_innerMass_zero',
+    'TuranUniversality.StructuralThree.innerCoefficient_eq_zero_of_innerMass_zero',
+    'TuranUniversality.StructuralThree.edgePolynomial_eq_innerCoefficient_mul',
+    'TuranUniversality.StructuralThree.innerCoefficient_nonneg',
+    'TuranUniversality.StructuralThree.innerCoefficient_le_lagrangian',
+    'TuranUniversality.StructuralThree.normalized_edgePolynomial_le_lagrangian_mass',
+    'TuranUniversality.StructuralThree.edgePolynomial_three_eq_innerCoefficient_mul',
+    'TuranUniversality.StructuralThree.innerCoefficient_three_le_lagrangian',
+    'TuranUniversality.StructuralThree.normalized_edgePolynomial_three_le_lagrangian_mass',
+    'TuranUniversality.StructuralThree.verticesOfTypes',
+    'TuranUniversality.StructuralThree.mem_verticesOfTypes',
+    'TuranUniversality.StructuralThree.verticesOfTypes_subset',
+    'TuranUniversality.StructuralThree.verticesOfTypes_disjoint',
+    'TuranUniversality.StructuralThree.verticesOfTypes_union',
+    'TuranUniversality.StructuralThree.sum_verticesOfTypes',
+    'TuranUniversality.StructuralThree.mass_verticesOfTypes',
+    'TuranUniversality.StructuralThree.crossPairs_within_types_weight',
+    'TuranUniversality.StructuralThree.ModuleData.leftVertices',
+    'TuranUniversality.StructuralThree.ModuleData.rightVertices',
+    'TuranUniversality.StructuralThree.ModuleData.domain',
+    'TuranUniversality.StructuralThree.ModuleData.domain_eq',
+    'TuranUniversality.StructuralThree.ModuleData.disjoint_left_right',
+    'TuranUniversality.StructuralThree.ModuleData.domain_subset',
+    'TuranUniversality.StructuralThree.ModuleData.left_mass',
+    'TuranUniversality.StructuralThree.ModuleData.right_mass',
+    'TuranUniversality.StructuralThree.ModuleData.outsidePairs',
+    'TuranUniversality.StructuralThree.ModuleData.outsidePairs_uniform',
+    'TuranUniversality.StructuralThree.ModuleData.outsidePairs_subset',
+    'TuranUniversality.StructuralThree.ModuleData.outsidePairs_disjoint_domain',
+    'TuranUniversality.StructuralThree.ModuleData.outside_weight_identity',
+    'TuranUniversality.StructuralThree.ModuleData.link',
+    'TuranUniversality.StructuralThree.ModuleData.link_uniform',
+    'TuranUniversality.StructuralThree.ModuleData.link_subset',
+    'TuranUniversality.StructuralThree.ModuleData.link_weight',
+    'TuranUniversality.StructuralThree.ModuleData.link_weight_of_core_weight',
+    'TuranUniversality.StructuralThree.ModuleData.matchingCore',
+    'TuranUniversality.StructuralThree.ModuleData.matchingCore_subset',
+    'TuranUniversality.StructuralThree.ModuleData.matchingCore_weight',
+    'TuranUniversality.StructuralThree.ModuleData.matchedLink',
+    'TuranUniversality.StructuralThree.ModuleData.matchedLink_eq',
+    'TuranUniversality.StructuralThree.ModuleData.matchedLink_uniform',
+    'TuranUniversality.StructuralThree.ModuleData.matchedLink_subset',
+    'TuranUniversality.StructuralThree.ModuleData.matchedLink_weight',
+    'TuranUniversality.StructuralThree.ModuleRelation',
+    'TuranUniversality.StructuralThree.ModuleRelation.link',
+    'TuranUniversality.StructuralThree.ModuleRelation.defect',
+    'TuranUniversality.StructuralThree.ModuleRelation.link_uniform',
+    'TuranUniversality.StructuralThree.ModuleRelation.link_subset',
+    'TuranUniversality.StructuralThree.ModuleRelation.defect_nonneg',
+    'TuranUniversality.StructuralThree.ModuleRelation.link_weight',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.weightedDefect_averageRoots',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.sum_dataLink_weight_averageRoots',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_averageRoots_sub',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_le_averageRoots_defect',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_le_averageRoots',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_lt_averageRoots',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.blockConstant_of_edgePolynomial_maximizer',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.blockConstant_of_probability_maximizer',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.blockConstant_of_lagrangian_maximizer',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.exists_blockConstant_lagrangian_maximizer',
+    'TuranUniversality.StructuralThree.SaturatedPresentation',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.dataLink',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.dataLink_uniform',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.model',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.weightedDefect',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.weightedDefect_nonneg',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.dataLink_weight',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.sum_dataLink_weight',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.edges_subset',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_le',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_le_phi_add_inner',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_normalized',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_eq_normalized_sub_losses',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_le_normalized',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_le_innerLagrangian',
+    'TuranUniversality.StructuralThree.ScalarData.rootFiber',
+    'TuranUniversality.StructuralThree.ScalarData.mem_rootFiber',
+    'TuranUniversality.StructuralThree.ScalarData.blockMass',
+    'TuranUniversality.StructuralThree.ScalarData.blockMean',
+    'TuranUniversality.StructuralThree.ScalarData.averageRoots',
+    'TuranUniversality.StructuralThree.ScalarData.averageRoots_eq_of_mem',
+    'TuranUniversality.StructuralThree.ScalarData.averageRoots_blockConstant',
+    'TuranUniversality.StructuralThree.ScalarData.sum_rootFiber',
+    'TuranUniversality.StructuralThree.ScalarData.blockMass_averageRoots',
+    'TuranUniversality.StructuralThree.ScalarData.rootMass_averageRoots',
+    'TuranUniversality.StructuralThree.ScalarData.moduleWeight_averageRoots',
+    'TuranUniversality.StructuralThree.ScalarData.correction_averageRoots',
+    'TuranUniversality.StructuralThree.ScalarData.blockMass_nonneg',
+    'TuranUniversality.StructuralThree.ScalarData.blockMass_le_rootMass',
+    'TuranUniversality.StructuralThree.ScalarData.averageRoots_nonneg',
+    'TuranUniversality.StructuralThree.ScalarData.blockMean_mul_card',
+    'TuranUniversality.StructuralThree.ScalarData.sum_averageRoots_mul_sub',
+    'TuranUniversality.StructuralThree.ScalarData.codeCoefficient_le_averageRoots',
+    'TuranUniversality.StructuralThree.ScalarData.averagingDefect',
+    'TuranUniversality.StructuralThree.ScalarData.averagingDefect_nonneg',
+    'TuranUniversality.StructuralThree.ScalarData.root_triples_le_averageRoots_defect',
+    'TuranUniversality.StructuralThree.ScalarData.root_triples_le_averageRoots',
+    'TuranUniversality.StructuralThree.ScalarData.averagingDefect_pos',
+    'TuranUniversality.StructuralThree.ScalarData.root_triples_lt_averageRoots',
+    'TuranUniversality.StructuralThree.ScalarData.phi_le_averageRoots',
+    'TuranUniversality.StructuralThree.ScalarData.phi_lt_averageRoots',
+    'TuranUniversality.StructuralThree.ScalarData.blockConstant_of_phi_maximizer',
+    'TuranUniversality.StructuralThree.ScalarData.jointPhi',
+    'TuranUniversality.StructuralThree.ScalarData.continuous_jointPhi',
+    'TuranUniversality.StructuralThree.ScalarData.exists_phi_maximizer',
+    'TuranUniversality.StructuralThree.ScalarData.blockConstant_of_jointPhi_maximizer',
+    'TuranUniversality.StructuralThree.ScalarData.exists_blockConstant_phi_maximizer',
+    'TuranUniversality.StructuralThree.ModuleData',
+    'TuranUniversality.StructuralThree.ModuleData.correction',
+    'TuranUniversality.StructuralThree.ScalarData',
+    'TuranUniversality.StructuralThree.rootMass',
+    'TuranUniversality.StructuralThree.typeMass',
+    'TuranUniversality.StructuralThree.codePairs',
+    'TuranUniversality.StructuralThree.codeCoefficient',
+    'TuranUniversality.StructuralThree.commonCodePairs',
+    'TuranUniversality.StructuralThree.commonCodeCoefficient',
+    'TuranUniversality.StructuralThree.ambiguityCap',
+    'TuranUniversality.StructuralThree.codeCoefficient_square_identity',
+    'TuranUniversality.StructuralThree.codeCoefficient_le',
+    'TuranUniversality.StructuralThree.commonCodePairs_subset',
+    'TuranUniversality.StructuralThree.commonCodeCoefficient_le',
+    'TuranUniversality.StructuralThree.commonCodeCoefficient_le_ambiguous',
+    'TuranUniversality.StructuralThree.commonCodeCoefficient_le_cap',
+    'TuranUniversality.StructuralThree.actual_ambiguous_rootLink_le_cap',
+    'TuranUniversality.StructuralThree.root_triples_bound',
+    'TuranUniversality.StructuralThree.ScalarData.moduleRoots',
+    'TuranUniversality.StructuralThree.ScalarData.moduleWeight',
+    'TuranUniversality.StructuralThree.ScalarData.correction',
+    'TuranUniversality.StructuralThree.ScalarData.phi',
+    'TuranUniversality.StructuralThree.ScalarData.BlockConstant',
+    'TuranUniversality.StructuralThree.ScalarData.codeCoefficient_blockConstant',
+    'TuranUniversality.StructuralThree.ScalarData.root_second_moment',
+    'TuranUniversality.StructuralThree.ScalarData.codeCoefficient_centered',
+    'TuranUniversality.StructuralThree.ScalarData.phi_centered_expansion',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.saturationLoss',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.saturationLoss_nonneg',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_eq_sub_losses',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_le_phi_add_inner_of_sublinks',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.zero_losses_of_score_eq',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.toRGraph_eq_of_score_eq',
+    'TuranUniversality.StructuralThree.ModuleData.timeLink',
+    'TuranUniversality.StructuralThree.ModuleData.timeLink_subset',
+    'TuranUniversality.StructuralThree.ModuleData.timeLink_uniform',
+    'TuranUniversality.StructuralThree.ModuleData.timeLink_weight',
+    'TuranUniversality.StructuralThree.ModuleData.timeLink_weight_le',
+    'TuranUniversality.StructuralThree.StarForest',
+    'TuranUniversality.StructuralThree.StarForest.recorded',
+    'TuranUniversality.StructuralThree.StarForest.recordedPairs',
+    'TuranUniversality.StructuralThree.StarForest.pairs',
+    'TuranUniversality.StructuralThree.StarForest.defect',
+    'TuranUniversality.StructuralThree.StarForest.defect_nonneg',
+    'TuranUniversality.StructuralThree.StarForest.recorded_subset_product',
+    'TuranUniversality.StructuralThree.StarForest.recordedPairs_subset_completePairs',
+    'TuranUniversality.StructuralThree.StarForest.recordedPairs_uniform',
+    'TuranUniversality.StructuralThree.StarForest.recordedPairs_subset',
+    'TuranUniversality.StructuralThree.StarForest.pairs_subset',
+    'TuranUniversality.StructuralThree.StarForest.pairs_uniform',
+    'TuranUniversality.StructuralThree.StarForest.center_leaf_disjoint',
+    'TuranUniversality.StructuralThree.StarForest.center_recorded_disjoint',
+    'TuranUniversality.StructuralThree.StarForest.leaf_recorded_disjoint',
+    'TuranUniversality.StructuralThree.StarForest.recordedPairs_weight',
+    'TuranUniversality.StructuralThree.StarForest.center_second_moment',
+    'TuranUniversality.StructuralThree.StarForest.leaf_cross_weight',
+    'TuranUniversality.StructuralThree.StarForest.defect_identity',
+    'TuranUniversality.StructuralThree.StarForest.pairs_weight',
+    'TuranUniversality.StructuralThree.typePartition',
+    'TuranUniversality.StructuralThree.mem_typePartition',
+    'TuranUniversality.StructuralThree.sum_by_types',
+    'TuranUniversality.StructuralThree.typeMass_mass',
+    'TuranUniversality.StructuralThree.mass_nonneg',
+    'TuranUniversality.StructuralThree.ScalarData.sum_moduleWeight',
+    'TuranUniversality.StructuralThree.ScalarData.correction_eq_sum_roots',
+    'TuranUniversality.StructuralThree.TypedModel.rootLink',
+    'TuranUniversality.StructuralThree.TypedModel.declared',
+    'TuranUniversality.StructuralThree.TypedModel.candidates_eq_singleton',
+    'TuranUniversality.StructuralThree.SaturatedPresentation.model_declared',
+    'TuranUniversality.Weighted.RootedModel.edges_subset_of_links',
+    'TuranUniversality.Weighted.RootedModel.toRGraph_edges_mono',
+    'TuranUniversality.StructuralThree.TypedModel.links',
+    'TuranUniversality.StructuralThree.TypedModel.model',
+    'TuranUniversality.StructuralThree.TypedModel.edgePolynomial',
+    'TuranUniversality.StructuralThree.TypedModel.edges_subset',
+    'TuranUniversality.StructuralThree.TypedModel.edgePolynomial_le',
+)
+
+# Identifier classes are copied from the repository's source-policy scanner.
+ID_LETTER_LIKE = (
+    r"\u03b1-\u03ba\u03bc-\u03c9\u0391-\u039f\u03a1-\u03a2\u03a4-\u03a9"
+    r"\u03ca-\u03fb\u1f00-\u1ffe\u2100-\u214f\U0001d49c-\U0001d59f"
+    r"\u00c0-\u00d6\u00d8-\u00f6\u00f8-\u017f"
+)
+ID_FIRST = rf"A-Za-z_{ID_LETTER_LIKE}"
+ID_REST = rf"{ID_FIRST}0-9'!?\u2080-\u2089\u2090-\u209c\u1d62-\u1d6a\u2c7c"
+NAME_COMPONENT = rf"(?:[{ID_FIRST}][{ID_REST}]*|«[^»\n]+»)"
+NAME = re.compile(rf"{NAME_COMPONENT}(?:\.{NAME_COMPONENT})*")
+MODIFIERS = "private|public|protected|noncomputable|unsafe|partial|nonrec|local|scoped"
+COMMANDS = "namespace|section|end|mutual|theorem|lemma|def|abbrev|structure|inductive"
+COMMAND = re.compile(
+    rf"(?m)^[ \t]*(?P<modifiers>(?:(?:{MODIFIERS})\s+)*)"
+    rf"(?P<command>{COMMANDS})(?![{ID_REST}.])"
+)
+DECLARATION_TOKEN = re.compile(
+    rf"(?<![{ID_REST}.])(?:theorem|lemma|def|abbrev|structure|inductive)(?![{ID_REST}.])"
+)
+ANSI = re.compile(r"\x1b\[[0-?]*[ -/]*[@-~]")
+AXIOM_RECORD = re.compile(
+    r"'(?P<name>[^\n]*?)'\s+(?:depends on axioms:\s*\[(?P<axioms>[^\]]*)\]"
+    r"|(?P<none>does not depend on any axioms))"
+)
+
+
+class AuditError(ValueError):
+    pass
+
+
+def require(condition: bool, message: str) -> None:
+    if not condition:
+        raise AuditError(message)
+
+
+def digest(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+
+def blank_range(chars: list[str], start: int, end: int) -> None:
+    for i in range(start, end):
+        if chars[i] not in "\r\n":
+            chars[i] = " "
+
+
+def code_only(text: str, *, mask_quoted_names: bool = True) -> str:
+    """Offset-preserving masking adapted from check-lean-sources.py.
+
+    Unterminated lexical forms are rejected. The optional unmasked-name view
+    is used only after a declaration/scope keyword has been identified.
+    """
+    chars = list(text)
+    i = 0
+    while i < len(text):
+        start = i
+        if text.startswith("--", i):
+            end = text.find("\n", i + 2)
+            i = len(text) if end < 0 else end
+        elif text.startswith("/-", i):
+            i += 2
+            depth = 1
+            while depth and i < len(text):
+                if text.startswith("/-", i):
+                    depth += 1
+                    i += 2
+                elif text.startswith("-/", i):
+                    depth -= 1
+                    i += 2
+                else:
+                    i += 1
+            require(depth == 0, "unterminated block comment")
+        elif text[i] == "«":
+            end = text.find("»", i + 1)
+            require(end >= 0, "unterminated quoted identifier")
+            i = end + 1
+            if not mask_quoted_names:
+                continue
+        elif (opener := re.match(r'r(#+)"', text[i:])) is not None:
+            terminator = '"' + opener.group(1)
+            end = text.find(terminator, i + opener.end())
+            require(end >= 0, "unterminated raw string")
+            i = end + len(terminator)
+        elif text[i] == '"':
+            i += 1
+            closed = False
+            while i < len(text):
+                if text[i] == "\\":
+                    i += 2
+                elif text[i] == '"':
+                    i += 1
+                    closed = True
+                    break
+                else:
+                    i += 1
+            require(closed, "unterminated string literal")
+        else:
+            i += 1
+            continue
+        blank_range(chars, start, min(i, len(chars)))
+    return "".join(chars)
+
+
+def without_attributes(keyword_code: str, name_code: str) -> tuple[str, str]:
+    """Mask balanced attribute brackets, including attributes on several lines."""
+    keywords, names = list(keyword_code), list(name_code)
+    i = 0
+    while i < len(keyword_code):
+        if not keyword_code.startswith("@[", i):
+            i += 1
+            continue
+        start = i
+        i += 2
+        depth = 1
+        while depth and i < len(keyword_code):
+            if keyword_code[i] == "[":
+                depth += 1
+            elif keyword_code[i] == "]":
+                depth -= 1
+            i += 1
+        require(depth == 0, "unterminated attribute brackets")
+        blank_range(keywords, start, i)
+        blank_range(names, start, i)
+    return "".join(keywords), "".join(names)
+
+
+@dataclass
+class Scope:
+    kind: str
+    label: str | None
+    previous_namespace: str
+    previous_public: bool
+    line: int
+
+
+def qualify(namespace: str, name: str) -> str:
+    if name.startswith("_root_."):
+        return name[len("_root_."):]
+    return f"{namespace}.{name}" if namespace else name
+
+
+def read_name(code: str, start: int, *, same_line: bool = False) -> tuple[str | None, int]:
+    while start < len(code) and code[start] in (" \t" if same_line else " \t\r\n"):
+        start += 1
+    match = NAME.match(code, start)
+    return (match.group(), match.start()) if match else (None, start)
+
+
+def scan_source(text: str, relative: str) -> tuple[list[dict], list[dict]]:
+    keywords, names = without_attributes(code_only(text), code_only(text, mask_quoted_names=False))
+    namespace = ""
+    public = re.match(r"\s*module(?![\w.])", keywords) is None
+    scopes: list[Scope] = []
+    entries, skipped = [], []
+    consumed_declarations = set()
+    for match in COMMAND.finditer(keywords):
+        command = match.group("command")
+        modifiers = match.group("modifiers").split()
+        line = text.count("\n", 0, match.start("command")) + 1
+        context = f"{relative}:{line}"
+        require(not ({"public", "private"} <= set(modifiers)), f"{context}: conflicting visibility")
+        if command in {"namespace", "section", "mutual"}:
+            label, _ = read_name(names, match.end(), same_line=True)
+            if command == "namespace":
+                require(label is not None, f"{context}: namespace name missing")
+            elif command == "mutual":
+                require(label is None, f"{context}: unexpected mutual label")
+            scopes.append(Scope(command, label, namespace, public, line))
+            if command == "namespace":
+                namespace = qualify(namespace, label)
+            if "public" in modifiers:
+                public = True
+            elif "private" in modifiers:
+                public = False
+            continue
+        if command == "end":
+            label, _ = read_name(names, match.end(), same_line=True)
+            require(bool(scopes), f"{context}: end without an opening scope")
+            scope = scopes.pop()
+            require(label is None or label == scope.label,
+                    f"{context}: end {label!r} does not match {scope.kind} {scope.label!r}")
+            namespace, public = scope.previous_namespace, scope.previous_public
+            continue
+        consumed_declarations.add(match.start("command"))
+        name, name_offset = read_name(names, match.end())
+        require(name is not None, f"{context}: {command} name missing or unsupported")
+        entry = {"name": qualify(namespace, name), "kind": command,
+                 "file": relative, "line": line,
+                 "column": match.start("command") - text.rfind("\n", 0, match.start("command"))}
+        require(not name.endswith("."), f"{context}: malformed declaration name")
+        require(name_offset >= match.end(), f"{context}: invalid name offset")
+        if "private" in modifiers or ("public" not in modifiers and not public):
+            skipped.append({**entry, "reason": "private"})
+        else:
+            entries.append(entry)
+    # A newly introduced wrapper/syntax form must not silently hide a declaration.
+    for match in DECLARATION_TOKEN.finditer(keywords):
+        require(match.start() in consumed_declarations,
+                f"{relative}:{text.count(chr(10), 0, match.start()) + 1}: "
+                f"unrecognized placement of declaration keyword {match.group()!r}")
+    for scope in scopes:
+        require(scope.kind == "section" and scope.label is None,
+                f"{relative}:{scope.line}: unclosed {scope.kind} {scope.label!r}")
+    return entries, skipped
+
+
+def verify_baseline(names: set[str]) -> dict:
+    require(len(BASELINE_NAMES) == BASELINE_COUNT and len(set(BASELINE_NAMES)) == BASELINE_COUNT,
+            "embedded 259-name baseline is invalid")
+    missing = sorted(set(BASELINE_NAMES) - names)
+    require(not missing, "old baseline declarations missing: " + ", ".join(missing))
+    return {"count": BASELINE_COUNT, "covered": BASELINE_COUNT,
+            "driver_sha256": BASELINE_DRIVER_SHA256,
+            "names_sha256": digest(("\n".join(sorted(BASELINE_NAMES)) + "\n").encode()),
+            "names": list(BASELINE_NAMES)}
+
+
+def scan_tree(repo: Path) -> dict:
+    source_dir = repo / SOURCE_SUBDIR
+    require(source_dir.is_dir(), f"source directory missing: {source_dir}")
+    paths = sorted(source_dir.rglob("*.lean"))
+    require(bool(paths), "no StructuralThree source modules found")
+    entries, skipped, modules = [], [], []
+    for path in paths:
+        require(not path.is_symlink(), f"source symlink refused: {path}")
+        relative = path.relative_to(repo).as_posix()
+        data = path.read_bytes()
+        source_entries, source_skipped = scan_source(data.decode("utf-8"), relative)
+        entries.extend(source_entries)
+        skipped.extend(source_skipped)
+        modules.append({"module": path.relative_to(repo).with_suffix("").as_posix().replace("/", "."),
+                        "file": relative, "sha256": digest(data),
+                        "declarations": len(source_entries), "private_declarations": len(source_skipped)})
+    duplicates = [name for name, count in Counter(e["name"] for e in entries).items() if count > 1]
+    require(not duplicates, "duplicate public names in sources: " + ", ".join(sorted(duplicates)))
+    baseline = verify_baseline({e["name"] for e in entries})
+    return {"schema_version": 1, "repo": str(repo.resolve()),
+            "modules": len(modules), "declarations": len(entries),
+            "theorems": sum(e["kind"] in {"theorem", "lemma"} for e in entries),
+            "kind_counts": dict(sorted(Counter(e["kind"] for e in entries).items())),
+            "entries": entries, "module_entries": modules, "skipped_private": skipped,
+            "baseline": baseline, "allowed_axioms": sorted(ALLOWED_AXIOMS)}
+
+
+def lean_driver(inventory: dict) -> str:
+    lines = ["module", ""]
+    lines.extend("public import " + m["module"] for m in inventory["module_entries"])
+    lines += ["", "/-! Public declaration audit for all V5 StructuralThree source modules.",
+              "Generated by prepare-v5-fine-localization-audit.py; preserves the 259-name baseline.",
+              "-/", ""]
+    previous = None
+    for entry in inventory["entries"]:
+        if entry["file"] != previous:
+            lines += ["", "-- " + entry["file"]]
+            previous = entry["file"]
+        lines.append("#print axioms " + entry["name"])
+    return "\n".join(lines) + "\n"
+
+
+def atomic_write(path: Path, text: str) -> None:
+    require(path.parent.is_dir(), f"output directory missing: {path.parent}")
+    temporary = path.with_name(path.name + ".tmp")
+    require(not temporary.exists(), f"refusing to replace an existing temporary file: {temporary}")
+    try:
+        temporary.write_text(text, encoding="utf-8")
+        temporary.replace(path)
+    finally:
+        if temporary.exists():
+            temporary.unlink()
+
+
+def generate(args: argparse.Namespace) -> None:
+    inventory = scan_tree(args.repo)
+    driver = lean_driver(inventory)
+    inventory["driver"] = {"file": str(args.lean.resolve()), "sha256": digest(driver.encode())}
+    inventory["generator_sha256"] = digest(Path(__file__).read_bytes())
+    # Both outputs are prepared only after all lexical/baseline checks pass.
+    atomic_write(args.lean, driver)
+    atomic_write(args.expected, json.dumps(inventory, ensure_ascii=False, indent=2) + "\n")
+    print(json.dumps({"status": "generated", "modules": inventory["modules"],
+                      "declarations": inventory["declarations"], "theorems": inventory["theorems"],
+                      "kind_counts": inventory["kind_counts"], "baseline_covered": BASELINE_COUNT,
+                      "lean": str(args.lean), "expected": str(args.expected)}, indent=2))
+
+
+def parse_log(text: str) -> list[dict]:
+    clean = ANSI.sub("", text)
+    require(re.search(r"(^|\n).*\berror:", clean) is None, "Lean log contains an error")
+    records = []
+    for match in AXIOM_RECORD.finditer(clean):
+        axioms = [] if match.group("none") else [x.strip() for x in match.group("axioms").split(",") if x.strip()]
+        require(len(axioms) == len(set(axioms)), f"duplicate axiom in record for {match.group('name')}")
+        records.append({"name": match.group("name"), "axioms": sorted(axioms)})
+    require(bool(records), "no #print axioms records found in log")
+    return records
+
+
+def verify_records(entries: list[dict], records: list[dict]) -> dict:
+    expected_names = {entry["name"] for entry in entries}
+    require(len(expected_names) == len(entries), "duplicate names in expected inventory")
+    counts = Counter(record["name"] for record in records)
+    missing = sorted(expected_names - set(counts))
+    unexpected = sorted(set(counts) - expected_names)
+    duplicates = sorted(name for name, count in counts.items() if count != 1)
+    bad_axioms = [{"name": r["name"], "axioms": sorted(set(r["axioms"]) - ALLOWED_AXIOMS)}
+                  for r in records if not set(r["axioms"]) <= ALLOWED_AXIOMS]
+    require(not (missing or unexpected or duplicates or bad_axioms),
+            json.dumps({"missing": missing, "unexpected": unexpected,
+                        "duplicates": duplicates, "nonstandard_axioms": bad_axioms}, ensure_ascii=False))
+    return {"expected": len(expected_names), "observed": len(records),
+            "all_covered_once": True, "standard_axioms_only": True,
+            "axiom_set_counts": dict(sorted(Counter(", ".join(r["axioms"]) or "none" for r in records).items()))}
+
+
+def check(args: argparse.Namespace) -> None:
+    expected_bytes = args.expected.read_bytes()
+    inventory = json.loads(expected_bytes)
+    require(inventory.get("schema_version") == 1, "unsupported inventory schema")
+    current = scan_tree(args.repo)
+    for key in ("modules", "declarations", "theorems", "kind_counts", "entries", "module_entries", "skipped_private"):
+        require(current[key] == inventory[key], f"sources changed since generation: {key}")
+    require(inventory["baseline"] == current["baseline"], "baseline metadata differs from the fixed 259 names")
+    require(inventory["allowed_axioms"] == sorted(ALLOWED_AXIOMS), "allowed-axiom list was changed")
+    driver = Path(inventory["driver"]["file"])
+    require(digest(driver.read_bytes()) == inventory["driver"]["sha256"], "audit driver changed since generation")
+    require(driver.read_text() == lean_driver(inventory), "driver does not match all inventoried declarations")
+    log_bytes = args.log.read_bytes()
+    records = parse_log(log_bytes.decode("utf-8"))
+    result = {"status": "passed", **verify_records(inventory["entries"], records),
+              "modules": inventory["modules"], "theorems": inventory["theorems"],
+              "baseline_covered": verify_baseline({r["name"] for r in records})["covered"],
+              "expected_sha256": digest(expected_bytes), "log_sha256": digest(log_bytes),
+              "source_hashes_verified": True, "driver_hash_verified": True,
+              "warning_lines": sum("warning:" in line for line in log_bytes.decode("utf-8").splitlines())}
+    if args.result is not None:
+        atomic_write(args.result, json.dumps(result, ensure_ascii=False, indent=2) + "\n")
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+
+
+def selftest() -> None:
+    sample = '''module
+/- namespace False /- theorem nested : True := trivial -/ end False -/
+@[expose] public section
+namespace Outer.Inner
+section Parameters
+@[simp] theorem alpha' : True := by trivial
+private
+theorem hidden : True := by trivial
+@[simp,
+  local_instance]
+noncomputable def visible : String := r##"theorem fake : False\nnamespace Bad"##
+def ordinary : String := "escaped \\" theorem fake2"
+structure Box where
+  value : Nat
+inductive Choice where
+  | left
+abbrev «odd name» := Nat
+end Parameters
+namespace Child
+lemma beta : True := by trivial
+theorem _root_.Global.explicit : True := by trivial
+end Child
+end Outer.Inner
+def outside := 0
+'''
+    entries, skipped = scan_source(sample, "selftest.lean")
+    actual = {e["name"] for e in entries}
+    wanted = {"Outer.Inner.alpha'", "Outer.Inner.visible", "Outer.Inner.ordinary", "Outer.Inner.Box",
+              "Outer.Inner.Choice", "Outer.Inner.«odd name»", "Outer.Inner.Child.beta",
+              "Global.explicit", "outside"}
+    require(actual == wanted, f"lexer/scope self-test failed: {actual ^ wanted}")
+    require([e["name"] for e in skipped] == ["Outer.Inner.hidden"], "private-modifier self-test failed")
+    require(len(code_only(sample)) == len(sample), "masking changed offsets")
+    for broken in ("module\npublic section\nnamespace N\nend Wrong\n",
+                   "module\npublic section\nset_option x true in theorem hidden : True := by trivial\n",
+                   "/- unterminated"):
+        try:
+            scan_source(broken, "broken.lean")
+        except AuditError:
+            pass
+        else:
+            raise AuditError("malformed/unsupported source was silently accepted")
+    records = parse_log("'Outer.alpha\'' depends on axioms: [propext,\n Classical.choice, Quot.sound]\n"
+                        "'Empty' does not depend on any axioms\n")
+    verify_records([{"name": "Outer.alpha'"}, {"name": "Empty"}], records)
+    for bad in (records[:-1], records + records[:1], [{"name": "Outer.alpha'", "axioms": ["sorryAx"]}, records[1]]):
+        try:
+            verify_records([{"name": "Outer.alpha'"}, {"name": "Empty"}], bad)
+        except AuditError:
+            pass
+        else:
+            raise AuditError("invalid log coverage/trust was silently accepted")
+    verify_baseline(set(BASELINE_NAMES))
+    try:
+        verify_baseline(set(BASELINE_NAMES[1:]))
+    except AuditError:
+        pass
+    else:
+        raise AuditError("baseline omission was silently accepted")
+    print("Self-tests passed: masking, namespaces/sections, visibility, names, log coverage, trust, and 259-name baseline.")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    commands = parser.add_subparsers(dest="command", required=True)
+    commands.add_parser("selftest", help="run in-memory scanner/checker tests; write no outputs")
+    for command in ("generate", "check"):
+        sub = commands.add_parser(command)
+        sub.add_argument("--repo", type=Path, default=DEFAULT_REPO)
+        sub.add_argument("--expected", type=Path, default=RUNTIME / "v5-fine-localization-audit-expected.json")
+        if command == "generate":
+            sub.add_argument("--lean", type=Path, default=DEFAULT_REPO / "V5ThreeAxioms.lean")
+        else:
+            sub.add_argument("--log", type=Path, required=True)
+            sub.add_argument("--result", type=Path)
+    args = parser.parse_args()
+    try:
+        if args.command == "selftest":
+            selftest()
+        elif args.command == "generate":
+            generate(args)
+        else:
+            check(args)
+    except (AuditError, OSError, UnicodeError, json.JSONDecodeError) as error:
+        print(f"AUDIT FAILED: {error}", file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
