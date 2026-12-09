@@ -36,3 +36,15 @@ and category expectations, and transfer linear and cubic deficits. Active-first
 merging has an exact third-moment gain. The concrete guarded grammar, its
 legality under these operations, the limiting passage, and the final structural
 classification remain separate obligations. -/
+
+public import TuranUniversality.StructuralThree.GuardedOneEndpoint
+public import TuranUniversality.StructuralThree.PositiveInnerEndpoint
+public import TuranUniversality.StructuralThree.PositiveInnerCleaning
+public import TuranUniversality.StructuralThree.GuardedMixedGrammar
+public import TuranUniversality.StructuralThree.CleanGuardedCloning
+public import TuranUniversality.StructuralThree.CleanedProtectedReduction
+public import TuranUniversality.StructuralThree.PositiveDataEndpointSet
+public import TuranUniversality.StructuralThree.GuardedRowCloneScore
+public import TuranUniversality.StructuralThree.CleanedEndpointCodes
+public import TuranUniversality.StructuralThree.RootShadowEndpointBridge
+public import TuranUniversality.StructuralThree.RootedCleanedReduction

@@ -189,3 +189,16 @@ other dependencies retain their own licenses.
 
 The pre-submission review was conducted by the agents listed in
 [`formalization.yaml`](formalization.yaml), which also describes AI assistance during development.
+
+### V5 positive private-partner continuation (uncompiled source)
+
+A further source-level continuation isolates genuinely positive inner-edge
+certificates, cleans zero-weight inner edges without changing the actual
+polynomial, constructs a corresponding finite protected random reduction,
+and proves conditional positive mixed-pattern legality under literal outer-row
+cloning. It also derives exact code-candidate and root-shadow properties
+for the cleaned endpoints and connects the cloned graph polynomial to the
+verified weight-pushforward formula. See
+[positive private-partner report](docs/v5-private-partners-positive-cleaning-2026-12-09.md).
+**These new Lean files are pending compilation and kernel checking.** The
+strengthened V5 Theorem 1.3 remains incomplete; Theorem 1.4 is excluded.

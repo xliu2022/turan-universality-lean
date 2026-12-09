@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-09",
+  "base_commit": "59e0fd7ed9858b4fa3217465c3de764538b499a1",
+  "status": "source_only_pending_lean_kernel_check",
+  "new_modules": 11,
+  "new_theorem_source_count": 32,
+  "new_modules_inventory": [
+    {
+      "path": "TuranUniversality/StructuralThree/GuardedOneEndpoint.lean",
+      "sha256": "81bccc1ac466c2e493d683413e517b0b8d14b95c43847de79d83216aca048f6d",
+      "bytes": 1655,
+      "theorem_source_count": 1
+    },
+    {
+      "path": "TuranUniversality/StructuralThree/PositiveInnerEndpoint.lean",
+      "sha256": "55a3c31e5f5909e156d29854496cfc698bb426718b8be6b64dc4e2ba249428cf",
+      "bytes": 5177,
+      "theorem_source_count": 5
+    },
+    {
+      "path": "TuranUniversality/StructuralThree/PositiveInnerCleaning.lean",
+      "sha256": "955723aafb4cd27e4ef2ca15efdbd0472e06b3734bbbb9678863fcc1f2a7e45d",
+      "bytes": 3768,
+      "theorem_source_count": 6
+    },
+    {
+      "path": "TuranUniversality/StructuralThree/GuardedMixedGrammar.lean",
+      "sha256": "3c04701269486b2fabcd2c8ba6bc555e818fc9f7b902083c3b35636cbd825022",
+      "bytes": 4032,
+      "theorem_source_count": 3
+    },
+    {
+      "path": "TuranUniversality/StructuralThree/CleanGuardedCloning.lean",
+      "sha256": "eb25620333cd97d0c01981bb3a2eb8fccda2c1b79889f076dafa6eb4ab9ceea7",
+      "bytes": 3842,
+      "theorem_source_count": 4
+    },
+    {
+      "path": "TuranUniversality/StructuralThree/CleanedProtectedReduction.lean",
+      "sha256": "30e721233175c0e1a79045f07187521b6e4fc7e9971258a35fac57aef5e1d6c7",
+      "bytes": 3858,
+      "theorem_source_count": 1
+    },
+    {
+      "path": "TuranUniversality/StructuralThree/PositiveDataEndpointSet.lean",
+      "sha256": "b1006954ac7e2f0c34a6dd9518f252db7b4331b409bbc365faf18bc1a14dae4a",
+      "bytes": 4436,
+      "theorem_source_count": 4
+    },
+    {
+      "path": "TuranUniversality/StructuralThree/GuardedRowCloneScore.lean",
+      "sha256": "0803f33878d615caecb40d19b0c1d3b25272925fd395d7dae80ab70ce1bd5fca",
+      "bytes": 2891,
+      "theorem_source_count": 3
+    },
+    {
+      "path": "TuranUniversality/StructuralThree/CleanedEndpointCodes.lean",
+      "sha256": "3d01ab84b3044a55aaefe0bc2e435d8fe0d121fe7e58c234ed9bfd4ee612424e",
+      "bytes": 3059,
+      "theorem_source_count": 3
+    },
+    {
+      "path": "TuranUniversality/StructuralThree/RootShadowEndpointBridge.lean",
+      "sha256": "4a8a097937edd036a97b46d7dbdcfde0ac2105dfe9afa70840f58e47ce712cbe",
+      "bytes": 2174,
+      "theorem_source_count": 1
+    },
+    {
+      "path": "TuranUniversality/StructuralThree/RootedCleanedReduction.lean",
+      "sha256": "a1c1971961537718fad0b0615bc079e1977813d05589e6f453f04e215046a25a",
+      "bytes": 2427,
+      "theorem_source_count": 1
+    }
+  ],
+  "lean_compiled": false,
+  "kernel_checked": false,
+  "axiom_print_run": false,
+  "palomar_compared": false,
+  "source_policy": {
+    "passed": true,
+    "lean_sources_scanned": 614,
+    "existing_challenge_placeholders": 3,
+    "new_proof_holes": 0
+  },
+  "new_math": [
+    "positive private inner-edge certificates",
+    "zero-monomial inner cleaning with unchanged true weighted score",
+    "guarded clone preserves one-marked-endpoint positive mixed witnesses",
+    "paper root-shadow independence iff finite reducer edge-level independence",
+    "two-root complete candidate-set transport",
+    "cleaned actual protected finite reduction with positive private partners"
+  ],
+  "not_proved": [
+    "complete STAR/phase/causal grammar compilation",
+    "pushforward fiber-sum specialization without an extra premise",
+    "full guarded legal terminal models",
+    "ordinary limit passage",
+    "V5 theorem 1.3"
+  ]
+}

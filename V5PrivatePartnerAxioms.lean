@@ -1,0 +1,43 @@
+module
+
+public import TuranUniversality.StructuralThree
+
+/-!
+Axiom audit driver for the V5 positive inner-endpoint and guarded-row
+clone bridge.  All declarations below should elaborate before accepting
+this checkpoint as kernel-verified.  No axioms are added here.
+-/
+
+#print axioms TuranUniversality.StructuralThree.GuardedCore.atMostOne_innerEndpoint
+#print axioms TuranUniversality.StructuralThree.HasPositiveInnerEdge.vertex_positive
+#print axioms TuranUniversality.StructuralThree.HasPositiveInnerEdge.of_support_subset
+#print axioms TuranUniversality.StructuralThree.PositiveEndpointFree.of_support_subset
+#print axioms TuranUniversality.StructuralThree.PositiveEndpointFree.clone
+#print axioms TuranUniversality.StructuralThree.GuardedRootClone.collapse_positive
+#print axioms TuranUniversality.StructuralThree.PositiveInnerCleaning.mem_graph
+#print axioms TuranUniversality.StructuralThree.PositiveInnerCleaning.graph_edges_subset
+#print axioms TuranUniversality.StructuralThree.PositiveInnerCleaning.edgePolynomial_eq
+#print axioms TuranUniversality.StructuralThree.PositiveInnerCleaning.endpoint_has_positive_edge
+#print axioms TuranUniversality.StructuralThree.PositiveInnerCleaning.endpoints_subset
+#print axioms TuranUniversality.StructuralThree.PositiveInnerCleaning.graph_idempotent
+#print axioms TuranUniversality.StructuralThree.PositiveInnerCleaning.preserves_actual_inner_score
+#print axioms TuranUniversality.StructuralThree.PositiveMixedLegal.of_support_subset
+#print axioms TuranUniversality.StructuralThree.PositiveMixedLegal.clone
+#print axioms TuranUniversality.StructuralThree.PositiveMixedLegal.clean_score
+#print axioms TuranUniversality.StructuralThree.HasPositiveInnerEdge.of_edge_subset
+#print axioms TuranUniversality.StructuralThree.PositiveMixedLegal.of_inner_subgraph
+#print axioms TuranUniversality.StructuralThree.PositiveMixedLegal.clean
+#print axioms TuranUniversality.StructuralThree.PositiveMixedLegal.cleaned_clone
+#print axioms TuranUniversality.StructuralThree.CleanedProtectedReduction.exists_positive_endpoint_certificate
+#print axioms TuranUniversality.StructuralThree.PositiveDataEndpointSet.mem_endpoints_iff
+#print axioms TuranUniversality.StructuralThree.PositiveDataEndpointSet.cleaned_edge_subset
+#print axioms TuranUniversality.StructuralThree.PositiveDataEndpointSet.subset_original
+#print axioms TuranUniversality.StructuralThree.PositiveDataEndpointSet.positive_clone_legal
+#print axioms TuranUniversality.StructuralThree.GuardedRowCloneScore.graph_eq_inverseImage
+#print axioms TuranUniversality.StructuralThree.GuardedRowCloneScore.cloned_outer_score_pushforward
+#print axioms TuranUniversality.StructuralThree.GuardedRowCloneScore.cloned_outer_score_of_fiber_weights
+#print axioms TuranUniversality.StructuralThree.CleanedEndpointCodes.candidates_after_cloning
+#print axioms TuranUniversality.StructuralThree.CleanedEndpointCodes.endpoint_code_preserved
+#print axioms TuranUniversality.StructuralThree.CleanedEndpointCodes.cleaned_endpoints_shadow_independent
+#print axioms TuranUniversality.StructuralThree.RootShadowEndpointBridge.shadowIndependent_iff_atMostOne
+#print axioms TuranUniversality.StructuralThree.RootedCleanedReduction.exists_positive_endpoint_certificate_of_root_shadow
