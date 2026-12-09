@@ -1,0 +1,123 @@
+⚠ [3101/3145] Replayed TuranUniversality.Density.WeightedSampling
+warning: TuranUniversality/Density/WeightedSampling.lean:102:0: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.orderingFunction_weight`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3102/3145] Replayed TuranUniversality.Density.WeightedHom
+warning: TuranUniversality/Density/WeightedHom.lean:69:27: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.prod_const, ← Finset.mul_sum, div_eq_mul_inv, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3103/3145] Replayed TuranUniversality.Density.WeightedHomCoupling
+warning: TuranUniversality/Density/WeightedHomCoupling.lean:87:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [hg, hh]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3108/3145] Replayed TuranUniversality.Hypergraph.Twins
+warning: TuranUniversality/Hypergraph/Twins.lean:95:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: TuranUniversality/Hypergraph/Twins.lean:105:23: This simp argument is unused:
+  and_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [d, hw, and_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3110/3145] Replayed TuranUniversality.Density.WeightedCollisions
+warning: TuranUniversality/Density/WeightedCollisions.lean:25:0: automatically included section variable(s) unused in theorem `TuranUniversality.Density.sum_productWeight_mass`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3117/3145] Replayed TuranUniversality.Uniformity.Suspension
+warning: TuranUniversality/Uniformity/Suspension.lean:26:0: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.suspendEdge_disjoint`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3123/3145] Replayed TuranUniversality.Uniformity.MassOptimization
+warning: TuranUniversality/Uniformity/MassOptimization.lean:147:8: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: TuranUniversality/Uniformity/MassOptimization.lean:147:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: TuranUniversality/Uniformity/MassOptimization.lean:158:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3131/3145] Replayed TuranUniversality.Density.NearMaxLinks
+warning: TuranUniversality/Density/NearMaxLinks.lean:70:0: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.linkPolynomial_scale`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TuranUniversality/Density/NearMaxLinks.lean:115:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3134/3145] Replayed TuranUniversality.Density.WeightedHomPushforward
+warning: TuranUniversality/Density/WeightedHomPushforward.lean:87:10: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3136/3145] Replayed TuranUniversality.Hypergraph.Clique
+warning: TuranUniversality/Hypergraph/Clique.lean:16:10: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [3142/3161] Built TuranUniversality.StructuralSuspension.DataPinning (1.7s)
+⚠ [3145/3161] Replayed TuranUniversality.Density.CliqueBound
+warning: TuranUniversality/Density/CliqueBound.lean:105:0: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.edgePolynomial_div`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3151/3161] Replayed TuranUniversality.Structural.OuterWeights
+warning: TuranUniversality/Structural/OuterWeights.lean:53:44: `isCompact_stdSimplex` has been deprecated: Use `Convexity.StdSimplex.compactSpace` instead
+
+Note: The updated constant has a different type:
+  ∀ (R : Type u_1) (M : Type u_2) [inst : Ring R] [inst_1 : TopologicalSpace R] [IsTopologicalRing R]
+    [inst_3 : PartialOrder R] [inst_4 : IsStrictOrderedRing R] [CompactIccSpace R] [OrderClosedTopology R] [Finite M],
+    CompactSpace (Convexity.StdSimplex R M)
+instead of
+  ∀ (𝕜 : Type u_1) (ι : Type u_2) [inst : Fintype ι] [inst_1 : TopologicalSpace 𝕜] [inst_2 : Semiring 𝕜]
+    [inst_3 : PartialOrder 𝕜] [OrderClosedTopology 𝕜] [ContinuousAdd 𝕜] [CompactIccSpace 𝕜] [IsOrderedAddMonoid 𝕜],
+    IsCompact (stdSimplex 𝕜 ι)
+warning: TuranUniversality/Structural/OuterWeights.lean:124:17: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: TuranUniversality/Structural/OuterWeights.lean:124:17: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [3153/3161] Replayed TuranUniversality.Density.LowDegree
+warning: TuranUniversality/Density/LowDegree.lean:71:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: TuranUniversality/Density/LowDegree.lean:73:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [3159/3163] Built TuranUniversality.StructuralSuspension.RootPinning (1.6s)
+✔ [3162/3163] Built TuranUniversality.StructuralSuspension.WitnessSupport (2.2s)
+✔ [3163/3163] Built TuranUniversality.StructuralSuspension (1.6s)
+Build completed successfully (3163 jobs).

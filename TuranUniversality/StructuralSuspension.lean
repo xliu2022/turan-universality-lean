@@ -1,0 +1,23 @@
+module
+
+public import TuranUniversality.StructuralSuspension.AsymptoticSampling
+public import TuranUniversality.StructuralSuspension.CommonFrame
+public import TuranUniversality.StructuralSuspension.DataPinning
+public import TuranUniversality.StructuralSuspension.ExactTransversal
+public import TuranUniversality.StructuralSuspension.FiniteWeightCoupling
+public import TuranUniversality.StructuralSuspension.FixedRootFrameBound
+public import TuranUniversality.StructuralSuspension.FrameDensity
+public import TuranUniversality.StructuralSuspension.FramePositive
+public import TuranUniversality.StructuralSuspension.FrameRigidity
+public import TuranUniversality.StructuralSuspension.MassConvergence
+public import TuranUniversality.StructuralSuspension.MinimumLinks
+public import TuranUniversality.StructuralSuspension.NearOptimalFrames
+public import TuranUniversality.StructuralSuspension.Partition
+public import TuranUniversality.StructuralSuspension.PartitionConvergence
+public import TuranUniversality.StructuralSuspension.PartitionWeights
+public import TuranUniversality.StructuralSuspension.RootPinning
+public import TuranUniversality.StructuralSuspension.UniformFrames
+public import TuranUniversality.StructuralSuspension.WitnessSupport
+
+/-! Verified continuation modules for V5 structural suspension.
+This entry does not assert completion of the full structural-suspension theorem. -/
