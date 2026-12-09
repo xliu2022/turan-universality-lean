@@ -6,6 +6,12 @@
 原论文题目为 *Turing universality, computability, and incompleteness in
 hypergraph Turán theory*，采用所提供的 2026 年 11 月 8 日 V4 稿件。
 
+## V5 继续形式化的进度
+
+本分支已完成 V5 Theorem 9.1 的四项结论，见[升阶定理报告](docs/v5-structural-suspension-2026-12-09.md)。新的三均匀部分已证明普通匹配和时间星的实际边权恒等式、带内层归一化及真实缺边损失的总分数公式、实际三图上的根权平均化，以及给定内层 Lagrangian 间隙时的第一步粗局部化，见[本轮代码与验证报告](docs/v5-physical-score-2026-12-09.md)。
+
+加强后的 V5 Theorem 1.3 尚未全部完成，仍需具体计算语法、精细局部化与最终结构分类的连接。Theorem 1.4 保持排除。下面的正式提交陈述、419 个模块清单和 Comparator 记录仍对应 V4；本分支另含已经验证的 V5 新模块。
+
 ## 包含什么
 
 | 文件或目录 | 用途 |

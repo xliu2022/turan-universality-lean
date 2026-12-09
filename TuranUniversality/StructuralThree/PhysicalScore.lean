@@ -24,8 +24,9 @@ variable {Roots : Type u} {Kinds : Type v} {Modules : Type w}
   [Fintype Roots] [DecidableEq Roots] [Fintype Kinds] [DecidableEq Kinds]
   [Fintype Modules] [DecidableEq Modules]
 
-/-- Fully declared finite physical data, without any conclusion about its score
-or its legality as an automaton presentation. -/
+/-- Finite physical data with a chosen type for every data vertex, without any
+conclusion about its score or its legality as an automaton presentation.
+`TypedDeclarations` proves actual unique declarations when the root set is nonempty. -/
 structure SaturatedPresentation (S : ScalarData Roots Kinds Modules)
     (Data : Type t) (Components : Type c) [Fintype Data] [DecidableEq Data]
     [Fintype Components] where

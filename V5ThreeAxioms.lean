@@ -4,6 +4,18 @@ public import TuranUniversality.StructuralThree
 
 /-! Public declaration audit for the verified V5 three-uniform foundations. -/
 
+-- TuranUniversality/StructuralThree/CoarseEnvelope.lean
+#print axioms TuranUniversality.StructuralThree.CoarseEnvelope.pairLink_bound
+#print axioms TuranUniversality.StructuralThree.CoarseEnvelope.code_sum_bound
+#print axioms TuranUniversality.StructuralThree.CoarseEnvelope.one_root_sum_bound
+#print axioms TuranUniversality.StructuralThree.CoarseEnvelope.typedModel_bound
+#print axioms TuranUniversality.StructuralThree.CoarseEnvelope.cubic_expansion
+#print axioms TuranUniversality.StructuralThree.CoarseEnvelope.expanded_le_relaxed
+#print axioms TuranUniversality.StructuralThree.CoarseEnvelope.typedModel_expanded_bound
+#print axioms TuranUniversality.StructuralThree.CoarseEnvelope.typedModel_relaxed_bound
+#print axioms TuranUniversality.StructuralThree.CoarseEnvelope.typedModel_dataMass_sq_le
+#print axioms TuranUniversality.StructuralThree.CoarseEnvelope.typedModel_dataMass_le_sqrt
+
 -- TuranUniversality/StructuralThree/CodeCandidates.lean
 #print axioms TuranUniversality.StructuralThree.CodeCandidates.candidates
 #print axioms TuranUniversality.StructuralThree.CodeCandidates.mem_candidates
@@ -57,6 +69,13 @@ public import TuranUniversality.StructuralThree
 #print axioms TuranUniversality.RGraph.missingEdgeWeight_eq_zero_iff
 #print axioms TuranUniversality.RGraph.edges_eq_of_edgePolynomial_eq
 #print axioms TuranUniversality.RGraph.eq_of_edgePolynomial_eq
+
+-- TuranUniversality/StructuralThree/InnerGapEnvelope.lean
+#print axioms TuranUniversality.StructuralThree.inner_reward_bound_of_lagrangian_gap
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_coarseEnvelope
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_coarseEnvelope_of_sublinks
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.dataMass_sq_le_of_sublinks
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.dataMass_le_sqrt_of_sublinks
 
 -- TuranUniversality/StructuralThree/InnerNormalization.lean
 #print axioms TuranUniversality.StructuralThree.innerMass
@@ -266,6 +285,12 @@ public import TuranUniversality.StructuralThree
 #print axioms TuranUniversality.StructuralThree.mass_nonneg
 #print axioms TuranUniversality.StructuralThree.ScalarData.sum_moduleWeight
 #print axioms TuranUniversality.StructuralThree.ScalarData.correction_eq_sum_roots
+
+-- TuranUniversality/StructuralThree/TypedDeclarations.lean
+#print axioms TuranUniversality.StructuralThree.TypedModel.rootLink
+#print axioms TuranUniversality.StructuralThree.TypedModel.declared
+#print axioms TuranUniversality.StructuralThree.TypedModel.candidates_eq_singleton
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.model_declared
 
 -- TuranUniversality/StructuralThree/TypedModel.lean
 #print axioms TuranUniversality.Weighted.RootedModel.edges_subset_of_links
