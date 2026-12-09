@@ -2,7 +2,7 @@ module
 
 public import TuranUniversality.StructuralThree
 
-/-! Public declaration audit for the verified three-uniform foundations. -/
+/-! Public declaration audit for the verified V5 three-uniform foundations. -/
 
 -- TuranUniversality/StructuralThree/CodeCandidates.lean
 #print axioms TuranUniversality.StructuralThree.CodeCandidates.candidates
@@ -42,6 +42,156 @@ public import TuranUniversality.StructuralThree
 #print axioms TuranUniversality.StructuralThree.CodeCandidates.completedModel_dataTriples
 #print axioms TuranUniversality.StructuralThree.CodeCandidates.edges_subset_completedModel
 
+-- TuranUniversality/StructuralThree/EdgeLoss.lean
+#print axioms TuranUniversality.RGraph.missingEdgeWeight
+#print axioms TuranUniversality.RGraph.missingEdgeWeight_eq_sum
+#print axioms TuranUniversality.RGraph.missingEdgeWeight_eq_sub
+#print axioms TuranUniversality.RGraph.edgePolynomial_eq_add_missingEdgeWeight
+#print axioms TuranUniversality.RGraph.edgePolynomial_eq_sub_missingEdgeWeight
+#print axioms TuranUniversality.RGraph.missingEdgeWeight_nonneg_on_edges
+#print axioms TuranUniversality.RGraph.missingEdgeWeight_nonneg
+#print axioms TuranUniversality.RGraph.edgePolynomial_le_of_subset_on_edges
+#print axioms TuranUniversality.RGraph.missingEdgeWeight_mono_left
+#print axioms TuranUniversality.RGraph.missingEdgeWeight_antitone_right
+#print axioms TuranUniversality.RGraph.missingEdgeWeight_pos
+#print axioms TuranUniversality.RGraph.missingEdgeWeight_eq_zero_iff
+#print axioms TuranUniversality.RGraph.edges_eq_of_edgePolynomial_eq
+#print axioms TuranUniversality.RGraph.eq_of_edgePolynomial_eq
+
+-- TuranUniversality/StructuralThree/InnerNormalization.lean
+#print axioms TuranUniversality.StructuralThree.innerMass
+#print axioms TuranUniversality.StructuralThree.innerWeights
+#print axioms TuranUniversality.StructuralThree.innerCoefficient
+#print axioms TuranUniversality.StructuralThree.innerMass_nonneg
+#print axioms TuranUniversality.StructuralThree.innerWeights_nonneg
+#print axioms TuranUniversality.StructuralThree.innerWeights_zero_off
+#print axioms TuranUniversality.StructuralThree.innerWeights_probability
+#print axioms TuranUniversality.StructuralThree.edgePolynomial_restrict_inner
+#print axioms TuranUniversality.StructuralThree.edgePolynomial_innerWeights
+#print axioms TuranUniversality.StructuralThree.edgePolynomial_eq_innerCoefficient_mul_of_ne_zero
+#print axioms TuranUniversality.StructuralThree.edgePolynomial_eq_zero_of_innerMass_zero
+#print axioms TuranUniversality.StructuralThree.innerCoefficient_eq_zero_of_innerMass_zero
+#print axioms TuranUniversality.StructuralThree.edgePolynomial_eq_innerCoefficient_mul
+#print axioms TuranUniversality.StructuralThree.innerCoefficient_nonneg
+#print axioms TuranUniversality.StructuralThree.innerCoefficient_le_lagrangian
+#print axioms TuranUniversality.StructuralThree.normalized_edgePolynomial_le_lagrangian_mass
+#print axioms TuranUniversality.StructuralThree.edgePolynomial_three_eq_innerCoefficient_mul
+#print axioms TuranUniversality.StructuralThree.innerCoefficient_three_le_lagrangian
+#print axioms TuranUniversality.StructuralThree.normalized_edgePolynomial_three_le_lagrangian_mass
+
+-- TuranUniversality/StructuralThree/ModuleDomains.lean
+#print axioms TuranUniversality.StructuralThree.verticesOfTypes
+#print axioms TuranUniversality.StructuralThree.mem_verticesOfTypes
+#print axioms TuranUniversality.StructuralThree.verticesOfTypes_subset
+#print axioms TuranUniversality.StructuralThree.verticesOfTypes_disjoint
+#print axioms TuranUniversality.StructuralThree.verticesOfTypes_union
+#print axioms TuranUniversality.StructuralThree.sum_verticesOfTypes
+#print axioms TuranUniversality.StructuralThree.mass_verticesOfTypes
+#print axioms TuranUniversality.StructuralThree.crossPairs_within_types_weight
+#print axioms TuranUniversality.StructuralThree.ModuleData.leftVertices
+#print axioms TuranUniversality.StructuralThree.ModuleData.rightVertices
+#print axioms TuranUniversality.StructuralThree.ModuleData.domain
+#print axioms TuranUniversality.StructuralThree.ModuleData.domain_eq
+#print axioms TuranUniversality.StructuralThree.ModuleData.disjoint_left_right
+#print axioms TuranUniversality.StructuralThree.ModuleData.domain_subset
+#print axioms TuranUniversality.StructuralThree.ModuleData.left_mass
+#print axioms TuranUniversality.StructuralThree.ModuleData.right_mass
+#print axioms TuranUniversality.StructuralThree.ModuleData.outsidePairs
+#print axioms TuranUniversality.StructuralThree.ModuleData.outsidePairs_uniform
+#print axioms TuranUniversality.StructuralThree.ModuleData.outsidePairs_subset
+#print axioms TuranUniversality.StructuralThree.ModuleData.outsidePairs_disjoint_domain
+#print axioms TuranUniversality.StructuralThree.ModuleData.outside_weight_identity
+#print axioms TuranUniversality.StructuralThree.ModuleData.link
+#print axioms TuranUniversality.StructuralThree.ModuleData.link_uniform
+#print axioms TuranUniversality.StructuralThree.ModuleData.link_subset
+#print axioms TuranUniversality.StructuralThree.ModuleData.link_weight
+#print axioms TuranUniversality.StructuralThree.ModuleData.link_weight_of_core_weight
+
+-- TuranUniversality/StructuralThree/ModuleLinks.lean
+#print axioms TuranUniversality.StructuralThree.ModuleData.matchingCore
+#print axioms TuranUniversality.StructuralThree.ModuleData.matchingCore_subset
+#print axioms TuranUniversality.StructuralThree.ModuleData.matchingCore_weight
+#print axioms TuranUniversality.StructuralThree.ModuleData.matchedLink
+#print axioms TuranUniversality.StructuralThree.ModuleData.matchedLink_eq
+#print axioms TuranUniversality.StructuralThree.ModuleData.matchedLink_uniform
+#print axioms TuranUniversality.StructuralThree.ModuleData.matchedLink_subset
+#print axioms TuranUniversality.StructuralThree.ModuleData.matchedLink_weight
+
+-- TuranUniversality/StructuralThree/ModuleRelations.lean
+#print axioms TuranUniversality.StructuralThree.ModuleRelation
+#print axioms TuranUniversality.StructuralThree.ModuleRelation.link
+#print axioms TuranUniversality.StructuralThree.ModuleRelation.defect
+#print axioms TuranUniversality.StructuralThree.ModuleRelation.link_uniform
+#print axioms TuranUniversality.StructuralThree.ModuleRelation.link_subset
+#print axioms TuranUniversality.StructuralThree.ModuleRelation.defect_nonneg
+#print axioms TuranUniversality.StructuralThree.ModuleRelation.link_weight
+
+-- TuranUniversality/StructuralThree/PhysicalAveraging.lean
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.weightedDefect_averageRoots
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.sum_dataLink_weight_averageRoots
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_averageRoots_sub
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_le_averageRoots_defect
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_le_averageRoots
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_lt_averageRoots
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.blockConstant_of_edgePolynomial_maximizer
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.blockConstant_of_probability_maximizer
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.blockConstant_of_lagrangian_maximizer
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.exists_blockConstant_lagrangian_maximizer
+
+-- TuranUniversality/StructuralThree/PhysicalScore.lean
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.dataLink
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.dataLink_uniform
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.model
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.weightedDefect
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.weightedDefect_nonneg
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.dataLink_weight
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.sum_dataLink_weight
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.edges_subset
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_le
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_le_phi_add_inner
+
+-- TuranUniversality/StructuralThree/RawScore.lean
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_normalized
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_eq_normalized_sub_losses
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_le_normalized
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_le_innerLagrangian
+
+-- TuranUniversality/StructuralThree/RootAveraging.lean
+#print axioms TuranUniversality.StructuralThree.ScalarData.rootFiber
+#print axioms TuranUniversality.StructuralThree.ScalarData.mem_rootFiber
+#print axioms TuranUniversality.StructuralThree.ScalarData.blockMass
+#print axioms TuranUniversality.StructuralThree.ScalarData.blockMean
+#print axioms TuranUniversality.StructuralThree.ScalarData.averageRoots
+#print axioms TuranUniversality.StructuralThree.ScalarData.averageRoots_eq_of_mem
+#print axioms TuranUniversality.StructuralThree.ScalarData.averageRoots_blockConstant
+#print axioms TuranUniversality.StructuralThree.ScalarData.sum_rootFiber
+#print axioms TuranUniversality.StructuralThree.ScalarData.blockMass_averageRoots
+#print axioms TuranUniversality.StructuralThree.ScalarData.rootMass_averageRoots
+#print axioms TuranUniversality.StructuralThree.ScalarData.moduleWeight_averageRoots
+#print axioms TuranUniversality.StructuralThree.ScalarData.correction_averageRoots
+#print axioms TuranUniversality.StructuralThree.ScalarData.blockMass_nonneg
+#print axioms TuranUniversality.StructuralThree.ScalarData.blockMass_le_rootMass
+#print axioms TuranUniversality.StructuralThree.ScalarData.averageRoots_nonneg
+#print axioms TuranUniversality.StructuralThree.ScalarData.blockMean_mul_card
+#print axioms TuranUniversality.StructuralThree.ScalarData.sum_averageRoots_mul_sub
+#print axioms TuranUniversality.StructuralThree.ScalarData.codeCoefficient_le_averageRoots
+#print axioms TuranUniversality.StructuralThree.ScalarData.averagingDefect
+#print axioms TuranUniversality.StructuralThree.ScalarData.averagingDefect_nonneg
+#print axioms TuranUniversality.StructuralThree.ScalarData.root_triples_le_averageRoots_defect
+#print axioms TuranUniversality.StructuralThree.ScalarData.root_triples_le_averageRoots
+#print axioms TuranUniversality.StructuralThree.ScalarData.averagingDefect_pos
+#print axioms TuranUniversality.StructuralThree.ScalarData.root_triples_lt_averageRoots
+#print axioms TuranUniversality.StructuralThree.ScalarData.phi_le_averageRoots
+#print axioms TuranUniversality.StructuralThree.ScalarData.phi_lt_averageRoots
+#print axioms TuranUniversality.StructuralThree.ScalarData.blockConstant_of_phi_maximizer
+#print axioms TuranUniversality.StructuralThree.ScalarData.jointPhi
+#print axioms TuranUniversality.StructuralThree.ScalarData.continuous_jointPhi
+#print axioms TuranUniversality.StructuralThree.ScalarData.exists_phi_maximizer
+#print axioms TuranUniversality.StructuralThree.ScalarData.blockConstant_of_jointPhi_maximizer
+#print axioms TuranUniversality.StructuralThree.ScalarData.exists_blockConstant_phi_maximizer
+
 -- TuranUniversality/StructuralThree/RootScalar.lean
 #print axioms TuranUniversality.StructuralThree.ModuleData
 #print axioms TuranUniversality.StructuralThree.ModuleData.correction
@@ -70,3 +220,58 @@ public import TuranUniversality.StructuralThree
 #print axioms TuranUniversality.StructuralThree.ScalarData.root_second_moment
 #print axioms TuranUniversality.StructuralThree.ScalarData.codeCoefficient_centered
 #print axioms TuranUniversality.StructuralThree.ScalarData.phi_centered_expansion
+
+-- TuranUniversality/StructuralThree/SaturationLoss.lean
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.saturationLoss
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.saturationLoss_nonneg
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_eq_sub_losses
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.edgePolynomial_le_phi_add_inner_of_sublinks
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.zero_losses_of_score_eq
+#print axioms TuranUniversality.StructuralThree.SaturatedPresentation.toRGraph_eq_of_score_eq
+
+-- TuranUniversality/StructuralThree/TimeModuleLinks.lean
+#print axioms TuranUniversality.StructuralThree.ModuleData.timeLink
+#print axioms TuranUniversality.StructuralThree.ModuleData.timeLink_subset
+#print axioms TuranUniversality.StructuralThree.ModuleData.timeLink_uniform
+#print axioms TuranUniversality.StructuralThree.ModuleData.timeLink_weight
+#print axioms TuranUniversality.StructuralThree.ModuleData.timeLink_weight_le
+
+-- TuranUniversality/StructuralThree/TimeStars.lean
+#print axioms TuranUniversality.StructuralThree.StarForest
+#print axioms TuranUniversality.StructuralThree.StarForest.recorded
+#print axioms TuranUniversality.StructuralThree.StarForest.recordedPairs
+#print axioms TuranUniversality.StructuralThree.StarForest.pairs
+#print axioms TuranUniversality.StructuralThree.StarForest.defect
+#print axioms TuranUniversality.StructuralThree.StarForest.defect_nonneg
+#print axioms TuranUniversality.StructuralThree.StarForest.recorded_subset_product
+#print axioms TuranUniversality.StructuralThree.StarForest.recordedPairs_subset_completePairs
+#print axioms TuranUniversality.StructuralThree.StarForest.recordedPairs_uniform
+#print axioms TuranUniversality.StructuralThree.StarForest.recordedPairs_subset
+#print axioms TuranUniversality.StructuralThree.StarForest.pairs_subset
+#print axioms TuranUniversality.StructuralThree.StarForest.pairs_uniform
+#print axioms TuranUniversality.StructuralThree.StarForest.center_leaf_disjoint
+#print axioms TuranUniversality.StructuralThree.StarForest.center_recorded_disjoint
+#print axioms TuranUniversality.StructuralThree.StarForest.leaf_recorded_disjoint
+#print axioms TuranUniversality.StructuralThree.StarForest.recordedPairs_weight
+#print axioms TuranUniversality.StructuralThree.StarForest.center_second_moment
+#print axioms TuranUniversality.StructuralThree.StarForest.leaf_cross_weight
+#print axioms TuranUniversality.StructuralThree.StarForest.defect_identity
+#print axioms TuranUniversality.StructuralThree.StarForest.pairs_weight
+
+-- TuranUniversality/StructuralThree/TypedData.lean
+#print axioms TuranUniversality.StructuralThree.typePartition
+#print axioms TuranUniversality.StructuralThree.mem_typePartition
+#print axioms TuranUniversality.StructuralThree.sum_by_types
+#print axioms TuranUniversality.StructuralThree.typeMass_mass
+#print axioms TuranUniversality.StructuralThree.mass_nonneg
+#print axioms TuranUniversality.StructuralThree.ScalarData.sum_moduleWeight
+#print axioms TuranUniversality.StructuralThree.ScalarData.correction_eq_sum_roots
+
+-- TuranUniversality/StructuralThree/TypedModel.lean
+#print axioms TuranUniversality.Weighted.RootedModel.edges_subset_of_links
+#print axioms TuranUniversality.Weighted.RootedModel.toRGraph_edges_mono
+#print axioms TuranUniversality.StructuralThree.TypedModel.links
+#print axioms TuranUniversality.StructuralThree.TypedModel.model
+#print axioms TuranUniversality.StructuralThree.TypedModel.edgePolynomial
+#print axioms TuranUniversality.StructuralThree.TypedModel.edges_subset
+#print axioms TuranUniversality.StructuralThree.TypedModel.edgePolynomial_le
