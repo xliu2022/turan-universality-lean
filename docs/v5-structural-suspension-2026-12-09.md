@@ -213,3 +213,66 @@ V5 manuscript SHA256: 9a6245512416551ffdd1897fce782cb6bf7d52aaab1ba83e26d21bf79f
 **Theorem 1.4 的 ZFC 独立性继续排除在本次工作范围之外。**
 本次没有向 GitHub 推送，也没有改写旧 PALOMAR 入口来冒充新版 Theorem 1.3 已完成。
 
+## 7. 本轮继续落实的三均匀基础
+
+悬挂定理完成后，本轮还实际新增并验证了两个三均匀基础模块：
+
+| 模块 | 已完成内容 |
+| --- | --- |
+| `StructuralThree/CodeCandidates.lean` | 从实际观测到的根对 link 定义全部候选类型；证明码补全不改变候选集合；构造只含已出现边的有限证书；将补全实现为实际 rooted 三图，并证明原边和其余三种边形状保持 |
+| `StructuralThree/RootScalar.lean` | 从实际缺失完美匹配、根块和模块两侧类型集合定义新版 \(\Phi\)；证明单码及歧义码上界、根方差界，以及正文的精确中心化展开 |
+
+正证书满足更统一的上界
+
+\[
+|J|\le m-|\operatorname{candidates}(I)|,\qquad
+J\subseteq I,\qquad
+\operatorname{candidates}(J)=\operatorname{candidates}(I).
+\]
+
+因此确定一个类型只需至多 \(m-1\) 条现有边，证明无合法类型只需至多 \(m\) 条现有边。
+“加边后原声明持续成立”的结论保留必要条件：扩展 link 的候选集合非空。
+若候选变为空，代码证明的是非法性持续成立，不会错误地继续宣称唯一类型。
+
+多项式模块的 `phi_centered_expansion` 只要求根权在实际块内相等、根数为正及总质量为一。
+其系数由真正的匹配补码求和推出，没有把期望恒等式设为输入假设。
+本轮尚未把它等同于完整新计算构造的图分数，也没有证明 localization、全局唯一最大值或代数性。
+
+这两个模块合计 **43 条定理、63 个公开声明**。主证明提交为：
+
+```text
+a492ecbc349e7503ef654a99414f7e755a76ceb8
+```
+
+最终联合构建同时导入悬挂与三均匀基础，**3293 项构建任务通过**；
+两个公理审计合计覆盖 **510 个公开声明**，均只依赖标准公理或不依赖任何公理。
+最终源码检查覆盖 486 个 Lean 文件，仅允许原 Challenge 的三个陈述占位符。
+
+完整复现增加以下命令：
+
+```bash
+lake build TuranUniversality.StructuralSuspension TuranUniversality.StructuralThree
+lake env lean V5StructuralAxioms.lean
+lake env lean V5ThreeAxioms.lean
+python scripts/check-lean-sources.py
+```
+
+为了复用旧的 `Weighted.CodeSystem`，本轮收窄了旧 `Weighted/Baseline.lean`
+的 Mathlib 导入，并为 `Weighted/Symmetric.lean` 补上精确依赖。
+两个旧文件的全部数学定义和证明正文保持原样；相关七个旧模块已经实际重新编译通过。
+
+### 后续工程的两个具体缺口
+
+除了优化与稳定性，新稿的唯一有限计算历史还使用了有限区间的同步机制。
+旧 reset/permutation torus 的实现不能自动提供新稿所需的唯一宽度、固定验证时长及终止可达性结论；
+这部分需要真实构造和证明，不能用一个带有所需性质的抽象“自动机”假设替代。
+
+基准 \(B\) 的代数性也仍需新证明。当前 mathlib 没有可直接调用的实闭域量词消去接口。
+已经整理了“先消除线性约束，再用非退化 Hessian 与多项式系统证明代数性”的替代路线，
+以及用有理格点近似实现有效计算的方案。具体 API 与证明边界见
+[v5-three-uniform-algebraicity-notes.md](v5-three-uniform-algebraicity-notes.md)。
+该文档明确是后续实施设计，不是已通过 Lean 的代数性定理。
+
+最终联合检查记录位于 `docs/verification/v5-final-2026-12-09/`。
+
+

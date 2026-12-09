@@ -1,0 +1,385 @@
+{
+  "modules": 2,
+  "theorems": 43,
+  "declarations": 63,
+  "entries": [
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.candidates",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 32
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.mem_candidates",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 35
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.candidates_empty",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 39
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.candidates_antitone",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 45
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.not_mem_candidates_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 50
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.completion",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 67
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.mem_completion",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 71
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.completion_subset",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 76
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.subset_completion",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 80
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.candidates_completion",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 87
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.completion_idempotent",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 97
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.completion_of_singleton",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 103
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.completion_of_no_candidates",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 110
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.exists_certificate",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 115
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.exists_declaration_certificate",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 142
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.exists_illegal_certificate",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 148
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.certificates",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 155
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.mem_certificates",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 159
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.certificates_nonempty",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 165
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.candidates_subset_of_certificate",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 171
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.declaration_persists",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 180
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.illegality_persists",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 191
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.matchingCode",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 208
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.matchingCode_subset",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 212
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.rootLink_subset_pairs",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 216
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.matching_candidates_eq",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 223
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.present_exclusion_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 236
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.matching_declaration_certificate",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 248
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.matching_illegal_certificate",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 256
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.completedModel",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 264
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.completedModel_rootLink",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 277
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.completedModel_candidates",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 283
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.completedModel_rootTriples",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 289
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.completedModel_dataLink",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 293
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.completedModel_dataTriples",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 298
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.CodeCandidates.edges_subset_completedModel",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/CodeCandidates.lean",
+      "line": 303
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.ModuleData",
+      "kind": "structure",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 32
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.ModuleData.correction",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 39
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.ScalarData",
+      "kind": "structure",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 47
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.rootMass",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 55
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.typeMass",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 57
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.codePairs",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 59
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.codeCoefficient",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 62
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.commonCodePairs",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 67
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.commonCodeCoefficient",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 70
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.ambiguityCap",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 75
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.codeCoefficient_square_identity",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 81
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.codeCoefficient_le",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 94
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.commonCodePairs_subset",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 100
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.commonCodeCoefficient_le",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 106
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.commonCodeCoefficient_le_ambiguous",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 115
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.commonCodeCoefficient_le_cap",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 141
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.actual_ambiguous_rootLink_le_cap",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 149
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.root_triples_bound",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 163
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.ScalarData.moduleRoots",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 173
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.ScalarData.moduleWeight",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 176
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.ScalarData.correction",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 179
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.ScalarData.phi",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 184
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.ScalarData.BlockConstant",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 189
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.ScalarData.codeCoefficient_blockConstant",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 193
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.ScalarData.root_second_moment",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 211
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.ScalarData.codeCoefficient_centered",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 225
+    },
+    {
+      "name": "TuranUniversality.StructuralThree.ScalarData.phi_centered_expansion",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralThree/RootScalar.lean",
+      "line": 238
+    }
+  ]
+}

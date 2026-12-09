@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "new_proof_holes": 0,
+  "new_module_warnings": 0,
+  "legacy_challenge_statement_placeholders": 3,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "checks": [
+    {
+      "name": "suspension",
+      "modules": 53,
+      "theorems": 370,
+      "public_declarations_audited": 447,
+      "axiom_free_declarations": 9,
+      "axiom_audit": "passed"
+    },
+    {
+      "name": "three_uniform_foundations",
+      "modules": 2,
+      "theorems": 43,
+      "public_declarations_audited": 63,
+      "axiom_free_declarations": 0,
+      "axiom_audit": "passed"
+    }
+  ],
+  "aggregate_build_jobs": 3293,
+  "modules": 55,
+  "theorems": 413,
+  "public_declarations_audited": 510,
+  "theorem_9_1": "all_four_conclusions_proved",
+  "theorem_1_3_v5": "not_complete",
+  "theorem_1_4": "excluded",
+  "palomar_comparator": "not_run",
+  "new_primrec_compiler": "not_claimed",
+  "proof_commit": "a492ecbc349e7503ef654a99414f7e755a76ceb8",
+  "suspension_proof_commit": "c4d3e14bc3e971c96e6856e7dd248817bc708690",
+  "branch": "v5-common-frame-continuation",
+  "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "mathlib_commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+}
