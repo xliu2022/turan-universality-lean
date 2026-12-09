@@ -1,0 +1,72 @@
+module
+
+public import TuranUniversality.StructuralThree
+
+/-! Public declaration audit for the verified three-uniform foundations. -/
+
+-- TuranUniversality/StructuralThree/CodeCandidates.lean
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.candidates
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.mem_candidates
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.candidates_empty
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.candidates_antitone
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.not_mem_candidates_iff
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.completion
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.mem_completion
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.completion_subset
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.subset_completion
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.candidates_completion
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.completion_idempotent
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.completion_of_singleton
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.completion_of_no_candidates
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.exists_certificate
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.exists_declaration_certificate
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.exists_illegal_certificate
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.certificates
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.mem_certificates
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.certificates_nonempty
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.candidates_subset_of_certificate
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.declaration_persists
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.illegality_persists
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.matchingCode
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.matchingCode_subset
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.rootLink_subset_pairs
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.matching_candidates_eq
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.present_exclusion_iff
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.matching_declaration_certificate
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.matching_illegal_certificate
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.completedModel
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.completedModel_rootLink
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.completedModel_candidates
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.completedModel_rootTriples
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.completedModel_dataLink
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.completedModel_dataTriples
+#print axioms TuranUniversality.StructuralThree.CodeCandidates.edges_subset_completedModel
+
+-- TuranUniversality/StructuralThree/RootScalar.lean
+#print axioms TuranUniversality.StructuralThree.ModuleData
+#print axioms TuranUniversality.StructuralThree.ModuleData.correction
+#print axioms TuranUniversality.StructuralThree.ScalarData
+#print axioms TuranUniversality.StructuralThree.rootMass
+#print axioms TuranUniversality.StructuralThree.typeMass
+#print axioms TuranUniversality.StructuralThree.codePairs
+#print axioms TuranUniversality.StructuralThree.codeCoefficient
+#print axioms TuranUniversality.StructuralThree.commonCodePairs
+#print axioms TuranUniversality.StructuralThree.commonCodeCoefficient
+#print axioms TuranUniversality.StructuralThree.ambiguityCap
+#print axioms TuranUniversality.StructuralThree.codeCoefficient_square_identity
+#print axioms TuranUniversality.StructuralThree.codeCoefficient_le
+#print axioms TuranUniversality.StructuralThree.commonCodePairs_subset
+#print axioms TuranUniversality.StructuralThree.commonCodeCoefficient_le
+#print axioms TuranUniversality.StructuralThree.commonCodeCoefficient_le_ambiguous
+#print axioms TuranUniversality.StructuralThree.commonCodeCoefficient_le_cap
+#print axioms TuranUniversality.StructuralThree.actual_ambiguous_rootLink_le_cap
+#print axioms TuranUniversality.StructuralThree.root_triples_bound
+#print axioms TuranUniversality.StructuralThree.ScalarData.moduleRoots
+#print axioms TuranUniversality.StructuralThree.ScalarData.moduleWeight
+#print axioms TuranUniversality.StructuralThree.ScalarData.correction
+#print axioms TuranUniversality.StructuralThree.ScalarData.phi
+#print axioms TuranUniversality.StructuralThree.ScalarData.BlockConstant
+#print axioms TuranUniversality.StructuralThree.ScalarData.codeCoefficient_blockConstant
+#print axioms TuranUniversality.StructuralThree.ScalarData.root_second_moment
+#print axioms TuranUniversality.StructuralThree.ScalarData.codeCoefficient_centered
+#print axioms TuranUniversality.StructuralThree.ScalarData.phi_centered_expansion
