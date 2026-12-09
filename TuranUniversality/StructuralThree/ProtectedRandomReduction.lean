@@ -5,6 +5,7 @@ public import TuranUniversality.StructuralThree.FiniteCloneLaw
 public import TuranUniversality.StructuralThree.FiniteLawAttach
 public import TuranUniversality.StructuralThree.FiniteLawTransfer
 public import TuranUniversality.StructuralThree.ProtectedPayloadGraph
+public import TuranUniversality.StructuralThree.PositivePatternLegality
 
 @[expose] public section
 
@@ -39,6 +40,8 @@ structure Certificate (G : RGraph V r) (D U : Finset V) (κ : ℝ) (x : V → �
   reduced : law.All (fun s => FiniteDecoratedReduction.Reduced G D s.2)
   outside : law.All (fun s => ∀ v ∉ D, s.2 v = x v)
   single_endpoint : law.All (fun s => ∀ v ∈ U, v ≠ s.1 → s.2 v = 0)
+  support_subset : law.All (fun s =>
+    RandomMerge.positiveSupport s.2 ⊆ RandomMerge.positiveSupport x)
   mean_coordinate : ∀ v, law.expect (fun s => s.2 v) = x v
   mean_active : law.expect (fun s => s.2 s.1) = RandomClone.mass x U
   mean_outer : law.expect (fun s => G.edgePolynomial s.2) = G.edgePolynomial x
@@ -69,6 +72,7 @@ theorem exists_certificate (G : RGraph V r) (D U : Finset V) (hUD : U ⊆ D)
     reduced := ?_
     outside := ?_
     single_endpoint := ?_
+    support_subset := ?_
     mean_coordinate := ?_
     mean_active := ?_
     mean_outer := ?_
@@ -103,6 +107,17 @@ theorem exists_certificate (G : RGraph V r) (D U : Finset V) (hUD : U ⊆ D)
     apply (FiniteLaw.all_iff_forall_leaf _ _).mpr
     intro y hy v hv hvu
     exact ((C u).zero_stays_zero (RandomClone.weights_other x U u.val v hv hvu)).of_leaf hy
+  · apply (FiniteLaw.all_bind _ _ _).mpr
+    apply ν.all_of_forall
+    intro u
+    apply (FiniteLaw.all_map _ _ _).mpr
+    apply (C u).support_subset.imp
+    intro y hy
+    apply hy.trans
+    intro v hv
+    apply (RandomMerge.mem_positiveSupport x v).mpr
+    exact PositiveSupport.clone_positive_subset x U u.val u.property.2 v
+      ((RandomMerge.mem_positiveSupport _ v).mp hv)
   · intro v
     rw [FiniteLaw.expect_bind]
     calc

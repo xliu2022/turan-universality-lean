@@ -21,6 +21,8 @@ public import TuranUniversality.StructuralThree.ActiveFirstReduction
 public import TuranUniversality.StructuralThree.ActiveFirstCompletion
 public import TuranUniversality.StructuralThree.ProtectedActiveRigidity
 public import TuranUniversality.StructuralThree.InnerEndpoints
+public import TuranUniversality.StructuralThree.GuardedReductionBridge
+public import TuranUniversality.StructuralThree.GuardedRootCode
 
 /-! Verified finite codes, actual declared/ambiguous graph scores, root
 averaging, explicit fine localization, the unique positive macro maximizer,

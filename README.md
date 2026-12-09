@@ -29,6 +29,8 @@ Finite protected random reduction is now proved at the level of actual finite gr
 
 The strengthened V5 Theorem 1.3 remains incomplete: the concrete root-code family and causal grammar, extraction of legal graphs, the uniform inner gap from the target forbidden family, the actual computational core forced by positive gain, completed-profile uniqueness, final two-phase classification, and original-vertex edit stability still need proofs. The theorems take actual finite code data, compatibility, and explicit numerical thresholds; the new physical-graph results additionally take the actual inner graph's Lagrangian gap. Theorem 1.4 is excluded. The existing registry/comparator entry and results below remain the V4 statements.
 
+**Uncompiled continuation (2026-12-09):** the local `v5-guarded-positive-bridge` checkpoint drafts a finite positive-pattern legality bridge for arbitrary-map outer-row cloning and the existing two-stage weighted reduction. It adds eight modules and a positive-support invariant to the actual reduction certificate. See [the scope and verification boundary](docs/v5-guarded-legality-bridge-2026-12-09.md). This checkpoint has only passed source-policy and small-model semantic tests; **Lean/Lake compilation and kernel/audit checks have not been run on these changes**. It does not certify the full V5 guarded grammar or Theorem 1.3.
+
 ## Results
 
 | Paper result | Formal theorem in `Solution.lean` | Mathematical content |
