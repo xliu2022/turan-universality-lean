@@ -1,0 +1,40 @@
+{
+  "baseline": "5e1d8c39213e32f052f35cb1adec06ff169e0e4d",
+  "groups": {
+    "three": {
+      "modules": 429,
+      "declarations": 4618,
+      "theorems": 3554
+    },
+    "suspension": {
+      "modules": 56,
+      "declarations": 453,
+      "theorems": 376
+    },
+    "computation": {
+      "modules": 80,
+      "declarations": 1153,
+      "theorems": 815
+    },
+    "effective": {
+      "modules": 80,
+      "declarations": 944,
+      "theorems": 646
+    },
+    "target": {
+      "modules": 1,
+      "declarations": 9,
+      "theorems": 3
+    }
+  },
+  "public_count": 7177,
+  "generator_sha256": "e8f46dbf47fe3805c6bd96a8a52e6f4b01c2c6221849dcdb79afbc155dea3f2a",
+  "excluded_active_sources": [
+    "TuranUniversality/StructuralThree/ClockedCoveredAmbiguity.lean",
+    "TuranUniversality/StructuralThree/ClockedExtensionCutoff.lean",
+    "TuranUniversality/StructuralThree/ClockedFiniteExtension.lean",
+    "TuranUniversality/StructuralThree/ClockedRawAmbiguity.lean",
+    "TuranUniversality/StructuralThree/ClockedResultAmbiguity.lean"
+  ],
+  "target_status": "definition only; structuralV5Statement is not proved"
+}

@@ -1,0 +1,17 @@
+'TuranUniversality.Registry.StructuralV5.ExactTwoPhases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Registry.StructuralV5.exactTwoPhases_separator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Registry.StructuralV5.exactTwoPhases_not_singleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Registry.StructuralV5.InnerDichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Registry.StructuralV5.FamilyRankSpecification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Registry.StructuralV5.RankSpecification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Registry.StructuralV5.StatementFor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Registry.StructuralV5.statementFor_rank_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Registry.structuralV5Statement' depends on axioms: [propext, Classical.choice, Quot.sound]

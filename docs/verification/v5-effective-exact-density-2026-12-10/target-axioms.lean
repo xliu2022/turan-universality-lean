@@ -1,0 +1,15 @@
+module
+
+import TuranUniversality.RegistryStructuralV5Statement
+
+set_option maxRecDepth 16000
+
+#print axioms TuranUniversality.Registry.StructuralV5.ExactTwoPhases
+#print axioms TuranUniversality.Registry.StructuralV5.exactTwoPhases_separator
+#print axioms TuranUniversality.Registry.StructuralV5.exactTwoPhases_not_singleton
+#print axioms TuranUniversality.Registry.StructuralV5.InnerDichotomy
+#print axioms TuranUniversality.Registry.StructuralV5.FamilyRankSpecification
+#print axioms TuranUniversality.Registry.StructuralV5.RankSpecification
+#print axioms TuranUniversality.Registry.StructuralV5.StatementFor
+#print axioms TuranUniversality.Registry.StructuralV5.statementFor_rank_three
+#print axioms TuranUniversality.Registry.structuralV5Statement

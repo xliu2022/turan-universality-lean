@@ -6,6 +6,7 @@ public import TuranUniversality.StructuralThree.ActiveFirstRigidity
 public import TuranUniversality.StructuralThree.ActualAmbiguityEnvelope
 public import TuranUniversality.StructuralThree.ActualCandidatePartition
 public import TuranUniversality.StructuralThree.ActualCodeCompletion
+public import TuranUniversality.StructuralThree.ActualDeclaredGap
 public import TuranUniversality.StructuralThree.ActualDeclaredNormalization
 public import TuranUniversality.StructuralThree.ActualDeclaredScore
 public import TuranUniversality.StructuralThree.ActualDecoratedAmbiguityDeletion
@@ -45,23 +46,36 @@ public import TuranUniversality.StructuralThree.CausalWindowSemantics
 public import TuranUniversality.StructuralThree.CleanGuardedCloning
 public import TuranUniversality.StructuralThree.CleanedEndpointCodes
 public import TuranUniversality.StructuralThree.CleanedProtectedReduction
+public import TuranUniversality.StructuralThree.ClockedBaselineTests
+public import TuranUniversality.StructuralThree.ClockedCommonFrames
+public import TuranUniversality.StructuralThree.ClockedCompletedUpper
+public import TuranUniversality.StructuralThree.ClockedCompletionLoss
 public import TuranUniversality.StructuralThree.ClockedCoreCompleteness
 public import TuranUniversality.StructuralThree.ClockedCoreTables
+public import TuranUniversality.StructuralThree.ClockedExactDensity
+public import TuranUniversality.StructuralThree.ClockedFiniteTests
 public import TuranUniversality.StructuralThree.ClockedFixedParameters
 public import TuranUniversality.StructuralThree.ClockedFrameBounds
 public import TuranUniversality.StructuralThree.ClockedFramePinning
+public import TuranUniversality.StructuralThree.ClockedGlobalUpper
 public import TuranUniversality.StructuralThree.ClockedHaltingLower
 public import TuranUniversality.StructuralThree.ClockedOrdinaryDensity
 public import TuranUniversality.StructuralThree.ClockedOrdinaryUpper
+public import TuranUniversality.StructuralThree.ClockedPhaseModel
 public import TuranUniversality.StructuralThree.ClockedPhaseTests
 public import TuranUniversality.StructuralThree.ClockedPhysicalCore
+public import TuranUniversality.StructuralThree.ClockedRawLaw
+public import TuranUniversality.StructuralThree.ClockedRawPositiveInner
 public import TuranUniversality.StructuralThree.ClockedReservoirLegality
+public import TuranUniversality.StructuralThree.ClockedRoleFrames
 public import TuranUniversality.StructuralThree.ClockedRootRepresentatives
+public import TuranUniversality.StructuralThree.ClockedSubstitutionTests
 public import TuranUniversality.StructuralThree.ClockedWordHalting
 public import TuranUniversality.StructuralThree.CoarseEnvelope
 public import TuranUniversality.StructuralThree.CodeCandidates
 public import TuranUniversality.StructuralThree.CodeCliqueBound
 public import TuranUniversality.StructuralThree.CodeInclusions
+public import TuranUniversality.StructuralThree.CommonCodePairs
 public import TuranUniversality.StructuralThree.CommutingHorizontalRows
 public import TuranUniversality.StructuralThree.CompiledGuardedReduction
 public import TuranUniversality.StructuralThree.CompletedAnchor
@@ -69,9 +83,11 @@ public import TuranUniversality.StructuralThree.CompletedBounds
 public import TuranUniversality.StructuralThree.CompletedConvergence
 public import TuranUniversality.StructuralThree.CompletedCorePositivity
 public import TuranUniversality.StructuralThree.CompletedCrossTerms
+public import TuranUniversality.StructuralThree.CompletedDensityCoefficient
 public import TuranUniversality.StructuralThree.CompletedEnergyBounds
 public import TuranUniversality.StructuralThree.CompletedMidpoint
 public import TuranUniversality.StructuralThree.CompletedOrdinaryLower
+public import TuranUniversality.StructuralThree.CompletedPhaseAmplitude
 public import TuranUniversality.StructuralThree.CompletedPhaseOptimizers
 public import TuranUniversality.StructuralThree.CompletedPhaseSymmetry
 public import TuranUniversality.StructuralThree.CompletedPhysicalRelations
@@ -84,6 +100,7 @@ public import TuranUniversality.StructuralThree.ComputationalArrows
 public import TuranUniversality.StructuralThree.ComputationalGrammar
 public import TuranUniversality.StructuralThree.ComputationalSemantics
 public import TuranUniversality.StructuralThree.ConcreteInnerGap
+public import TuranUniversality.StructuralThree.CoreReservoirComparison
 public import TuranUniversality.StructuralThree.CorrectionBounds
 public import TuranUniversality.StructuralThree.CorrectionCurvature
 public import TuranUniversality.StructuralThree.CurvatureArithmetic
@@ -97,8 +114,10 @@ public import TuranUniversality.StructuralThree.CylinderNormalizedEnergy
 public import TuranUniversality.StructuralThree.CylinderPhaseLegality
 public import TuranUniversality.StructuralThree.CylinderPhaseSymmetry
 public import TuranUniversality.StructuralThree.CylinderPhysicalModel
+public import TuranUniversality.StructuralThree.CylinderPhysicalModuleDefect
 public import TuranUniversality.StructuralThree.CylinderPhysicalOscillation
 public import TuranUniversality.StructuralThree.CylinderPhysicalPresentation
+public import TuranUniversality.StructuralThree.CylinderPhysicalTransport
 public import TuranUniversality.StructuralThree.CylinderPhysicalTyping
 public import TuranUniversality.StructuralThree.CylinderReservoirCausal
 public import TuranUniversality.StructuralThree.CylinderReservoirComputational
@@ -206,6 +225,7 @@ public import TuranUniversality.StructuralThree.MatchingCoreLinks
 public import TuranUniversality.StructuralThree.MatchingPortBounds
 public import TuranUniversality.StructuralThree.ModuleDomains
 public import TuranUniversality.StructuralThree.ModuleLinks
+public import TuranUniversality.StructuralThree.ModulePairSemantics
 public import TuranUniversality.StructuralThree.ModuleRelations
 public import TuranUniversality.StructuralThree.NondegenerateAlgebraic
 public import TuranUniversality.StructuralThree.OrdinaryClockedGain
@@ -214,6 +234,8 @@ public import TuranUniversality.StructuralThree.OrdinaryConcreteDeclaredReductio
 public import TuranUniversality.StructuralThree.OrdinaryDeclaredReduction
 public import TuranUniversality.StructuralThree.OrdinaryDecoratedReduction
 public import TuranUniversality.StructuralThree.OrdinaryDecoratedSupport
+public import TuranUniversality.StructuralThree.OrdinaryFrameDensity
+public import TuranUniversality.StructuralThree.OrdinaryFrameLocalization
 public import TuranUniversality.StructuralThree.OrdinaryMachineGain
 public import TuranUniversality.StructuralThree.OrdinaryPhaseTests
 public import TuranUniversality.StructuralThree.OrdinaryRootElimination
@@ -233,6 +255,10 @@ public import TuranUniversality.StructuralThree.PhaseEnergy
 public import TuranUniversality.StructuralThree.PhasePathEnergy
 public import TuranUniversality.StructuralThree.PhaseRelations
 public import TuranUniversality.StructuralThree.PhaseTemplates
+public import TuranUniversality.StructuralThree.PhaseTestCounting
+public import TuranUniversality.StructuralThree.PhaseTestOuter
+public import TuranUniversality.StructuralThree.PhaseTestRealization
+public import TuranUniversality.StructuralThree.PhaseTestSupport
 public import TuranUniversality.StructuralThree.PhaseZeroEnergy
 public import TuranUniversality.StructuralThree.PhysicalAmbiguityDeletion
 public import TuranUniversality.StructuralThree.PhysicalAmbiguityRemoval
@@ -245,6 +271,8 @@ public import TuranUniversality.StructuralThree.PhysicalHomogeneity
 public import TuranUniversality.StructuralThree.PhysicalLocalization
 public import TuranUniversality.StructuralThree.PhysicalPolarization
 public import TuranUniversality.StructuralThree.PhysicalScore
+public import TuranUniversality.StructuralThree.PhysicalSubcoreBounds
+public import TuranUniversality.StructuralThree.PhysicalSubcoreRemainder
 public import TuranUniversality.StructuralThree.PhysicalZeroDefect
 public import TuranUniversality.StructuralThree.PolynomialCalculus
 public import TuranUniversality.StructuralThree.PositiveDataEndpointSet
@@ -281,6 +309,10 @@ public import TuranUniversality.StructuralThree.RigidPhaseSymmetry
 public import TuranUniversality.StructuralThree.RigidPhysicalCodes
 public import TuranUniversality.StructuralThree.RigidScalarConstruction
 public import TuranUniversality.StructuralThree.RigidStructuralParameters
+public import TuranUniversality.StructuralThree.RoleSubstitution
+public import TuranUniversality.StructuralThree.RoleSubstitutionFreeLimits
+public import TuranUniversality.StructuralThree.RoleSubstitutionLimits
+public import TuranUniversality.StructuralThree.RoleSubstitutionProfiles
 public import TuranUniversality.StructuralThree.RootAveraging
 public import TuranUniversality.StructuralThree.RootBlockSymmetry
 public import TuranUniversality.StructuralThree.RootBlockUnion
@@ -318,11 +350,13 @@ public import TuranUniversality.StructuralThree.RootedPatternTransport
 public import TuranUniversality.StructuralThree.RootedPatternUnion
 public import TuranUniversality.StructuralThree.RootedPositivePatterns
 public import TuranUniversality.StructuralThree.RootedRandomReduction
+public import TuranUniversality.StructuralThree.RootedRoleWitness
 public import TuranUniversality.StructuralThree.RootedRootRelabel
 public import TuranUniversality.StructuralThree.RootedStrictCompiler
 public import TuranUniversality.StructuralThree.RootedStrictComplete
 public import TuranUniversality.StructuralThree.RootedWeightedSupremum
 public import TuranUniversality.StructuralThree.SaturatedIncidenceSemantics
+public import TuranUniversality.StructuralThree.SaturatedPairEdges
 public import TuranUniversality.StructuralThree.SaturatedReservoirExtension
 public import TuranUniversality.StructuralThree.SaturationLoss
 public import TuranUniversality.StructuralThree.SigmaPairingCycles
@@ -337,13 +371,19 @@ public import TuranUniversality.StructuralThree.StructuralCausalCylinder
 public import TuranUniversality.StructuralThree.StructuralCausalRules
 public import TuranUniversality.StructuralThree.StructuralCausalTermination
 public import TuranUniversality.StructuralThree.StructuralClockedCanonical
+public import TuranUniversality.StructuralThree.StructuralClockedCanonicalScore
+public import TuranUniversality.StructuralThree.StructuralClockedCompleted
 public import TuranUniversality.StructuralThree.StructuralClockedGain
 public import TuranUniversality.StructuralThree.StructuralClockedHistory
+public import TuranUniversality.StructuralThree.StructuralClockedLabeling
 public import TuranUniversality.StructuralThree.StructuralClockedMachine
 public import TuranUniversality.StructuralThree.StructuralClockedMachineSemantics
 public import TuranUniversality.StructuralThree.StructuralClockedPrimitive
+public import TuranUniversality.StructuralThree.StructuralClockedUpper
+public import TuranUniversality.StructuralThree.StructuralCylinderDefect
 public import TuranUniversality.StructuralThree.StructuralCylinderEmbedding
 public import TuranUniversality.StructuralThree.StructuralCylinderPorts
+public import TuranUniversality.StructuralThree.StructuralCylinderRelations
 public import TuranUniversality.StructuralThree.StructuralDecoratedCylinder
 public import TuranUniversality.StructuralThree.StructuralEffectiveCompletion
 public import TuranUniversality.StructuralThree.StructuralFixedBounds
@@ -379,6 +419,7 @@ public import TuranUniversality.StructuralThree.StructuralZeroMasterComponents
 public import TuranUniversality.StructuralThree.SubgraphDeletionPath
 public import TuranUniversality.StructuralThree.SummableCausalComponents
 public import TuranUniversality.StructuralThree.SupportEdgeLoss
+public import TuranUniversality.StructuralThree.ThreeSlotDensity
 public import TuranUniversality.StructuralThree.TimeModuleLinks
 public import TuranUniversality.StructuralThree.TimeStars
 public import TuranUniversality.StructuralThree.TwoLeafTimeLinks
@@ -388,20 +429,3 @@ public import TuranUniversality.StructuralThree.TypedDeclarations
 public import TuranUniversality.StructuralThree.TypedModel
 public import TuranUniversality.StructuralThree.VerticalEffectiveEnergy
 public import TuranUniversality.StructuralThree.ZeroCylinderGeometry
-
-/-! # V5 three-uniform continuation
-
-The actual ordinary family now has a fixed algebraic baseline in (3/4,1).
-Its density equals that baseline on nonhalting inputs. The proof connects
-ordinary graph reduction, actual ambiguity deletion, macro localization,
-finite causal-cylinder extraction, and the fixed universal machine.
-
-The finite completed simplex attains its maximum, and inserting a positive
-zero-defect core gives strict gain. The actual rigid single-block catalogue
-is constructed. The full halting direction, global rigid block assembly,
-canonical clocked machine product, completed-profile uniqueness, full
-extremal-space classification, original-vertex edit stability, and outer
-compiler effectivity are still separate obligations.
-
-This aggregate does not assert the strengthened Theorem 1.3.
--/

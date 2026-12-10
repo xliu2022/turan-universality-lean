@@ -1,0 +1,152 @@
+{
+  "checkpoint": "v5-effective-exact-density-2026-12-10",
+  "baseline": "5e1d8c39213e32f052f35cb1adec06ff169e0e4d",
+  "full_strengthened_theorem_1_3_proved": false,
+  "target": "TuranUniversality.Registry.structuralV5Statement",
+  "unconditional_results": [
+    "TuranUniversality.Effective.ClockedOrdinaryCompiler.primitive_recursive_density_dichotomy",
+    "TuranUniversality.StructuralThree.ClockedExactDensity.halting_optimizers_exact_density"
+  ],
+  "groups": {
+    "three": {
+      "modules": 429,
+      "declarations": 4618,
+      "theorems": 3554
+    },
+    "suspension": {
+      "modules": 56,
+      "declarations": 453,
+      "theorems": 376
+    },
+    "computation": {
+      "modules": 80,
+      "declarations": 1153,
+      "theorems": 815
+    },
+    "effective": {
+      "modules": 80,
+      "declarations": 944,
+      "theorems": 646
+    },
+    "target": {
+      "modules": 1,
+      "declarations": 9,
+      "theorems": 3
+    }
+  },
+  "public_count": 7177,
+  "axiom_audit": {
+    "baseline": "5e1d8c39213e32f052f35cb1adec06ff169e0e4d",
+    "groups": {
+      "three": {
+        "expected": 4618,
+        "observed": 4618,
+        "all_covered_once": true,
+        "standard_axioms_only": true,
+        "axiom_set_counts": {
+          "Classical.choice, Quot.sound, propext": 4398,
+          "Classical.choice, propext": 1,
+          "Quot.sound": 4,
+          "Quot.sound, propext": 85,
+          "none": 86,
+          "propext": 44
+        },
+        "log_sha256": "f2933702968e15a88d21cb7cdc7cf7fff007651c728aafb50f33ec5fcef84071"
+      },
+      "suspension": {
+        "expected": 453,
+        "observed": 453,
+        "all_covered_once": true,
+        "standard_axioms_only": true,
+        "axiom_set_counts": {
+          "Classical.choice, Quot.sound, propext": 430,
+          "Quot.sound": 4,
+          "Quot.sound, propext": 6,
+          "none": 9,
+          "propext": 4
+        },
+        "log_sha256": "306517113889531d8ec4c9e587ff90a7705b439b666a3c54d823437abbf4f646"
+      },
+      "computation": {
+        "expected": 1153,
+        "observed": 1153,
+        "all_covered_once": true,
+        "standard_axioms_only": true,
+        "axiom_set_counts": {
+          "Classical.choice, Quot.sound": 1,
+          "Classical.choice, Quot.sound, propext": 592,
+          "Quot.sound": 1,
+          "Quot.sound, propext": 224,
+          "none": 176,
+          "propext": 159
+        },
+        "log_sha256": "6847f94401f40559a4c27461dea77c59ab35f8e800a637b592e9a8b7d99e7cc3"
+      },
+      "effective": {
+        "expected": 944,
+        "observed": 944,
+        "all_covered_once": true,
+        "standard_axioms_only": true,
+        "axiom_set_counts": {
+          "Classical.choice, Quot.sound, propext": 733,
+          "Quot.sound": 1,
+          "Quot.sound, propext": 56,
+          "none": 73,
+          "propext": 81
+        },
+        "log_sha256": "79bb90a0aaceb5db2cc5d2109fbe07102217ad75e224f368aef4d14fe3a64cc0"
+      },
+      "target": {
+        "expected": 9,
+        "observed": 9,
+        "all_covered_once": true,
+        "standard_axioms_only": true,
+        "axiom_set_counts": {
+          "Classical.choice, Quot.sound, propext": 9
+        },
+        "log_sha256": "6be8ca73d9cfacf7f4a38e489f19ae26e67c6266a14e8c67b85acffa3b5f08cb"
+      }
+    },
+    "all_covered_once": true,
+    "standard_axioms_only": true,
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "target_proved": false
+  },
+  "preserved_files": 953,
+  "allowed_old_source_change": "StructuralThree.lean import aggregate only; all previous proof sources and control files byte-identical.",
+  "aggregate_build": {
+    "success": true,
+    "jobs": 4284,
+    "targets": [
+      "TuranUniversality",
+      "Solution",
+      "TuranUniversality.StructuralThree",
+      "all 646 frozen audited modules"
+    ]
+  },
+  "lean_version": "4.35.0-rc2",
+  "lean_commit": "11acb17ec6b07a8f9e9173e6845197929540936b",
+  "mathlib_commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "manuscript_sha256": "9a6245512416551ffdd1897fce782cb6bf7d52aaab1ba83e26d21bf79f41e291",
+  "completed_in_this_checkpoint": [
+    "actual input-dependent primitive recursive ordinary compiler, semantic equivalences and density dichotomy",
+    "global completed polynomial upper bound for every ordinary hom-free graph at arbitrary probability weights",
+    "exact halting ordinary density for both old and effective families, equal to 6 times the actual common completed optimum",
+    "actual positive phase test amplitude, zero opposite test density, invariant under arbitrary legal inner substitution",
+    "generic finite multiset role substitution, continuous profile map and actual finite-model-to-ordinary-free-limit transfer",
+    "fixed-original-graph probability law and same-original-weight completion-loss bounds"
+  ],
+  "remaining": [
+    "whole ordinary extremal-space classification and exhaustion",
+    "actual finite multiset role patterns and balanced rounding",
+    "inner readback, injectivity and homeomorphism onto each entire phase",
+    "original-vertex near-extremal edit stability",
+    "assemble structuralV5Statement and instantiate every rank r >= 3"
+  ],
+  "not_in_checkpoint": "Only frozen audited sources are committed. Later active files are omitted.",
+  "source_policy": "Checked 1006 Lean sources; no proof holes outside the 3 declared Challenge placeholders."
+}
