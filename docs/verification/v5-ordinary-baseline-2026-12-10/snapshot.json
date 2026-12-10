@@ -1,0 +1,33 @@
+{
+  "baseline": "b2a3b75c31fa5eeef450cf91de395ce8186b99b1",
+  "groups": {
+    "three": {
+      "modules": 305,
+      "declarations": 3667,
+      "theorems": 2838
+    },
+    "suspension": {
+      "modules": 56,
+      "declarations": 453,
+      "theorems": 376
+    },
+    "computation": {
+      "modules": 51,
+      "declarations": 787,
+      "theorems": 542
+    },
+    "target": {
+      "modules": 1,
+      "declarations": 9,
+      "theorems": 3
+    }
+  },
+  "public_count": 4916,
+  "generator_sha256": "85a97e7a7038c2286cd1e58cfa9ef667dc6086d0c053aa00e298f188a0803c3c",
+  "excluded_active_sources": [
+    "TuranUniversality/StructuralThree/DisjointCycleBlocks.lean",
+    "TuranUniversality/StructuralThree/SigmaPairingCycles.lean",
+    "TuranUniversality/StructuralThree/SigmaPerfectPairing.lean"
+  ],
+  "target_status": "definition only; structuralV5Statement is not proved"
+}

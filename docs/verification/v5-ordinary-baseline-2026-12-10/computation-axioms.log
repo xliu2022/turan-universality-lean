@@ -1,0 +1,1146 @@
+'TuranUniversality.Computation.BinaryWord' does not depend on any axioms
+'TuranUniversality.Computation.encodeWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.decodeWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.decodeWord_encodeWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.encodeWord_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.encodeWord_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.decodeWord_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.binaryValue' does not depend on any axioms
+'TuranUniversality.Computation.binaryValue_nil' does not depend on any axioms
+'TuranUniversality.Computation.binaryValue_false_cons' does not depend on any axioms
+'TuranUniversality.Computation.binaryValue_true_cons' does not depend on any axioms
+'TuranUniversality.Computation.incrementBits' does not depend on any axioms
+'TuranUniversality.Computation.binaryValue_incrementBits' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.binaryEncode' does not depend on any axioms
+'TuranUniversality.Computation.binaryEncode_zero' does not depend on any axioms
+'TuranUniversality.Computation.binaryEncode_succ' does not depend on any axioms
+'TuranUniversality.Computation.binaryValue_binaryEncode' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.binaryEncode_injective' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.binaryValue_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.incrementBits_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.binaryEncode_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.WindowConfig.width' does not depend on any axioms
+'TuranUniversality.Computation.WindowConfig.width_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.WindowConfig.width_step' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.WindowConfig.width_reaches' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Cellular.InBounds' does not depend on any axioms
+'TuranUniversality.Computation.Cellular.blankCell' does not depend on any axioms
+'TuranUniversality.Computation.Cellular.Headless' does not depend on any axioms
+'TuranUniversality.Computation.Cellular.Supported' does not depend on any axioms
+'TuranUniversality.Computation.Cellular.truncate' does not depend on any axioms
+'TuranUniversality.Computation.Cellular.boundedUpdate' depends on axioms: [propext]
+'TuranUniversality.Computation.Cellular.truncate_supported' depends on axioms: [propext]
+'TuranUniversality.Computation.Cellular.truncate_eq' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Cellular.truncate_headless' depends on axioms: [propext]
+'TuranUniversality.Computation.Cellular.update_headless' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Cellular.boundedUpdate_headless' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Cellular.windowRow_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Cellular.windowRow_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Cellular.boundedUpdate_window_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Cellular.boundedUpdate_window_halt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Cellular.truncate_row_headless' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Cellular.boundedUpdate_overflow_headless' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Cellular.bounded_iterate_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Cellular.HasHaltingHead' does not depend on any axioms
+'TuranUniversality.Computation.Cellular.headless_no_haltingHead' does not depend on any axioms
+'TuranUniversality.Computation.Cellular.haltingHead_windowRow_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Cellular.bounded_iterate_of_reaches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Cellular.halts_iff_bounded_cellular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Cellular.FiniteRow' does not depend on any axioms
+'TuranUniversality.Computation.Cellular.extend' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Cellular.restrict' does not depend on any axioms
+'TuranUniversality.Computation.Cellular.extend_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Cellular.extend_restrict' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Cellular.extend_supported' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Cellular.finiteUpdate' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Cellular.extend_finiteUpdate' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Cellular.extend_finite_iterate' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Cellular.FiniteHaltingHead' does not depend on any axioms
+'TuranUniversality.Computation.Cellular.finiteHaltingHead_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Cellular.halts_iff_finite_cellular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.CausalLocalSystem.Stage' does not depend on any axioms
+'TuranUniversality.Computation.CausalLocalSystem.State' does not depend on any axioms
+'TuranUniversality.Computation.CausalLocalSystem.initial' does not depend on any axioms
+'TuranUniversality.Computation.CausalLocalSystem.terminal' does not depend on any axioms
+'TuranUniversality.Computation.CausalLocalSystem.seed' depends on axioms: [propext]
+'TuranUniversality.Computation.CausalLocalSystem.Consistent' depends on axioms: [propext]
+'TuranUniversality.Computation.CausalLocalSystem.Advance' depends on axioms: [propext]
+'TuranUniversality.Computation.CausalLocalSystem.Horizontal' depends on axioms: [propext]
+'TuranUniversality.Computation.CausalLocalSystem.Evolution' depends on axioms: [propext]
+'TuranUniversality.Computation.CausalLocalSystem.advance_active' depends on axioms: [propext]
+'TuranUniversality.Computation.CausalLocalSystem.consistent_active' depends on axioms: [propext]
+'TuranUniversality.Computation.CausalLocalSystem.horizontalTable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.CausalLocalSystem.transitionTable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.CausalLocalSystem.mem_horizontalTable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.CausalLocalSystem.mem_transitionTable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.CausalLocalSystem.inputSymbols' does not depend on any axioms
+'TuranUniversality.Computation.CausalLocalSystem.prefixTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.CausalLocalSystem.mem_prefixTable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.CausalLocalSystem.Frame' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.CausalLocalSystem.Frame.toFrame' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.CausalLocalSystem.Frame.phase' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.CausalLocalSystem.Frame.phase_eq' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.CausalLocalSystem.Frame.consistent' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.CausalLocalSystem.Frame.initial_dynamic' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.CausalLocalSystem.Frame.terminal_dynamic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.CausalLocalSystem.Frame.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.CausalLocalSystem.Frame.static_eq_of_evolution' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.CausalLocalSystem.Frame.input_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.CausalLocalSystem.Frame.input_valid_of_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.CausalLocalSystem.trace_halts_of_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.CausalLocalSystem.trace_halts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.CausalRun.Active' does not depend on any axioms
+'TuranUniversality.Computation.CausalRun.LocalStep' depends on axioms: [propext]
+'TuranUniversality.Computation.CausalRun.Step' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.CausalRun.step_to_resetStep' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.CausalRun.step_iff' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.CausalRun.step_initial' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.CausalRun.step_from_running' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.CausalRun.step_running' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.CausalRun.terminal_no_successor' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.CausalRun.Accepts' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.CausalRun.accepts_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.CausalRun.running_iterations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.CausalRun.accepts_of_unique_halting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.CausalRun.halts_iff_accepts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.CausalRun.finite_valid_accepts_halts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.CausalRun.exists_finite_causal_interpreter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.CausalLocalSystem.seed_isStart' depends on axioms: [propext]
+'TuranUniversality.Computation.CausalLocalSystem.AfterStart' depends on axioms: [propext]
+'TuranUniversality.Computation.CausalLocalSystem.afterStart_not_start' depends on axioms: [propext]
+'TuranUniversality.Computation.CausalLocalSystem.start_successor' depends on axioms: [propext]
+'TuranUniversality.Computation.CausalLocalSystem.afterStart_successor' depends on axioms: [propext]
+'TuranUniversality.Computation.CausalLocalSystem.rightWall_successor' depends on axioms: [propext]
+'TuranUniversality.Computation.CausalLocalSystem.leftWall_successor' depends on axioms: [propext]
+'TuranUniversality.Computation.CausalLocalSystem.cell_successor' depends on axioms: [propext]
+'TuranUniversality.Computation.CausalLocalSystem.rightWall_of_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.CausalLocalSystem.wall_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.CausalLocalSystem.wall_interval_of_seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Cellular.Cell' does not depend on any axioms
+'TuranUniversality.Computation.Cellular.Row' does not depend on any axioms
+'TuranUniversality.Computation.Cellular.incoming' depends on axioms: [propext]
+'TuranUniversality.Computation.Cellular.localRule' depends on axioms: [propext]
+'TuranUniversality.Computation.Cellular.update' depends on axioms: [propext]
+'TuranUniversality.Computation.Cellular.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Cellular.Legitimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Cellular.row_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Cellular.row_head_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Cellular.row_legitimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Cellular.update_write' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Cellular.update_move_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Cellular.update_move_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Cellular.update_halt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Cellular.update_of_machine_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Cellular.update_legitimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Cellular.windowRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Cellular.update_window_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Cellular.iterate_of_window_reaches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.ClockedWindow.State' does not depend on any axioms
+'TuranUniversality.Computation.ClockedWindow.step' depends on axioms: [propext]
+'TuranUniversality.Computation.ClockedWindow.Terminal' does not depend on any axioms
+'TuranUniversality.Computation.ClockedWindow.initialWindow' does not depend on any axioms
+'TuranUniversality.Computation.ClockedWindow.initial' does not depend on any axioms
+'TuranUniversality.Computation.ClockedWindow.step_fields' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.ClockedWindow.terminal_no_successor' depends on axioms: [propext]
+'TuranUniversality.Computation.ClockedWindow.run_window' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.ClockedWindow.run_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.ClockedWindow.run_remaining' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.ClockedWindow.initialWindow_toCfg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.ClockedWindow.initialWindow_buffered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.ClockedWindow.initialWindow_width' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.ClockedWindow.lift_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.ClockedWindow.Accepts' depends on axioms: [propext]
+'TuranUniversality.Computation.ClockedWindow.accepts_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.ClockedWindow.halts_iff_accepts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.ClockedWindow.canonical_padding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.ClockedWindow.canonical_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.ClockedWindow.no_cycle_to_terminal' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.ClockedWindow.wordHalts_iff_accepts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.exists_equiv_of_unique_relation' depends on axioms: [Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.ComponentIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.CellComponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.ColorComponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.matching_equiv_on_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.ClosedDynamics' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.closed_dynamics' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.ClosedDynamics.label' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.ClosedDynamics.lab_present' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.ClosedDynamics.horizontal_predecessor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.ClosedDynamics.horizontal_path_iterate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.ClosedDynamics.commute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.ClosedDynamics.evolution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.ClosedDynamics.horizontal_grammar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.ClosedDynamics.marked_initial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.ClosedDynamics.input_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.LocalSystem.horizontalPerm' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.verticalPerm' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.horizontalPerm_apply' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.verticalPerm_apply' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.horizontalPerm_symm_apply' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.horizontalPerm_iterate' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.torusModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.torusModel_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.exists_marked_permutationModel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.ClosedDynamics.permutationModel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.closed_marked_halts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.nonhalting_not_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.transGen_finite_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.finite_cycle_of_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.finRotate_iterate_of_lt' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.finiteSupport_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.exists_finite_universal_tapeMachine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.exists_finite_word_tapeMachine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.WindowConfig' does not depend on any axioms
+'TuranUniversality.Computation.WindowConfig.toCfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.WindowConfig.Buffered' does not depend on any axioms
+'TuranUniversality.Computation.WindowConfig.step' does not depend on any axioms
+'TuranUniversality.Computation.WindowConfig.Terminal' does not depend on any axioms
+'TuranUniversality.Computation.WindowConfig.terminal_iff_step_none' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.WindowConfig.step_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.WindowConfig.step_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.WindowConfig.buffered_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.WindowConfig.reaches_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.WindowConfig.eval_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.WindowConfig.listBlank_append_padding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.WindowConfig.initial' does not depend on any axioms
+'TuranUniversality.Computation.WindowConfig.initial_buffered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.WindowConfig.initial_toCfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.WindowConfig.halts_iff_finite_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.LocalSystem.framedLabel' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.framedLabel_zero' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.framedLabel_last' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.framedLabel_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.LocalSystem.frameOfRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.frameOfRows_static' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.LocalSystem.frameOfRows_dynamic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.LocalSystem.rotate_center' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.rotate_symm_center' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.Frame.horizontal_cyclic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.LocalSystem.frameOfRows_evolution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.LocalSystem.framedLabel_start' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.framedLabel_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.FunctionalTrace.Run' does not depend on any axioms
+'TuranUniversality.Computation.FunctionalTrace.Run.tail' does not depend on any axioms
+'TuranUniversality.Computation.FunctionalTrace.Run.append' depends on axioms: [propext]
+'TuranUniversality.Computation.FunctionalTrace.Run.reaches' does not depend on any axioms
+'TuranUniversality.Computation.FunctionalTrace.Run.of_reaches' does not depend on any axioms
+'TuranUniversality.Computation.FunctionalTrace.Run.map' does not depend on any axioms
+'TuranUniversality.Computation.FunctionalTrace.Run.deterministic' depends on axioms: [propext]
+'TuranUniversality.Computation.FunctionalTrace.Run.terminal_unique' does not depend on any axioms
+'TuranUniversality.Computation.FunctionalTrace.eval_dom_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.FunctionalTrace.no_cycle_to_terminal' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.ResetGrammar.tail_chain' depends on axioms: [propext]
+'TuranUniversality.Computation.ResetGrammar.accepted_ofFn_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.StaticInput.tail_chain' depends on axioms: [propext]
+'TuranUniversality.Computation.StaticInput.accepted_ofFn_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Interpreter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.nonempty_interpreter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.universalInterpreter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Interpreter.State' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Interpreter.Alphabet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Interpreter.input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Interpreter.input_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Interpreter.specification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Interpreter.specification_prefix_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Interpreter.specification_witness_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Interpreter.closed_marked_halts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Interpreter.nonhalting_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Interpreter.halting_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Interpreter.halts_iff_marked_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.LocalSystem.Label' does not depend on any axioms
+'TuranUniversality.Computation.LocalSystem.staticPart' depends on axioms: [propext]
+'TuranUniversality.Computation.LocalSystem.dynamicPart' depends on axioms: [propext]
+'TuranUniversality.Computation.LocalSystem.Unary' depends on axioms: [propext]
+'TuranUniversality.Computation.LocalSystem.HorizontalCore' depends on axioms: [propext]
+'TuranUniversality.Computation.LocalSystem.Horizontal' depends on axioms: [propext]
+'TuranUniversality.Computation.LocalSystem.Evolution' depends on axioms: [propext]
+'TuranUniversality.Computation.LocalSystem.IsInitial' depends on axioms: [propext]
+'TuranUniversality.Computation.LocalSystem.IsStart' depends on axioms: [propext]
+'TuranUniversality.Computation.LocalSystem.background' does not depend on any axioms
+'TuranUniversality.Computation.LocalSystem.background_horizontal' depends on axioms: [propext]
+'TuranUniversality.Computation.LocalSystem.background_evolution' depends on axioms: [propext]
+'TuranUniversality.Computation.LocalSystem.specification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.mem_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.mem_horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.mem_evolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.mem_prefixTrigger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.inputPrefix_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.LocalSystem.mem_inputPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Specification.witnessBound' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.legal_of_small_restrictions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.exists_small_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.failure_persists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.V' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.Lab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.pair_left_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.pair_right_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.lab_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.h_left_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.h_right_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.v_left_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.v_right_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.Neighbor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.Connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.neighbor_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.connected_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.CellComplete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.ColorComplete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.ClosedAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Path' does not depend on any axioms
+'TuranUniversality.Computation.MatchingSystem.path_mono' does not depend on any axioms
+'TuranUniversality.Computation.MatchingSystem.Specification' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.Q1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.Q2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.Q3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.Q4Marked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.Q4Prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.Legal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Mazoyer.four_Hg' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.five_Hg' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.DD_Hg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Hg_Hf' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Color' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.choose' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.transition' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.transition_quiescent' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.transition_fire' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.transition_general_A' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.transition_general_B' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.transition_general_C' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.LocalStep' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.localStep_deterministic' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.initial' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.update' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.state' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.state_zero' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.state_step' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.state_boundary' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.initial_general' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.initial_right_general' depends on axioms: [propext]
+'TuranUniversality.Computation.Mazoyer.initial_right_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.initial_soldier' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.initial_exterior' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.trajectory_unique' depends on axioms: [Quot.sound]
+'TuranUniversality.Computation.Mazoyer.fire_persists_one' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.fire_persists' depends on axioms: [propext]
+'TuranUniversality.Computation.Mazoyer.no_fire_before_general' depends on axioms: [propext]
+'TuranUniversality.Computation.Mazoyer.quiescent_triangle' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.ColorAt' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.colorLaw' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.colorRightLaw' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.color_step' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.ABasic' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.BBasic' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.CBasic' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.A_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.B_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.C_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.A_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.C_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.B_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.GA_G' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.GB_G' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.GC_G' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.GA_dollarC' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.GBA_dollarC' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.GBG_dollarG' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.GBC_dollarB' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.GC_dollarB' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.End1' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.End2' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.End3' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.End4' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.End5' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.one_GG' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.two_GG' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.three_GG' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.four_GG' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.five_GG' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.one_two' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.two_three' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.two_four' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.three_four' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.three_five' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.four_four' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.five_five' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.four_five' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.five_four' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.DDD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.D'DD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.D'DD'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.DD'D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.DD_D'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.D_D'D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.DD_Ddollar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.D_DDdollar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.D'D_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.D_DD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.Diagonal.toPrime' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.DD_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.DDdollar_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.DD_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.Dd_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.dd_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.DoubleDiagonal' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.DoubleDiagonal.large' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.DD_GG' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.DD_hh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.DD_hddollar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.cell' depends on axioms: [propext]
+'TuranUniversality.Computation.Mazoyer.nextFrom' depends on axioms: [propext]
+'TuranUniversality.Computation.Mazoyer.finiteUpdate' depends on axioms: [propext]
+'TuranUniversality.Computation.Mazoyer.finiteInitial' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.finiteRow' depends on axioms: [propext]
+'TuranUniversality.Computation.Mazoyer.nextFrom_length' depends on axioms: [propext]
+'TuranUniversality.Computation.Mazoyer.finiteUpdate_length' depends on axioms: [propext]
+'TuranUniversality.Computation.Mazoyer.finiteInitial_length' depends on axioms: [propext]
+'TuranUniversality.Computation.Mazoyer.finiteRow_length' depends on axioms: [propext]
+'TuranUniversality.Computation.Mazoyer.leftCell' depends on axioms: [propext]
+'TuranUniversality.Computation.Mazoyer.cell_nextFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.cell_finiteRow_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.finiteUpdate_eq_of_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Mazoyer.finite_trajectory_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Mazoyer.finite_fire_persists_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Mazoyer.finite_fire_persists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.finite_no_fire_before_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Mazoyer.SynchronizesAt' depends on axioms: [propext]
+'TuranUniversality.Computation.Mazoyer.all_general_fires' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.synchronizes_of_apex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.two_cell_failure' depends on axioms: [propext]
+'TuranUniversality.Computation.Mazoyer.apex_three' depends on axioms: [propext]
+'TuranUniversality.Computation.Mazoyer.synchronizes_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.apex_four' depends on axioms: [propext]
+'TuranUniversality.Computation.Mazoyer.synchronizes_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.apex_five' depends on axioms: [propext]
+'TuranUniversality.Computation.Mazoyer.synchronizes_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.LocalProp' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.Geometry.Law' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.Geometry.RightLaw' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.Geometry.Horizontal' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.Geometry.Horizontal0' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.Geometry.Horizontal1' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.Geometry.Vertical' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.Geometry.Triangle' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.Geometry.Diagonal' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.Geometry.Diagonal'' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.Geometry.SemiDiagonal' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.Geometry.antidiagonal_induction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.diagonal_induction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.diagonal'_induction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.semiDiagonal_induction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.diagonal_two' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.triangle_induction' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.vertical_subset' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.vertical_append' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.vertical_pairs' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.horizontal_append' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Geometry.horizontal_subset' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.UA' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.UAB' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.ZCB' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.B_UA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.C_UAB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.A_ZCB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.B_ZCB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.C_ZCB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.ZCB_GLC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.ZCB_l' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.ZCB_ll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.ZCB_lll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.ZCB_Ht1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.A_Vg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.B_Vg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.C_Vg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.initial_left_row' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.initial_right_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.right_generals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.right_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.initial_double_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Mazoyer.apex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.firing_squad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.first_fire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.finiteInitial_eq_initial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.Mazoyer.cell_right_exterior' depends on axioms: [propext]
+'TuranUniversality.Computation.Mazoyer.finite_eq_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.synchronizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.nextFrom_quiescent' depends on axioms: [propext]
+'TuranUniversality.Computation.Mazoyer.finiteUpdate_quiescent' depends on axioms: [propext]
+'TuranUniversality.Computation.Mazoyer.dormantRow' depends on axioms: [propext]
+'TuranUniversality.Computation.Mazoyer.dormantRow_quiescent' depends on axioms: [propext]
+'TuranUniversality.Computation.Mazoyer.dormantRow_no_fire' depends on axioms: [propext]
+'TuranUniversality.Computation.Mazoyer.H2_Hg' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.A_reflected_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.B_reflected_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.C_reflected_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Ha_Vg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Hb_Vg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Hc2_end' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Hc2_Vg' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Hc2_Hg' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Hc_Vg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Ha3_Hg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Hb3_Hg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Hc3_Hg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Ha_DD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Hb_DD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Hc_DD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Ht1_End2' does not depend on any axioms
+'TuranUniversality.Computation.Mazoyer.Ht1_End4' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Hor_tr_inf' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Ht1_bissect' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Ht1_DD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Ht1_DDf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Ht1_VV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Ht0_bissect' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Ht0_A10' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Ht0_C11' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Ht0_G20' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Ht0_B21' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Ht0_End2' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Ht0_End4' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Ht0_DD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Mazoyer.Ht0_DDf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.PermutationModel.baseSite' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.PermutationModel.baseSite_succ' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.PermutationModel.site' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.PermutationModel.site_horizontal' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.PermutationModel.site_predecessor' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.PermutationModel.site_vertical' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.PermutationModel.wallFrame' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.PermutationModel.wallFrame_evolution' depends on axioms: [propext,
+ Quot.sound]
+'TuranUniversality.Computation.LocalSystem.PermutationModel.wallFrame_static_time' depends on axioms: [propext,
+ Quot.sound]
+'TuranUniversality.Computation.LocalSystem.PermutationModel.wallFrame_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.LocalSystem.PermutationModel.wallFrame_initial' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.PermutationModel.wallFrame_period' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.PermutationModel.wallFrame_returns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.LocalSystem.PermutationModel.wallFrame_input_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.LocalSystem.PermutationModel.halts_of_marked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.LocalSystem.PermutationModel' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.PermutationModel.MarkedAt' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.PermutationModel.initial_successor' depends on axioms: [propext]
+'TuranUniversality.Computation.LocalSystem.PermutationModel.exists_positive_period' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.LocalSystem.PermutationModel.first_right_wall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.LocalSystem.PermutationModel.left_wall_time' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.PermutationModel.right_wall_time' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.PermutationModel.cell_time' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.PositionTrack.Mark' does not depend on any axioms
+'TuranUniversality.Computation.PositionTrack.Adjacent' depends on axioms: [propext]
+'TuranUniversality.Computation.PositionTrack.Starts' does not depend on any axioms
+'TuranUniversality.Computation.PositionTrack.Ends' does not depend on any axioms
+'TuranUniversality.Computation.PositionTrack.Tail' depends on axioms: [propext]
+'TuranUniversality.Computation.PositionTrack.Accepted' depends on axioms: [propext]
+'TuranUniversality.Computation.PositionTrack.tail_post' depends on axioms: [propext]
+'TuranUniversality.Computation.PositionTrack.tail_head' depends on axioms: [propext]
+'TuranUniversality.Computation.PositionTrack.tail_pre_form' depends on axioms: [propext]
+'TuranUniversality.Computation.PositionTrack.tail_pre_word' depends on axioms: [propext]
+'TuranUniversality.Computation.PositionTrack.accepted_word' depends on axioms: [propext]
+'TuranUniversality.Computation.PositionTrack.accepted_iff' depends on axioms: [propext]
+'TuranUniversality.Computation.PositionTrack.mark' does not depend on any axioms
+'TuranUniversality.Computation.PositionTrack.fromTag' depends on axioms: [propext]
+'TuranUniversality.Computation.PositionTrack.fromTag_resetTag' depends on axioms: [propext]
+'TuranUniversality.Computation.PositionTrack.mark_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.PositionTrack.mark_accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.PositionTrack.mark_head_iff' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.PositionTrack.accepted_ofFn_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.PositionTrack.mark_injective' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.PositionTrack.rank' does not depend on any axioms
+'TuranUniversality.Computation.PositionTrack.adjacent_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.PositionTrack.head_next' depends on axioms: [propext]
+'TuranUniversality.Computation.PositionTrack.periodic_no_head' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.PositionTrack.rightLocal' does not depend on any axioms
+'TuranUniversality.Computation.PositionTrack.leftLocal' does not depend on any axioms
+'TuranUniversality.Computation.PositionTrack.rightUpdate' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.PositionTrack.leftUpdate' does not depend on any axioms
+'TuranUniversality.Computation.PositionTrack.rightUpdate_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.PositionTrack.leftUpdate_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.Halts' does not depend on any axioms
+'TuranUniversality.Computation.HaltCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.checkHaltCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.checkHaltCertificate_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.halts_iff_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.haltCertificate_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.halts_recursivelyEnumerable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.halts_not_computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.nonhalting_not_recursivelyEnumerable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.encodeProgram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.decodeProgram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.inputEnabled' does not depend on any axioms
+'TuranUniversality.Computation.decodeProgram_encodeProgram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.inputEnabled_encodeProgram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.encodeProgram_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.encodeProgram_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.decodeProgram_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.inputEnabled_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.wordEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.WordHalts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.wordEval_encodeProgram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.wordHalts_encodeProgram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.wordEval_partrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.wordHalts_recursivelyEnumerable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.halts_manyOne_wordHalts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.wordHalts_not_computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.zeroWord_not_halting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.encodedWordEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.encodedWordEval_partrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.encodedWordEval_encodeWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.Pullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.Pullback.h_domain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.Pullback.v_domain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.Pullback.lab_domain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.Pullback.h_preserve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.Pullback.v_preserve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.Pullback.lab_preserve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.Pullback.path_preserve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.Pullback.q1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.Pullback.q2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.Pullback.q3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.Pullback.q4Marked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.Pullback.q4Prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.Pullback.legal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.ResetGrammar.Tag' does not depend on any axioms
+'TuranUniversality.Computation.ResetGrammar.Adjacent' depends on axioms: [propext]
+'TuranUniversality.Computation.ResetGrammar.Starts' depends on axioms: [propext]
+'TuranUniversality.Computation.ResetGrammar.Ends' depends on axioms: [propext]
+'TuranUniversality.Computation.ResetGrammar.Tail' depends on axioms: [propext]
+'TuranUniversality.Computation.ResetGrammar.Accepted' depends on axioms: [propext]
+'TuranUniversality.Computation.ResetGrammar.tail_initial' depends on axioms: [propext]
+'TuranUniversality.Computation.ResetGrammar.tail_running' depends on axioms: [propext]
+'TuranUniversality.Computation.ResetGrammar.tail_post' depends on axioms: [propext]
+'TuranUniversality.Computation.ResetGrammar.tail_halt' depends on axioms: [propext]
+'TuranUniversality.Computation.ResetGrammar.tail_pre_form' depends on axioms: [propext]
+'TuranUniversality.Computation.ResetGrammar.tail_pre_reset' depends on axioms: [propext]
+'TuranUniversality.Computation.ResetGrammar.accepted_reset' depends on axioms: [propext]
+'TuranUniversality.Computation.ResetGrammar.accepted_iff' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.ResetGrammar.reset_halt_count' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.ResetGrammar.resetTag' does not depend on any axioms
+'TuranUniversality.Computation.ResetGrammar.resetTag_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.ResetGrammar.accepted_resetTag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.Symbol' does not depend on any axioms
+'TuranUniversality.Computation.ResetProtocol.Segment' does not depend on any axioms
+'TuranUniversality.Computation.ResetProtocol.initialSymbol' does not depend on any axioms
+'TuranUniversality.Computation.ResetProtocol.initialRow' does not depend on any axioms
+'TuranUniversality.Computation.ResetProtocol.runningRow' does not depend on any axioms
+'TuranUniversality.Computation.ResetProtocol.data' does not depend on any axioms
+'TuranUniversality.Computation.ResetProtocol.tags' does not depend on any axioms
+'TuranUniversality.Computation.ResetProtocol.ValidSymbol' does not depend on any axioms
+'TuranUniversality.Computation.ResetProtocol.Admissible' depends on axioms: [propext]
+'TuranUniversality.Computation.ResetProtocol.IsReset' does not depend on any axioms
+'TuranUniversality.Computation.ResetProtocol.data_running' does not depend on any axioms
+'TuranUniversality.Computation.ResetProtocol.initial_admissible' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.running_admissible' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.tag_mem' depends on axioms: [propext]
+'TuranUniversality.Computation.ResetProtocol.admissible_cases' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.reset_tags' depends on axioms: [propext]
+'TuranUniversality.Computation.ResetProtocol.reset_not_initial' depends on axioms: [propext]
+'TuranUniversality.Computation.ResetProtocol.reset_haltingHead' depends on axioms: [propext]
+'TuranUniversality.Computation.ResetProtocol.extendSymbol' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.extendSymbol_data' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.LocalStep' depends on axioms: [propext]
+'TuranUniversality.Computation.ResetProtocol.Step' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.step_initial' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.step_from_initial' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.step_from_running' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.step_running' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.step_reset' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.step_to_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.EventuallyHalts' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.Returns' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.positive_reach_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.returns_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.AllHeadsTerminal' does not depend on any axioms
+'TuranUniversality.Computation.ResetProtocol.finiteUpdate_fixed_of_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.UniqueHaltingHead' does not depend on any axioms
+'TuranUniversality.Computation.ResetProtocol.uniqueHaltingHead_allTerminal' does not depend on any axioms
+'TuranUniversality.Computation.ResetProtocol.decorate' does not depend on any axioms
+'TuranUniversality.Computation.ResetProtocol.decorate_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.decorate_admissible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.running_iterations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.returns_of_unique_halting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.uniqueHaltingHead_of_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.inputFrozen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.halts_iff_reset_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.ResetProtocol.exists_finite_reset_interpreter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.restrictMatching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.mem_restrictMatching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.restrict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.restrict_J' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.restrict_R' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.restrict_S' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.restrict_label' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.restrict_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.restrictionPullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.restrict_legal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.h_restrict_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.path_restrict_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.retain_h' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.retain_v' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.retain_lab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.Realization.path_small_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.decodedLabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.decodedLabel_of_declared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.computationalTypes_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.rootedRealization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.MatchingSystem.RootedLegal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.staticOf' depends on axioms: [propext]
+'TuranUniversality.Computation.LocalSystem.centerIndex' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.leftIndex' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.rightIndex' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.Frame' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.Frame.static' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.Frame.dynamic' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.Frame.cell_at' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.Frame.width_pos' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.Frame.unary' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.Frame.starts' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.Frame.ends' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.Frame.adjacent' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.Frame.static_accepted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.LocalSystem.Frame.dynamic_admissible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.LocalSystem.Frame.left_dynamic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.LocalSystem.Frame.right_dynamic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.LocalSystem.Frame.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.LocalSystem.Frame.static_eq_of_evolution' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.StaticInput.prefixCheck_positions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.StaticInput.castFiniteRow' does not depend on any axioms
+'TuranUniversality.Computation.StaticInput.returns_cast' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.StaticInput.returns_asFinite_ofFn' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.StaticInput.finite_valid_return_halts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.StaticInput.exists_finite_valid_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.stackRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.exists_stackProgram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.stackStateSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.stackStateSupport_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.exists_universal_stackProgram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.exists_word_stackProgram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.StatePadding.alphabetIdentity' does not depend on any axioms
+'TuranUniversality.Computation.StatePadding.inclusion' does not depend on any axioms
+'TuranUniversality.Computation.StatePadding.retraction' does not depend on any axioms
+'TuranUniversality.Computation.StatePadding.machine' does not depend on any axioms
+'TuranUniversality.Computation.StatePadding.retraction_inclusion' does not depend on any axioms
+'TuranUniversality.Computation.StatePadding.eval_dom_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.StatePadding.supports_original' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.StatePadding.MachineState' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.StatePadding.universalMachine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.StatePadding.universal_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.StatePadding.machineState_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.StaticInput.Symbol' does not depend on any axioms
+'TuranUniversality.Computation.StaticInput.Adjacent' depends on axioms: [propext]
+'TuranUniversality.Computation.StaticInput.Starts' depends on axioms: [propext]
+'TuranUniversality.Computation.StaticInput.Ends' depends on axioms: [propext]
+'TuranUniversality.Computation.StaticInput.Tail' depends on axioms: [propext]
+'TuranUniversality.Computation.StaticInput.Accepted' depends on axioms: [propext]
+'TuranUniversality.Computation.StaticInput.tail_after' depends on axioms: [propext]
+'TuranUniversality.Computation.StaticInput.tail_end' depends on axioms: [propext]
+'TuranUniversality.Computation.StaticInput.tail_input_form' depends on axioms: [propext]
+'TuranUniversality.Computation.StaticInput.tail_start_input' depends on axioms: [propext]
+'TuranUniversality.Computation.StaticInput.tail_before_form' depends on axioms: [propext]
+'TuranUniversality.Computation.StaticInput.tail_input_word' depends on axioms: [propext]
+'TuranUniversality.Computation.StaticInput.tail_before_word' depends on axioms: [propext]
+'TuranUniversality.Computation.StaticInput.accepted_word' depends on axioms: [propext]
+'TuranUniversality.Computation.StaticInput.accepted_iff' depends on axioms: [propext]
+'TuranUniversality.Computation.StaticInput.inputWord' does not depend on any axioms
+'TuranUniversality.Computation.StaticInput.PrefixCheck' depends on axioms: [propext]
+'TuranUniversality.Computation.StaticInput.prefixCheck_before' depends on axioms: [propext]
+'TuranUniversality.Computation.StaticInput.prefixCheck_input' depends on axioms: [propext]
+'TuranUniversality.Computation.StaticInput.prefixCheck_after' depends on axioms: [propext]
+'TuranUniversality.Computation.StaticInput.input_tail_prefix' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.StaticInput.input_word_prefix' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.StaticInput.prefixCheck_word' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.StaticInput.Valid' depends on axioms: [propext]
+'TuranUniversality.Computation.StaticInput.valid_iff' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.StaticInput.frozen' does not depend on any axioms
+'TuranUniversality.Computation.StaticInput.frozen_valid' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.StaticInput.paddedWindow' does not depend on any axioms
+'TuranUniversality.Computation.StaticInput.frozenCells' does not depend on any axioms
+'TuranUniversality.Computation.StaticInput.frozenCells_length' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.StaticInput.getI_replicate_blank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.StaticInput.getI_map_plain' depends on axioms: [propext]
+'TuranUniversality.Computation.StaticInput.paddedWindow_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.StaticInput.asFinite' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Computation.StaticInput.extend_asFinite_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.StaticInput.extend_frozenCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.StaticInput.paddedWindow_toCfg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.StaticInput.returns_window_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.StaticInput.returns_of_window_run' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.StaticInput.valid_return_halts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.StaticInput.halts_iff_valid_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.TapeAlphabet' does not depend on any axioms
+'TuranUniversality.Computation.postProgram' depends on axioms: [propext]
+'TuranUniversality.Computation.TapeLabel' depends on axioms: [propext]
+'TuranUniversality.Computation.tapeProgram' depends on axioms: [propext]
+'TuranUniversality.Computation.tapeInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.tapeRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.tapeRun_dom_iff_stackRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.tapeStateSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.tapeStateSupport_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.exists_universal_tapeProgram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.exists_word_tapeProgram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Computation.UniversalCausalInterpreter.code' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.UniversalCausalInterpreter.MachineState' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.UniversalCausalInterpreter.code_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.UniversalCausalInterpreter.machine_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.UniversalCausalInterpreter.machine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.UniversalCausalInterpreter.machine_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.UniversalCausalInterpreter.wordHalts_iff_accepts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Computation.UniversalCausalInterpreter.trace_wordHalts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

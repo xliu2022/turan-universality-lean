@@ -1,0 +1,26 @@
+-R . FiringSquad
+
+autom.v
+basic.v
+bib.v
+bord.v
+constr.v
+double_diag.v
+final.v
+geom.v
+reflection.v
+sommet.v
+trapeze.v
+vertical.v
+algo.v
+
+# the test :
+-extra "extracted.ml extracted.mli" algo.vo
+       "$(COQBIN)coqtop $(COQFLAGS) -silent -batch -load-vernac-source extract.v"
+-extra fire "extracted.ml fire.ml"
+       "$(CAMLBIN)ocamlopt -o fire unix.cmxa graphics.cmxa extracted.mli extracted.ml fire.ml"
+-extra-phony test fire
+        "@echo '****** test: firing squad with 10 members *****'
+	./fire 10
+	@echo '**************** End of test *****************'"
+-extra-phony all test ""

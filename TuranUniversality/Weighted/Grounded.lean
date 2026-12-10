@@ -1,6 +1,9 @@
 module
 
-public import Mathlib
+public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+public import Mathlib.Algebra.Order.Chebyshev
+public import Mathlib.Data.Real.Basic
+public import Mathlib.Tactic
 
 /-!
 # A finite path estimate for the matching defect

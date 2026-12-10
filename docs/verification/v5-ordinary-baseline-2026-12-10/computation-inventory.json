@@ -1,0 +1,5723 @@
+{
+  "modules": [
+    {
+      "file": "TuranUniversality/Computation/Binary.lean",
+      "sha256": "53a98c9a94e04486fb1fad2803a3a5642dfe87b8ecf3eb63a8cf28dd2314b529"
+    },
+    {
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "sha256": "8dd83080e652e2b68dbc70c7fff077acb750fd38fdd5fb76ca73db403b531c7a"
+    },
+    {
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "sha256": "4424778b827ba34187b6ef1a522ddc7c78c1f67e486c20c302e5620c5a236d3e"
+    },
+    {
+      "file": "TuranUniversality/Computation/CausalRun.lean",
+      "sha256": "b9b737f67031ebe0e34e710df435461b9e8ef8a76712e334d22a80adf91964e5"
+    },
+    {
+      "file": "TuranUniversality/Computation/CausalWallExtraction.lean",
+      "sha256": "146b6d3458e5d31ce9f8bef4c63612c59e22458e9d6d01c68eb5697e668a17f0"
+    },
+    {
+      "file": "TuranUniversality/Computation/Cellular.lean",
+      "sha256": "9657c4a8e27bf92f5241f2296f0a9274449cc1d657701faccf7cdedb688042dd"
+    },
+    {
+      "file": "TuranUniversality/Computation/ClockedWindow.lean",
+      "sha256": "e9049f5df8f19942d24f9a7490d0f5cb86f1ba61cb86f4e5377129f3534f7317"
+    },
+    {
+      "file": "TuranUniversality/Computation/ClosedComponents.lean",
+      "sha256": "29f1368419d7054ae26f68254e05fd8a3df521ff5f26564c441188906a848b12"
+    },
+    {
+      "file": "TuranUniversality/Computation/ClosedConstruction.lean",
+      "sha256": "e6c805ae09172be78fd9cdaa5a77abec6df5b580e2d8adc6d207b7b8fcf835d2"
+    },
+    {
+      "file": "TuranUniversality/Computation/ClosedRecovery.lean",
+      "sha256": "a7d32d69ba3e79ec9e71ab74a8c17711701bcce6487ecf9d3e86e374db8d04fc"
+    },
+    {
+      "file": "TuranUniversality/Computation/CyclicHistory.lean",
+      "sha256": "1259ac01691c8212e420b468737f9ec46d482ec322cf883cc91e9a34b714b66a"
+    },
+    {
+      "file": "TuranUniversality/Computation/DecidableRules.lean",
+      "sha256": "54f24237a3b3dbefa81c40c547b9fcac16e930db43068fcef30371bc48147e14"
+    },
+    {
+      "file": "TuranUniversality/Computation/FiniteMachine.lean",
+      "sha256": "b27e9cac0fecb03d9d9fa30de2847962e50cdd034084838b59d45abd53bc6a63"
+    },
+    {
+      "file": "TuranUniversality/Computation/FiniteWindow.lean",
+      "sha256": "0172940c20f183d759b46c581a6cd8df82abab5178561c632ac5de23fbd33805"
+    },
+    {
+      "file": "TuranUniversality/Computation/FrameConstruction.lean",
+      "sha256": "516e1d324a9d4a43e22a9c00c5ce72b4078280a88c867483619c90b44a56e2aa"
+    },
+    {
+      "file": "TuranUniversality/Computation/FramePrefix.lean",
+      "sha256": "bd92715a98379d8202a3b1a63351f4c1a1b250cb7b993c0413d1b57d5d0bbb16"
+    },
+    {
+      "file": "TuranUniversality/Computation/FunctionalTrace.lean",
+      "sha256": "ad8d1fa84af68e99d3699787b1c24b66cf18363e8c167a404ec17d63740673fc"
+    },
+    {
+      "file": "TuranUniversality/Computation/GrammarChecks.lean",
+      "sha256": "6ff507648008c1bf68ffe338fdff470b69b07baf2548bd1fa55ce8cdfc85d888"
+    },
+    {
+      "file": "TuranUniversality/Computation/Interpreter.lean",
+      "sha256": "6d737591466287ee2507b3abc867b3eb0fddb70a02c2051e8d905a80f3a90f4a"
+    },
+    {
+      "file": "TuranUniversality/Computation/LocalSystem.lean",
+      "sha256": "d98af24d383c072506a42b824a1af9200926569af1c53928bb5ce49d43e3e0a8"
+    },
+    {
+      "file": "TuranUniversality/Computation/LocalWitness.lean",
+      "sha256": "88f5ccf4511479738db7d3d8c45a4fb52e6a60934913e7e5392cda0d5c72991f"
+    },
+    {
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "sha256": "4e4c973804a30bbd171aeb775cf0f0f3b1a3af817327362e1544527f3187fd9b"
+    },
+    {
+      "file": "TuranUniversality/Computation/MazoyerApex.lean",
+      "sha256": "4bfb57f813e66c25976d9bd30310ca4e321010073794567926f85fec1428df79"
+    },
+    {
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "sha256": "8c70d9758f2be3210f3bdef0b12756f5caa4afc1733000d992204b3eb3f29690"
+    },
+    {
+      "file": "TuranUniversality/Computation/MazoyerBasic.lean",
+      "sha256": "0c108a9cc6e812df04f1e66627359c0b86dea0170995d4321b64f6b712ee1292"
+    },
+    {
+      "file": "TuranUniversality/Computation/MazoyerBorder.lean",
+      "sha256": "d149bf9e7da83c0920d68b93388f266778774b9ada1b482b5b85a6e48aed0169"
+    },
+    {
+      "file": "TuranUniversality/Computation/MazoyerConstructions.lean",
+      "sha256": "07ebed763e824b49ebaf897554731a7403f2fc6ace3059cc346632f24caeab28"
+    },
+    {
+      "file": "TuranUniversality/Computation/MazoyerDoubleDiagonal.lean",
+      "sha256": "f6da203b40b7451980c96ca164fa27a31050e73095be61b3dda5c8d446f3b811"
+    },
+    {
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "sha256": "e1050a9784bf7ddf5c10c932cf4520b59ce021e122a2524a7c456c5550d84081"
+    },
+    {
+      "file": "TuranUniversality/Computation/MazoyerGeometry.lean",
+      "sha256": "85bd97efc1e77fc7f0c683267133e1eafe3eda469c07e076065bdbf0490e6108"
+    },
+    {
+      "file": "TuranUniversality/Computation/MazoyerReflection.lean",
+      "sha256": "9079be9f720db22a346094ebb09c58b693d77bf39c0020311c138e34a4fed724"
+    },
+    {
+      "file": "TuranUniversality/Computation/MazoyerSynchronization.lean",
+      "sha256": "d4ee11fc5c0acf8ed36652ab1037a5a27b9eca3895c0559376ca8f732955fa33"
+    },
+    {
+      "file": "TuranUniversality/Computation/MazoyerTrapezoid.lean",
+      "sha256": "5d19c81d11898a37e34c6ac6bd137c548e58ec8b0424c3fd095f37e2c3088633"
+    },
+    {
+      "file": "TuranUniversality/Computation/MazoyerVertical.lean",
+      "sha256": "c0ca49459fb3f368c84cdbca80a5550c147269b8d112907c80ee56f3aca285da"
+    },
+    {
+      "file": "TuranUniversality/Computation/OrbitFrames.lean",
+      "sha256": "efa0def1c8bc58cec5332df814d84a90651b1218901e0335506b3bccfd33e727"
+    },
+    {
+      "file": "TuranUniversality/Computation/PermutationTableau.lean",
+      "sha256": "6f85545cdffd2532f5db7075baed1e99ea41850cce2abe80e47b23968ade9210"
+    },
+    {
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "sha256": "f749a529a7cce822f0f6dad7205f47de909726110e163574045e6f2363b03f6d"
+    },
+    {
+      "file": "TuranUniversality/Computation/Program.lean",
+      "sha256": "e31fe068a3157d4c3bfbe673320a1bc4e52b8bd7beba25b1911ad9a4820bc2ee"
+    },
+    {
+      "file": "TuranUniversality/Computation/Pullback.lean",
+      "sha256": "809cbc664775613fc356746b4b84ee01e62a842f9187c9903eaf77171b7337f8"
+    },
+    {
+      "file": "TuranUniversality/Computation/ResetGrammar.lean",
+      "sha256": "7c92447d5252d24d3b709476a6f74a93efdd6d4a415c834e67fce391f892b6a7"
+    },
+    {
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "sha256": "69d073318baf1c4fd8b1728c0eb4bf79a551e65147d6f1b062aebf774f4f0a62"
+    },
+    {
+      "file": "TuranUniversality/Computation/Restriction.lean",
+      "sha256": "0ba418fb48428a71167c25eba9d16d4611b183c6f5d49abb8810f4ed35ea93d6"
+    },
+    {
+      "file": "TuranUniversality/Computation/RootedRealization.lean",
+      "sha256": "ee4426cd10dc550bb93033b9f2486c93d5e85d2789bc877bf6a265dcc3d2bd50"
+    },
+    {
+      "file": "TuranUniversality/Computation/RowFrame.lean",
+      "sha256": "72f995f14ff5eb4d91f367873a748d1d7516cfe16a5cd54b69515a01df8bdb73"
+    },
+    {
+      "file": "TuranUniversality/Computation/RowInput.lean",
+      "sha256": "32023517dd4cc20c6f456ce973fd99176d1a60478c131494ed30daf7a4b325de"
+    },
+    {
+      "file": "TuranUniversality/Computation/StackMachine.lean",
+      "sha256": "3580564b9e2ca1979a3ed98c19c07ae347f80b1003f1d326065022b8cabc6cb6"
+    },
+    {
+      "file": "TuranUniversality/Computation/StatePadding.lean",
+      "sha256": "6352dc1918eb2d73e779e08acb582d59a91a0af19c692243420a8377d5286009"
+    },
+    {
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "sha256": "1626f86468534b2e10f48e50b821a991c2449fd84e76e64bc334f9a06c1ab715"
+    },
+    {
+      "file": "TuranUniversality/Computation/StaticWindow.lean",
+      "sha256": "af22739e6428a0ed5df6b8f1c840bca04e2a07acc17106a3a5881dcaee620f01"
+    },
+    {
+      "file": "TuranUniversality/Computation/TapeMachine.lean",
+      "sha256": "85dbe973324cdba6d060c60968d61e2d48b6dc9d30a05c4c098f75dfd16e0ad5"
+    },
+    {
+      "file": "TuranUniversality/Computation/UniversalCausalInterpreter.lean",
+      "sha256": "f0268d7f0ebdceff4e7a7e5f9a3908d562e462fd76c1500a6c7ed5c5f41342d2"
+    }
+  ],
+  "entries": [
+    {
+      "name": "TuranUniversality.Computation.BinaryWord",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Computation/Binary.lean",
+      "line": 20,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.encodeWord",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Binary.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.decodeWord",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Binary.lean",
+      "line": 27,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.decodeWord_encodeWord",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Binary.lean",
+      "line": 29,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.encodeWord_injective",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Binary.lean",
+      "line": 32,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.encodeWord_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Binary.lean",
+      "line": 35,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.decodeWord_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Binary.lean",
+      "line": 37,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.binaryValue",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Binary.lean",
+      "line": 41,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.binaryValue_nil",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Binary.lean",
+      "line": 44,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.binaryValue_false_cons",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Binary.lean",
+      "line": 46,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.binaryValue_true_cons",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Binary.lean",
+      "line": 49,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.incrementBits",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Binary.lean",
+      "line": 53,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.binaryValue_incrementBits",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Binary.lean",
+      "line": 58,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.binaryEncode",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Binary.lean",
+      "line": 67,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.binaryEncode_zero",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Binary.lean",
+      "line": 70,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.binaryEncode_succ",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Binary.lean",
+      "line": 72,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.binaryValue_binaryEncode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Binary.lean",
+      "line": 75,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.binaryEncode_injective",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Binary.lean",
+      "line": 81,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.binaryValue_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Binary.lean",
+      "line": 86,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.incrementBits_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Binary.lean",
+      "line": 96,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.binaryEncode_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Binary.lean",
+      "line": 113,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.WindowConfig.width",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.WindowConfig.width_pos",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 27,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.WindowConfig.width_step",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.WindowConfig.width_reaches",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 63,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.InBounds",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 76,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.blankCell",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 81,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.Headless",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 84,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.Supported",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 87,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.truncate",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 91,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.boundedUpdate",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 95,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.truncate_supported",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 99,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.truncate_eq",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 104,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.truncate_headless",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 111,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.update_headless",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 117,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.boundedUpdate_headless",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 122,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.windowRow_outside",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 127,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.windowRow_supported",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 151,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.boundedUpdate_window_step",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 154,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.boundedUpdate_window_halt",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 160,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.truncate_row_headless",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 169,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.boundedUpdate_overflow_headless",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 179,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.bounded_iterate_cases",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 211,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.HasHaltingHead",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 231,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.headless_no_haltingHead",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 235,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.haltingHead_windowRow_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 242,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.bounded_iterate_of_reaches",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 259,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.halts_iff_bounded_cellular",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 272,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.FiniteRow",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 291,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.extend",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 294,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.restrict",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 298,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.extend_at",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 301,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.extend_restrict",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 309,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.extend_supported",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 318,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.finiteUpdate",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 324,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.extend_finiteUpdate",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 327,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.extend_finite_iterate",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 335,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.FiniteHaltingHead",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 344,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.finiteHaltingHead_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 347,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.halts_iff_finite_cellular",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/BoundedCellular.lean",
+      "line": 360,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.Stage",
+      "kind": "inductive",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.State",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 35,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.initial",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 39,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.terminal",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 40,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.seed",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.Consistent",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 50,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.Advance",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 58,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.Horizontal",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 64,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.Evolution",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 68,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.advance_active",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 71,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.consistent_active",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 76,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.horizontalTable",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 97,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.transitionTable",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 103,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.mem_horizontalTable",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 107,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.mem_transitionTable",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 112,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.inputSymbols",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 117,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.prefixTable",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 123,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.mem_prefixTable",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 132,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.Frame",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 144,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.Frame.toFrame",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 156,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.Frame.phase",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 163,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.Frame.phase_eq",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 165,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.Frame.consistent",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 169,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.Frame.initial_dynamic",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 173,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.Frame.terminal_dynamic",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 181,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.Frame.step",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 199,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.Frame.static_eq_of_evolution",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 210,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.Frame.input_valid",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 218,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.Frame.input_valid_of_forward",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 278,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.trace_halts_of_valid",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 333,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.trace_halts",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalLocalSystem.lean",
+      "line": 368,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalRun.Active",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/CausalRun.lean",
+      "line": 29,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalRun.LocalStep",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/CausalRun.lean",
+      "line": 33,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalRun.Step",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/CausalRun.lean",
+      "line": 39,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalRun.step_to_resetStep",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalRun.lean",
+      "line": 45,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalRun.step_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalRun.lean",
+      "line": 50,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalRun.step_initial",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalRun.lean",
+      "line": 59,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalRun.step_from_running",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalRun.lean",
+      "line": 67,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalRun.step_running",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalRun.lean",
+      "line": 73,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalRun.terminal_no_successor",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalRun.lean",
+      "line": 79,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalRun.Accepts",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/CausalRun.lean",
+      "line": 92,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalRun.accepts_sound",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalRun.lean",
+      "line": 98,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalRun.running_iterations",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalRun.lean",
+      "line": 110,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalRun.accepts_of_unique_halting",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalRun.lean",
+      "line": 122,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalRun.halts_iff_accepts",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalRun.lean",
+      "line": 138,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalRun.finite_valid_accepts_halts",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalRun.lean",
+      "line": 156,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalRun.exists_finite_causal_interpreter",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalRun.lean",
+      "line": 179,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.seed_isStart",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalWallExtraction.lean",
+      "line": 23,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.AfterStart",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/CausalWallExtraction.lean",
+      "line": 30,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.afterStart_not_start",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalWallExtraction.lean",
+      "line": 35,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.start_successor",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalWallExtraction.lean",
+      "line": 42,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.afterStart_successor",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalWallExtraction.lean",
+      "line": 61,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.rightWall_successor",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalWallExtraction.lean",
+      "line": 80,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.leftWall_successor",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalWallExtraction.lean",
+      "line": 87,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.cell_successor",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalWallExtraction.lean",
+      "line": 94,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.rightWall_of_start",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalWallExtraction.lean",
+      "line": 105,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.wall_interval",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalWallExtraction.lean",
+      "line": 124,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.CausalLocalSystem.wall_interval_of_seed",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CausalWallExtraction.lean",
+      "line": 176,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.Cell",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Computation/Cellular.lean",
+      "line": 27,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.Row",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Computation/Cellular.lean",
+      "line": 30,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.incoming",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Cellular.lean",
+      "line": 33,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.localRule",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Cellular.lean",
+      "line": 44,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.update",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Cellular.lean",
+      "line": 54,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.row",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Cellular.lean",
+      "line": 59,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.Legitimate",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Cellular.lean",
+      "line": 63,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.row_head",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Cellular.lean",
+      "line": 66,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.row_head_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Cellular.lean",
+      "line": 70,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.row_legitimate",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Cellular.lean",
+      "line": 74,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.update_write",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Cellular.lean",
+      "line": 77,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.update_move_left",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Cellular.lean",
+      "line": 88,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.update_move_right",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Cellular.lean",
+      "line": 103,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.update_halt",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Cellular.lean",
+      "line": 119,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.update_of_machine_step",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Cellular.lean",
+      "line": 130,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.update_legitimate",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Cellular.lean",
+      "line": 155,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.windowRow",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Cellular.lean",
+      "line": 169,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.update_window_step",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Cellular.lean",
+      "line": 173,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Cellular.iterate_of_window_reaches",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Cellular.lean",
+      "line": 210,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ClockedWindow.State",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/ClockedWindow.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ClockedWindow.step",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ClockedWindow.lean",
+      "line": 44,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ClockedWindow.Terminal",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ClockedWindow.lean",
+      "line": 50,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ClockedWindow.initialWindow",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ClockedWindow.lean",
+      "line": 53,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ClockedWindow.initial",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ClockedWindow.lean",
+      "line": 57,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ClockedWindow.step_fields",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClockedWindow.lean",
+      "line": 61,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ClockedWindow.terminal_no_successor",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClockedWindow.lean",
+      "line": 78,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ClockedWindow.run_window",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClockedWindow.lean",
+      "line": 84,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ClockedWindow.run_machine",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClockedWindow.lean",
+      "line": 88,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ClockedWindow.run_remaining",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClockedWindow.lean",
+      "line": 93,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ClockedWindow.initialWindow_toCfg",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClockedWindow.lean",
+      "line": 102,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ClockedWindow.initialWindow_buffered",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClockedWindow.lean",
+      "line": 109,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ClockedWindow.initialWindow_width",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClockedWindow.lean",
+      "line": 113,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ClockedWindow.lift_run",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClockedWindow.lean",
+      "line": 122,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ClockedWindow.Accepts",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ClockedWindow.lean",
+      "line": 146,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ClockedWindow.accepts_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClockedWindow.lean",
+      "line": 150,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ClockedWindow.halts_iff_accepts",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClockedWindow.lean",
+      "line": 170,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ClockedWindow.canonical_padding",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClockedWindow.lean",
+      "line": 183,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ClockedWindow.canonical_width",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClockedWindow.lean",
+      "line": 191,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ClockedWindow.no_cycle_to_terminal",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClockedWindow.lean",
+      "line": 200,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ClockedWindow.wordHalts_iff_accepts",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClockedWindow.lean",
+      "line": 206,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.exists_equiv_of_unique_relation",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClosedComponents.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.ComponentIn",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ClosedComponents.lean",
+      "line": 41,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.CellComponent",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Computation/ClosedComponents.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.ColorComponent",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Computation/ClosedComponents.lean",
+      "line": 45,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.matching_equiv_on_component",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClosedComponents.lean",
+      "line": 58,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.ClosedDynamics",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/ClosedComponents.lean",
+      "line": 84,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.closed_dynamics",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClosedComponents.lean",
+      "line": 92,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.ClosedDynamics.label",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ClosedComponents.lean",
+      "line": 117,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.ClosedDynamics.lab_present",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClosedComponents.lean",
+      "line": 119,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.ClosedDynamics.horizontal_predecessor",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClosedComponents.lean",
+      "line": 122,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.ClosedDynamics.horizontal_path_iterate",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClosedComponents.lean",
+      "line": 126,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.ClosedDynamics.commute",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClosedComponents.lean",
+      "line": 134,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.ClosedDynamics.evolution",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClosedComponents.lean",
+      "line": 144,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.ClosedDynamics.horizontal_grammar",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClosedComponents.lean",
+      "line": 150,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.ClosedDynamics.marked_initial",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClosedComponents.lean",
+      "line": 154,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.ClosedDynamics.input_prefix",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClosedComponents.lean",
+      "line": 159,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.horizontalPerm",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ClosedConstruction.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.verticalPerm",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ClosedConstruction.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.horizontalPerm_apply",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClosedConstruction.lean",
+      "line": 27,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.verticalPerm_apply",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClosedConstruction.lean",
+      "line": 30,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.horizontalPerm_symm_apply",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClosedConstruction.lean",
+      "line": 33,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.horizontalPerm_iterate",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClosedConstruction.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.torusModel",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ClosedConstruction.lean",
+      "line": 45,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.torusModel_marked",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClosedConstruction.lean",
+      "line": 63,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.exists_marked_permutationModel",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClosedConstruction.lean",
+      "line": 79,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.ClosedDynamics.permutationModel",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ClosedRecovery.lean",
+      "line": 30,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.closed_marked_halts",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClosedRecovery.lean",
+      "line": 48,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.nonhalting_not_closed",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ClosedRecovery.lean",
+      "line": 61,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.transGen_finite_history",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CyclicHistory.lean",
+      "line": 14,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.finite_cycle_of_return",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CyclicHistory.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.finRotate_iterate_of_lt",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/CyclicHistory.lean",
+      "line": 57,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.finiteSupport_restriction",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FiniteMachine.lean",
+      "line": 23,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.exists_finite_universal_tapeMachine",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FiniteMachine.lean",
+      "line": 53,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.exists_finite_word_tapeMachine",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FiniteMachine.lean",
+      "line": 70,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.WindowConfig",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/FiniteWindow.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.WindowConfig.toCfg",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/FiniteWindow.lean",
+      "line": 32,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.WindowConfig.Buffered",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/FiniteWindow.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.WindowConfig.step",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/FiniteWindow.lean",
+      "line": 41,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.WindowConfig.Terminal",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/FiniteWindow.lean",
+      "line": 55,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.WindowConfig.terminal_iff_step_none",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FiniteWindow.lean",
+      "line": 58,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.WindowConfig.step_sound",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FiniteWindow.lean",
+      "line": 64,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.WindowConfig.step_commutes",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FiniteWindow.lean",
+      "line": 95,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.WindowConfig.buffered_step",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FiniteWindow.lean",
+      "line": 115,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.WindowConfig.reaches_sound",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FiniteWindow.lean",
+      "line": 148,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.WindowConfig.eval_lifts",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FiniteWindow.lean",
+      "line": 157,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.WindowConfig.listBlank_append_padding",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FiniteWindow.lean",
+      "line": 181,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.WindowConfig.initial",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/FiniteWindow.lean",
+      "line": 186,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.WindowConfig.initial_buffered",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FiniteWindow.lean",
+      "line": 189,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.WindowConfig.initial_toCfg",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FiniteWindow.lean",
+      "line": 193,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.WindowConfig.halts_iff_finite_window",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FiniteWindow.lean",
+      "line": 202,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.framedLabel",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/FrameConstruction.lean",
+      "line": 16,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.framedLabel_zero",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FrameConstruction.lean",
+      "line": 22,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.framedLabel_last",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FrameConstruction.lean",
+      "line": 26,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.framedLabel_center",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FrameConstruction.lean",
+      "line": 30,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.frameOfRows",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/FrameConstruction.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.frameOfRows_static",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FrameConstruction.lean",
+      "line": 76,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.frameOfRows_dynamic",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FrameConstruction.lean",
+      "line": 83,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.rotate_center",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FrameConstruction.lean",
+      "line": 90,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.rotate_symm_center",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FrameConstruction.lean",
+      "line": 94,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.Frame.horizontal_cyclic",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FrameConstruction.lean",
+      "line": 100,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.frameOfRows_evolution",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FrameConstruction.lean",
+      "line": 116,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.framedLabel_start",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FramePrefix.lean",
+      "line": 16,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.framedLabel_prefix",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FramePrefix.lean",
+      "line": 33,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.FunctionalTrace.Run",
+      "kind": "inductive",
+      "file": "TuranUniversality/Computation/FunctionalTrace.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.FunctionalTrace.Run.tail",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FunctionalTrace.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.FunctionalTrace.Run.append",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FunctionalTrace.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.FunctionalTrace.Run.reaches",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FunctionalTrace.lean",
+      "line": 37,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.FunctionalTrace.Run.of_reaches",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FunctionalTrace.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.FunctionalTrace.Run.map",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FunctionalTrace.lean",
+      "line": 51,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.FunctionalTrace.Run.deterministic",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FunctionalTrace.lean",
+      "line": 58,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.FunctionalTrace.Run.terminal_unique",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FunctionalTrace.lean",
+      "line": 71,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.FunctionalTrace.eval_dom_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FunctionalTrace.lean",
+      "line": 88,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.FunctionalTrace.no_cycle_to_terminal",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/FunctionalTrace.lean",
+      "line": 101,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetGrammar.tail_chain",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/GrammarChecks.lean",
+      "line": 12,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetGrammar.accepted_ofFn_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/GrammarChecks.lean",
+      "line": 18,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.tail_chain",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/GrammarChecks.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.accepted_ofFn_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/GrammarChecks.lean",
+      "line": 40,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Interpreter",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/Interpreter.lean",
+      "line": 26,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.nonempty_interpreter",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Interpreter.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.universalInterpreter",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Interpreter.lean",
+      "line": 39,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Computation.Interpreter.State",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Computation/Interpreter.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Interpreter.Alphabet",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Computation/Interpreter.lean",
+      "line": 49,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Interpreter.input",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Interpreter.lean",
+      "line": 51,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Interpreter.input_nonempty",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Interpreter.lean",
+      "line": 53,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Interpreter.specification",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Interpreter.lean",
+      "line": 56,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Computation.Interpreter.specification_prefix_length",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Interpreter.lean",
+      "line": 59,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Interpreter.specification_witness_bound",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Interpreter.lean",
+      "line": 63,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Interpreter.closed_marked_halts",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Interpreter.lean",
+      "line": 69,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Interpreter.nonhalting_open",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Interpreter.lean",
+      "line": 76,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Interpreter.halting_model",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Interpreter.lean",
+      "line": 83,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Interpreter.halts_iff_marked_model",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Interpreter.lean",
+      "line": 88,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.Label",
+      "kind": "inductive",
+      "file": "TuranUniversality/Computation/LocalSystem.lean",
+      "line": 19,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.staticPart",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/LocalSystem.lean",
+      "line": 35,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.dynamicPart",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/LocalSystem.lean",
+      "line": 39,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.Unary",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/LocalSystem.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.HorizontalCore",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/LocalSystem.lean",
+      "line": 47,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.Horizontal",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/LocalSystem.lean",
+      "line": 54,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.Evolution",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/LocalSystem.lean",
+      "line": 59,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.IsInitial",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/LocalSystem.lean",
+      "line": 66,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.IsStart",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/LocalSystem.lean",
+      "line": 70,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.background",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/LocalSystem.lean",
+      "line": 75,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.background_horizontal",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/LocalSystem.lean",
+      "line": 77,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.background_evolution",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/LocalSystem.lean",
+      "line": 81,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.specification",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/LocalSystem.lean",
+      "line": 89,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.mem_initial",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/LocalSystem.lean",
+      "line": 101,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.mem_horizontal",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/LocalSystem.lean",
+      "line": 105,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.mem_evolution",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/LocalSystem.lean",
+      "line": 109,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.mem_prefixTrigger",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/LocalSystem.lean",
+      "line": 114,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.inputPrefix_length",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/LocalSystem.lean",
+      "line": 118,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.mem_inputPrefix",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/LocalSystem.lean",
+      "line": 123,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Specification.witnessBound",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/LocalWitness.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.legal_of_small_restrictions",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/LocalWitness.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.exists_small_failure",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/LocalWitness.lean",
+      "line": 105,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.failure_persists",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/LocalWitness.lean",
+      "line": 116,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.H",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 39,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.V",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 41,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.Lab",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.pair_left_unique",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 45,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.pair_right_unique",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 49,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.lab_unique",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 53,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.h_left_unique",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 59,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.h_right_unique",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 66,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.v_left_unique",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 73,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.v_right_unique",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 80,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.Neighbor",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 88,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.Connected",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 93,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.neighbor_symm",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 95,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.connected_symm",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 99,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.CellComplete",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 104,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.ColorComplete",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 108,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.ClosedAt",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 113,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Path",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 119,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.path_mono",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 123,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Specification",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 132,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.Q1",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 144,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.Q2",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 147,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.Q3",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 152,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.Q4Marked",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 156,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.Q4Prefix",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 161,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.Legal",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MatchingSystem.lean",
+      "line": 166,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.four_Hg",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerApex.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.five_Hg",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerApex.lean",
+      "line": 38,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.DD_Hg",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerApex.lean",
+      "line": 57,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Hg_Hf",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerApex.lean",
+      "line": 137,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Color",
+      "kind": "inductive",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.choose",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 42,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.transition",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 48,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.transition_quiescent",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 87,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.transition_fire",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 90,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.transition_general_A",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 93,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.transition_general_B",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 96,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.transition_general_C",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 99,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.LocalStep",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 103,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.localStep_deterministic",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 109,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.initial",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 113,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.update",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 118,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.state",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 123,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.state_zero",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 127,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.state_step",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 129,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.state_boundary",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 133,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.initial_general",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 136,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.initial_right_general",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 138,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.initial_right_C",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 141,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.initial_soldier",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 144,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.initial_exterior",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 153,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.trajectory_unique",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 163,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.fire_persists_one",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 172,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.fire_persists",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 178,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.no_fire_before_general",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 189,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.quiescent_triangle",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerAutomaton.lean",
+      "line": 199,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.ColorAt",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MazoyerBasic.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.colorLaw",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBasic.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.colorRightLaw",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBasic.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.color_step",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBasic.lean",
+      "line": 41,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.ABasic",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/MazoyerBasic.lean",
+      "line": 47,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.BBasic",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/MazoyerBasic.lean",
+      "line": 52,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.CBasic",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/MazoyerBasic.lean",
+      "line": 57,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.A_A",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBasic.lean",
+      "line": 64,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.B_B",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBasic.lean",
+      "line": 78,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.C_C",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBasic.lean",
+      "line": 92,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.A_B",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBasic.lean",
+      "line": 106,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.C_A",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBasic.lean",
+      "line": 117,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.B_C",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBasic.lean",
+      "line": 129,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.GA_G",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBasic.lean",
+      "line": 140,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.GB_G",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBasic.lean",
+      "line": 143,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.GC_G",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBasic.lean",
+      "line": 146,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.GA_dollarC",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBasic.lean",
+      "line": 149,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.GBA_dollarC",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBasic.lean",
+      "line": 155,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.GBG_dollarG",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBasic.lean",
+      "line": 158,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.GBC_dollarB",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBasic.lean",
+      "line": 161,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.GC_dollarB",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBasic.lean",
+      "line": 164,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.End1",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/MazoyerBorder.lean",
+      "line": 23,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.End2",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/MazoyerBorder.lean",
+      "line": 27,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.End3",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/MazoyerBorder.lean",
+      "line": 32,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.End4",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/MazoyerBorder.lean",
+      "line": 37,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.End5",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/MazoyerBorder.lean",
+      "line": 42,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.one_GG",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBorder.lean",
+      "line": 51,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.two_GG",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBorder.lean",
+      "line": 54,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.three_GG",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBorder.lean",
+      "line": 57,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.four_GG",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBorder.lean",
+      "line": 60,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.five_GG",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBorder.lean",
+      "line": 63,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.one_two",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBorder.lean",
+      "line": 66,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.two_three",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBorder.lean",
+      "line": 73,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.two_four",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBorder.lean",
+      "line": 80,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.three_four",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBorder.lean",
+      "line": 88,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.three_five",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBorder.lean",
+      "line": 95,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.four_four",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBorder.lean",
+      "line": 102,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.five_five",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBorder.lean",
+      "line": 107,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.four_five",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBorder.lean",
+      "line": 114,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.five_four",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerBorder.lean",
+      "line": 123,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.DDD",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerConstructions.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.D'DD",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerConstructions.lean",
+      "line": 60,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.D'DD'",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerConstructions.lean",
+      "line": 94,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.DD'D",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerConstructions.lean",
+      "line": 138,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.DD_D'",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerConstructions.lean",
+      "line": 173,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.D_D'D",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerConstructions.lean",
+      "line": 223,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.DD_Ddollar",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerConstructions.lean",
+      "line": 266,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.D_DDdollar",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerConstructions.lean",
+      "line": 296,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.D'D_D",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerConstructions.lean",
+      "line": 330,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.D_DD",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerConstructions.lean",
+      "line": 371,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.Diagonal.toPrime",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerConstructions.lean",
+      "line": 414,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.DD_D",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerConstructions.lean",
+      "line": 422,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.DDdollar_D",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerConstructions.lean",
+      "line": 431,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.DD_d",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerConstructions.lean",
+      "line": 475,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.Dd_d",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerConstructions.lean",
+      "line": 501,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.dd_d",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerConstructions.lean",
+      "line": 527,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.DoubleDiagonal",
+      "kind": "inductive",
+      "file": "TuranUniversality/Computation/MazoyerDoubleDiagonal.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.DoubleDiagonal.large",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerDoubleDiagonal.lean",
+      "line": 39,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.DD_GG",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerDoubleDiagonal.lean",
+      "line": 44,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.DD_hh",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerDoubleDiagonal.lean",
+      "line": 64,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.DD_hddollar",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerDoubleDiagonal.lean",
+      "line": 101,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.cell",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.nextFrom",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.finiteUpdate",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 35,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.finiteInitial",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 37,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.finiteRow",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 39,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.nextFrom_length",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 43,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.finiteUpdate_length",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 49,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.finiteInitial_length",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 52,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.finiteRow_length",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 55,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.leftCell",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 62,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.cell_nextFrom",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 66,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.cell_finiteRow_step",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 80,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.finiteUpdate_eq_of_local",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 88,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.finite_trajectory_unique",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 103,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.finite_fire_persists_one",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 120,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.finite_fire_persists",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 124,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.finite_no_fire_before_general",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 132,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.SynchronizesAt",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 141,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.all_general_fires",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 146,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.synchronizes_of_apex",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 166,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.two_cell_failure",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 180,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.apex_three",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 184,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.synchronizes_three",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 186,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.apex_four",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 188,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.synchronizes_four",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 190,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.apex_five",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 192,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.synchronizes_five",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerFinite.lean",
+      "line": 194,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.LocalProp",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Computation/MazoyerGeometry.lean",
+      "line": 23,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.Law",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MazoyerGeometry.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.RightLaw",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MazoyerGeometry.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.Horizontal",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MazoyerGeometry.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.Horizontal0",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/MazoyerGeometry.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.Horizontal1",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/MazoyerGeometry.lean",
+      "line": 38,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.Vertical",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MazoyerGeometry.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.Triangle",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MazoyerGeometry.lean",
+      "line": 46,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.Diagonal",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/MazoyerGeometry.lean",
+      "line": 49,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.Diagonal'",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/MazoyerGeometry.lean",
+      "line": 55,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.SemiDiagonal",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/MazoyerGeometry.lean",
+      "line": 62,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.antidiagonal_induction",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerGeometry.lean",
+      "line": 68,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.diagonal_induction",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerGeometry.lean",
+      "line": 91,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.diagonal'_induction",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerGeometry.lean",
+      "line": 113,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.semiDiagonal_induction",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerGeometry.lean",
+      "line": 141,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.diagonal_two",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerGeometry.lean",
+      "line": 159,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.triangle_induction",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerGeometry.lean",
+      "line": 169,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.vertical_subset",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerGeometry.lean",
+      "line": 184,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.vertical_append",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerGeometry.lean",
+      "line": 191,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.vertical_pairs",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerGeometry.lean",
+      "line": 200,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.horizontal_append",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerGeometry.lean",
+      "line": 212,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Geometry.horizontal_subset",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerGeometry.lean",
+      "line": 221,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.UA",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/MazoyerReflection.lean",
+      "line": 19,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.UAB",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/MazoyerReflection.lean",
+      "line": 23,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.ZCB",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/MazoyerReflection.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.B_UA",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerReflection.lean",
+      "line": 35,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.C_UAB",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerReflection.lean",
+      "line": 42,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.A_ZCB",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerReflection.lean",
+      "line": 52,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.B_ZCB",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerReflection.lean",
+      "line": 62,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.C_ZCB",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerReflection.lean",
+      "line": 75,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.ZCB_GLC",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerReflection.lean",
+      "line": 89,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.ZCB_l",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerReflection.lean",
+      "line": 101,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.ZCB_ll",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerReflection.lean",
+      "line": 113,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.ZCB_lll",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerReflection.lean",
+      "line": 127,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.ZCB_Ht1",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerReflection.lean",
+      "line": 154,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.A_Vg",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerReflection.lean",
+      "line": 165,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.B_Vg",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerReflection.lean",
+      "line": 175,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.C_Vg",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerReflection.lean",
+      "line": 188,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.initial_left_row",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerSynchronization.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.initial_right_row",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerSynchronization.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.right_generals",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerSynchronization.lean",
+      "line": 40,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.right_general",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerSynchronization.lean",
+      "line": 45,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.initial_double_diagonal",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerSynchronization.lean",
+      "line": 53,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.apex",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerSynchronization.lean",
+      "line": 59,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.firing_squad",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerSynchronization.lean",
+      "line": 68,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.first_fire",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerSynchronization.lean",
+      "line": 74,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.finiteInitial_eq_initial",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerSynchronization.lean",
+      "line": 80,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.cell_right_exterior",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerSynchronization.lean",
+      "line": 90,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.finite_eq_state",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerSynchronization.lean",
+      "line": 96,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.synchronizes",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerSynchronization.lean",
+      "line": 121,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.nextFrom_quiescent",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerSynchronization.lean",
+      "line": 132,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.finiteUpdate_quiescent",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerSynchronization.lean",
+      "line": 138,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.dormantRow",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/MazoyerSynchronization.lean",
+      "line": 142,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.dormantRow_quiescent",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerSynchronization.lean",
+      "line": 146,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.dormantRow_no_fire",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerSynchronization.lean",
+      "line": 151,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.H2_Hg",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerTrapezoid.lean",
+      "line": 23,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.A_reflected_row",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerTrapezoid.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.B_reflected_row",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerTrapezoid.lean",
+      "line": 49,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.C_reflected_row",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerTrapezoid.lean",
+      "line": 63,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Ha_Vg",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerTrapezoid.lean",
+      "line": 77,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Hb_Vg",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerTrapezoid.lean",
+      "line": 89,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Hc2_end",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerTrapezoid.lean",
+      "line": 104,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Hc2_Vg",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerTrapezoid.lean",
+      "line": 125,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Hc2_Hg",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerTrapezoid.lean",
+      "line": 129,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Hc_Vg",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerTrapezoid.lean",
+      "line": 133,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Ha3_Hg",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerTrapezoid.lean",
+      "line": 151,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Hb3_Hg",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerTrapezoid.lean",
+      "line": 157,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Hc3_Hg",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerTrapezoid.lean",
+      "line": 163,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Ha_DD",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerTrapezoid.lean",
+      "line": 169,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Hb_DD",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerTrapezoid.lean",
+      "line": 175,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Hc_DD",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerTrapezoid.lean",
+      "line": 181,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Ht1_End2",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerVertical.lean",
+      "line": 22,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Ht1_End4",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerVertical.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Hor_tr_inf",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerVertical.lean",
+      "line": 38,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Ht1_bissect",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerVertical.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Ht1_DD",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerVertical.lean",
+      "line": 51,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Ht1_DDf",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerVertical.lean",
+      "line": 68,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Ht1_VV",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerVertical.lean",
+      "line": 72,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Ht0_bissect",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerVertical.lean",
+      "line": 85,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Ht0_A10",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerVertical.lean",
+      "line": 93,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Ht0_C11",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerVertical.lean",
+      "line": 100,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Ht0_G20",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerVertical.lean",
+      "line": 107,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Ht0_B21",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerVertical.lean",
+      "line": 114,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Ht0_End2",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerVertical.lean",
+      "line": 121,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Ht0_End4",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerVertical.lean",
+      "line": 127,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Ht0_DD",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerVertical.lean",
+      "line": 133,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Mazoyer.Ht0_DDf",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/MazoyerVertical.lean",
+      "line": 150,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.PermutationModel.baseSite",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/OrbitFrames.lean",
+      "line": 19,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.PermutationModel.baseSite_succ",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/OrbitFrames.lean",
+      "line": 21,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.PermutationModel.site",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/OrbitFrames.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.PermutationModel.site_horizontal",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/OrbitFrames.lean",
+      "line": 27,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.PermutationModel.site_predecessor",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/OrbitFrames.lean",
+      "line": 32,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.PermutationModel.site_vertical",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/OrbitFrames.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.PermutationModel.wallFrame",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/OrbitFrames.lean",
+      "line": 45,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.PermutationModel.wallFrame_evolution",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/OrbitFrames.lean",
+      "line": 65,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.PermutationModel.wallFrame_static_time",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/OrbitFrames.lean",
+      "line": 74,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.PermutationModel.wallFrame_step",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/OrbitFrames.lean",
+      "line": 82,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.PermutationModel.wallFrame_initial",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/OrbitFrames.lean",
+      "line": 89,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.PermutationModel.wallFrame_period",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/OrbitFrames.lean",
+      "line": 99,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.PermutationModel.wallFrame_returns",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/OrbitFrames.lean",
+      "line": 105,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.PermutationModel.wallFrame_input_valid",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/OrbitFrames.lean",
+      "line": 128,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.PermutationModel.halts_of_marked",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/OrbitFrames.lean",
+      "line": 184,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.PermutationModel",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/PermutationTableau.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.PermutationModel.MarkedAt",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/PermutationTableau.lean",
+      "line": 41,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.PermutationModel.initial_successor",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/PermutationTableau.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.PermutationModel.exists_positive_period",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/PermutationTableau.lean",
+      "line": 64,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.PermutationModel.first_right_wall",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/PermutationTableau.lean",
+      "line": 71,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.PermutationModel.left_wall_time",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/PermutationTableau.lean",
+      "line": 118,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.PermutationModel.right_wall_time",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/PermutationTableau.lean",
+      "line": 127,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.PermutationModel.cell_time",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/PermutationTableau.lean",
+      "line": 137,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.Mark",
+      "kind": "inductive",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 18,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.Adjacent",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.Starts",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 32,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.Ends",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.Tail",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 40,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.Accepted",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 44,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.tail_post",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 48,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.tail_head",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 53,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.tail_pre_form",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 58,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.tail_pre_word",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 71,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.accepted_word",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 76,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.accepted_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 81,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.mark",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 98,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.fromTag",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 101,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.fromTag_resetTag",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 107,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.mark_word",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 112,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.mark_accepted",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 119,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.mark_head_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 123,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.accepted_ofFn_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 130,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.mark_injective",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 146,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.rank",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 152,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.adjacent_rank",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 155,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.head_next",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 158,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.periodic_no_head",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 163,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.rightLocal",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 179,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.leftLocal",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 182,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.rightUpdate",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 185,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.leftUpdate",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 188,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.rightUpdate_mark",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 191,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.PositionTrack.leftUpdate_mark",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/PositionTrack.lean",
+      "line": 197,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.Halts",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 30,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.HaltCertificate",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.checkHaltCertificate",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 41,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.checkHaltCertificate_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 44,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.halts_iff_certificate",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 51,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.haltCertificate_mono",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 61,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.halts_recursivelyEnumerable",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 65,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.halts_not_computable",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 68,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.nonhalting_not_recursivelyEnumerable",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 71,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.encodeProgram",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 75,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.decodeProgram",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 79,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.inputEnabled",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 83,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.decodeProgram_encodeProgram",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 85,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.inputEnabled_encodeProgram",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 89,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.encodeProgram_injective",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 92,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.encodeProgram_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 96,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.decodeProgram_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 100,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.inputEnabled_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 103,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.wordEval",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 107,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.WordHalts",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 111,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.wordEval_encodeProgram",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 113,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.wordHalts_encodeProgram",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 117,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.wordEval_partrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 121,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.wordHalts_recursivelyEnumerable",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 126,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.halts_manyOne_wordHalts",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 129,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.wordHalts_not_computable",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 132,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.zeroWord_not_halting",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 138,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.encodedWordEval",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 143,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.encodedWordEval_partrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 146,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.encodedWordEval_encodeWord",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Program.lean",
+      "line": 150,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.Pullback",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/Pullback.lean",
+      "line": 23,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.Pullback.h_domain",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Pullback.lean",
+      "line": 46,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.Pullback.v_domain",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Pullback.lean",
+      "line": 50,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.Pullback.lab_domain",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Pullback.lean",
+      "line": 54,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.Pullback.h_preserve",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Pullback.lean",
+      "line": 58,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.Pullback.v_preserve",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Pullback.lean",
+      "line": 64,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.Pullback.lab_preserve",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Pullback.lean",
+      "line": 70,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.Pullback.path_preserve",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Pullback.lean",
+      "line": 77,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.Pullback.q1",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Pullback.lean",
+      "line": 94,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.Pullback.q2",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Pullback.lean",
+      "line": 105,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.Pullback.q3",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Pullback.lean",
+      "line": 115,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.Pullback.q4Marked",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Pullback.lean",
+      "line": 122,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.Pullback.q4Prefix",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Pullback.lean",
+      "line": 129,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.Pullback.legal",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Pullback.lean",
+      "line": 137,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetGrammar.Tag",
+      "kind": "inductive",
+      "file": "TuranUniversality/Computation/ResetGrammar.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetGrammar.Adjacent",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ResetGrammar.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetGrammar.Starts",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ResetGrammar.lean",
+      "line": 44,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetGrammar.Ends",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ResetGrammar.lean",
+      "line": 49,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetGrammar.Tail",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ResetGrammar.lean",
+      "line": 54,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetGrammar.Accepted",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ResetGrammar.lean",
+      "line": 59,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetGrammar.tail_initial",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetGrammar.lean",
+      "line": 82,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetGrammar.tail_running",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetGrammar.lean",
+      "line": 88,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetGrammar.tail_post",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetGrammar.lean",
+      "line": 94,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetGrammar.tail_halt",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetGrammar.lean",
+      "line": 100,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetGrammar.tail_pre_form",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetGrammar.lean",
+      "line": 106,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetGrammar.tail_pre_reset",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetGrammar.lean",
+      "line": 123,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetGrammar.accepted_reset",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetGrammar.lean",
+      "line": 129,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetGrammar.accepted_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetGrammar.lean",
+      "line": 136,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetGrammar.reset_halt_count",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetGrammar.lean",
+      "line": 173,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetGrammar.resetTag",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ResetGrammar.lean",
+      "line": 178,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetGrammar.resetTag_word",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetGrammar.lean",
+      "line": 181,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetGrammar.accepted_resetTag",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetGrammar.lean",
+      "line": 194,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.Symbol",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 23,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.Segment",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.initialSymbol",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.initialRow",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.runningRow",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.data",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 37,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.tags",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 40,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.ValidSymbol",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 44,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.Admissible",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 52,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.IsReset",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 56,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.data_running",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 60,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.initial_admissible",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 62,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.running_admissible",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 70,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.tag_mem",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 79,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.admissible_cases",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 82,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.reset_tags",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 100,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.reset_not_initial",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 112,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.reset_haltingHead",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 116,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.extendSymbol",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 127,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.extendSymbol_data",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 132,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.LocalStep",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 138,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.Step",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 146,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.step_initial",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 152,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.step_from_initial",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 158,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.step_from_running",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 164,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.step_running",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 175,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.step_reset",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 182,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.step_to_reset",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 190,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.EventuallyHalts",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 201,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.Returns",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 205,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.positive_reach_invariant",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 211,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.returns_sound",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 237,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.AllHeadsTerminal",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 245,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.finiteUpdate_fixed_of_terminal",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 248,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.UniqueHaltingHead",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 270,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.uniqueHaltingHead_allTerminal",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 275,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.decorate",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 287,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.decorate_reset",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 291,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.decorate_admissible",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 295,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.running_iterations",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 309,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.returns_of_unique_halting",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 321,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.uniqueHaltingHead_of_window",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 336,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.inputFrozen",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 361,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.halts_iff_reset_return",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 369,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.ResetProtocol.exists_finite_reset_interpreter",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/ResetProtocol.lean",
+      "line": 389,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.restrictMatching",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Restriction.lean",
+      "line": 16,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.mem_restrictMatching",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Restriction.lean",
+      "line": 34,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.restrict",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Restriction.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.restrict_J",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Restriction.lean",
+      "line": 57,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.restrict_R",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Restriction.lean",
+      "line": 61,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.restrict_S",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Restriction.lean",
+      "line": 65,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.restrict_label",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Restriction.lean",
+      "line": 69,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.restrict_marks",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Restriction.lean",
+      "line": 71,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.restrictionPullback",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/Restriction.lean",
+      "line": 74,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.restrict_legal",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Restriction.lean",
+      "line": 88,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.h_restrict_mono",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Restriction.lean",
+      "line": 92,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.path_restrict_mono",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Restriction.lean",
+      "line": 100,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.retain_h",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Restriction.lean",
+      "line": 104,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.retain_v",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Restriction.lean",
+      "line": 110,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.retain_lab",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Restriction.lean",
+      "line": 116,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.Realization.path_small_support",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/Restriction.lean",
+      "line": 123,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.decodedLabel",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/RootedRealization.lean",
+      "line": 26,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.decodedLabel_of_declared",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/RootedRealization.lean",
+      "line": 30,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.computationalTypes_disjoint",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/RootedRealization.lean",
+      "line": 38,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.rootedRealization",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/RootedRealization.lean",
+      "line": 51,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Computation.MatchingSystem.RootedLegal",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/RootedRealization.lean",
+      "line": 93,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.staticOf",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/RowFrame.lean",
+      "line": 16,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.centerIndex",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/RowFrame.lean",
+      "line": 20,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.leftIndex",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/RowFrame.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.rightIndex",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/RowFrame.lean",
+      "line": 22,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.Frame",
+      "kind": "structure",
+      "file": "TuranUniversality/Computation/RowFrame.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.Frame.static",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/RowFrame.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.Frame.dynamic",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/RowFrame.lean",
+      "line": 37,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.Frame.cell_at",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/RowFrame.lean",
+      "line": 39,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.Frame.width_pos",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/RowFrame.lean",
+      "line": 44,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.Frame.unary",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/RowFrame.lean",
+      "line": 54,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.Frame.starts",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/RowFrame.lean",
+      "line": 60,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.Frame.ends",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/RowFrame.lean",
+      "line": 68,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.Frame.adjacent",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/RowFrame.lean",
+      "line": 76,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.Frame.static_accepted",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/RowFrame.lean",
+      "line": 85,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.Frame.dynamic_admissible",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/RowFrame.lean",
+      "line": 90,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.Frame.left_dynamic",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/RowFrame.lean",
+      "line": 97,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.Frame.right_dynamic",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/RowFrame.lean",
+      "line": 114,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.Frame.step",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/RowFrame.lean",
+      "line": 134,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.LocalSystem.Frame.static_eq_of_evolution",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/RowFrame.lean",
+      "line": 147,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.prefixCheck_positions",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/RowInput.lean",
+      "line": 17,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.castFiniteRow",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/RowInput.lean",
+      "line": 48,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.returns_cast",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/RowInput.lean",
+      "line": 51,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.returns_asFinite_ofFn",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/RowInput.lean",
+      "line": 57,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.finite_valid_return_halts",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/RowInput.lean",
+      "line": 67,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.exists_finite_valid_return",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/RowInput.lean",
+      "line": 76,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.stackRun",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/StackMachine.lean",
+      "line": 27,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.exists_stackProgram",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StackMachine.lean",
+      "line": 33,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.stackStateSupport",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/StackMachine.lean",
+      "line": 45,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.stackStateSupport_closed",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StackMachine.lean",
+      "line": 50,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.exists_universal_stackProgram",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StackMachine.lean",
+      "line": 58,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.exists_word_stackProgram",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StackMachine.lean",
+      "line": 69,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StatePadding.alphabetIdentity",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/StatePadding.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StatePadding.inclusion",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/StatePadding.lean",
+      "line": 26,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StatePadding.retraction",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/StatePadding.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StatePadding.machine",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/StatePadding.lean",
+      "line": 32,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StatePadding.retraction_inclusion",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StatePadding.lean",
+      "line": 35,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Computation.StatePadding.eval_dom_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StatePadding.lean",
+      "line": 40,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StatePadding.supports_original",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StatePadding.lean",
+      "line": 51,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StatePadding.MachineState",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Computation/StatePadding.lean",
+      "line": 64,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StatePadding.universalMachine",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/StatePadding.lean",
+      "line": 66,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Computation.StatePadding.universal_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StatePadding.lean",
+      "line": 71,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StatePadding.machineState_card",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StatePadding.lean",
+      "line": 76,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.Symbol",
+      "kind": "inductive",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 22,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.Adjacent",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 38,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.Starts",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 49,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.Ends",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 53,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.Tail",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 57,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.Accepted",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 61,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.tail_after",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 65,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.tail_end",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 71,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.tail_input_form",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 77,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.tail_start_input",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 94,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.tail_before_form",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 100,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.tail_input_word",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 117,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.tail_before_word",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 123,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.accepted_word",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 131,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.accepted_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 140,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.inputWord",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 162,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.PrefixCheck",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 168,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.prefixCheck_before",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 173,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.prefixCheck_input",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 179,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.prefixCheck_after",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 185,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.input_tail_prefix",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 191,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.input_word_prefix",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 197,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.prefixCheck_word",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 204,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.Valid",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 214,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.valid_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 218,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.frozen",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 233,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.frozen_valid",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticInput.lean",
+      "line": 240,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.paddedWindow",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/StaticWindow.lean",
+      "line": 22,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.frozenCells",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/StaticWindow.lean",
+      "line": 26,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.frozenCells_length",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticWindow.lean",
+      "line": 30,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.getI_replicate_blank",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticWindow.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.getI_map_plain",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticWindow.lean",
+      "line": 42,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.paddedWindow_at",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticWindow.lean",
+      "line": 48,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.asFinite",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/StaticWindow.lean",
+      "line": 73,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.extend_asFinite_nonneg",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticWindow.lean",
+      "line": 76,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.extend_frozenCells",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticWindow.lean",
+      "line": 86,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.paddedWindow_toCfg",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticWindow.lean",
+      "line": 102,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.returns_window_sound",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticWindow.lean",
+      "line": 111,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.returns_of_window_run",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticWindow.lean",
+      "line": 129,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.valid_return_halts",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticWindow.lean",
+      "line": 143,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.StaticInput.halts_iff_valid_return",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/StaticWindow.lean",
+      "line": 157,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.TapeAlphabet",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Computation/TapeMachine.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.postProgram",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/TapeMachine.lean",
+      "line": 35,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.TapeLabel",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Computation/TapeMachine.lean",
+      "line": 38,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.tapeProgram",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/TapeMachine.lean",
+      "line": 42,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.tapeInput",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/TapeMachine.lean",
+      "line": 46,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.tapeRun",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/TapeMachine.lean",
+      "line": 51,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.tapeRun_dom_iff_stackRun",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/TapeMachine.lean",
+      "line": 57,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.tapeStateSupport",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/TapeMachine.lean",
+      "line": 78,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Computation.tapeStateSupport_closed",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/TapeMachine.lean",
+      "line": 83,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.exists_universal_tapeProgram",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/TapeMachine.lean",
+      "line": 94,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.exists_word_tapeProgram",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/TapeMachine.lean",
+      "line": 101,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.UniversalCausalInterpreter.code",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/UniversalCausalInterpreter.lean",
+      "line": 21,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Computation.UniversalCausalInterpreter.MachineState",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Computation/UniversalCausalInterpreter.lean",
+      "line": 23,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.UniversalCausalInterpreter.code_spec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/UniversalCausalInterpreter.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.UniversalCausalInterpreter.machine_spec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/UniversalCausalInterpreter.lean",
+      "line": 44,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.UniversalCausalInterpreter.machine",
+      "kind": "def",
+      "file": "TuranUniversality/Computation/UniversalCausalInterpreter.lean",
+      "line": 49,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Computation.UniversalCausalInterpreter.machine_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/UniversalCausalInterpreter.lean",
+      "line": 52,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.UniversalCausalInterpreter.wordHalts_iff_accepts",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/UniversalCausalInterpreter.lean",
+      "line": 56,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Computation.UniversalCausalInterpreter.trace_wordHalts",
+      "kind": "theorem",
+      "file": "TuranUniversality/Computation/UniversalCausalInterpreter.lean",
+      "line": 63,
+      "column": 1
+    }
+  ],
+  "private": [],
+  "public_count": 787,
+  "theorems": 542,
+  "driver_sha256": "e7944be07285a07b907c5dfefdb006db365359f912fe848002c8db8581db5eb4"
+}

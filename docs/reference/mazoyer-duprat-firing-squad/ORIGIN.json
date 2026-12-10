@@ -1,0 +1,100 @@
+{
+  "repository": "https://github.com/rocq-archive/firing-squad",
+  "commit": "821676dce0353798b0651d058ffb22b65fb09097",
+  "license": "LGPL-2.1-or-later",
+  "author": "Jean Duprat",
+  "retrieved": "2026-12-10",
+  "files": [
+    {
+      "path": "LICENSE",
+      "git_blob_sha1": "8add30ad590a65db7e5914f5417eac39a64402a3",
+      "url": "https://github.com/rocq-archive/firing-squad/blob/821676dce0353798b0651d058ffb22b65fb09097/LICENSE"
+    },
+    {
+      "path": "Make",
+      "git_blob_sha1": "99e528a8fe3afc1a612a378d5566f076cc652de5",
+      "url": "https://github.com/rocq-archive/firing-squad/blob/821676dce0353798b0651d058ffb22b65fb09097/Make"
+    },
+    {
+      "path": "README",
+      "git_blob_sha1": "4aadce00697e233d48b59b4b9ffbbc4aa7cc7b2f",
+      "url": "https://github.com/rocq-archive/firing-squad/blob/821676dce0353798b0651d058ffb22b65fb09097/README"
+    },
+    {
+      "path": "algo.v",
+      "git_blob_sha1": "4207524418b46a9dabf21c57cda7cc8b3d5dec07",
+      "url": "https://github.com/rocq-archive/firing-squad/blob/821676dce0353798b0651d058ffb22b65fb09097/algo.v"
+    },
+    {
+      "path": "autom.v",
+      "git_blob_sha1": "7cb61f9451d09f5b9b260ee0a30668191fa70d72",
+      "url": "https://github.com/rocq-archive/firing-squad/blob/821676dce0353798b0651d058ffb22b65fb09097/autom.v"
+    },
+    {
+      "path": "basic.v",
+      "git_blob_sha1": "769d7c70f3a7c387464592eec386f54364edb8ef",
+      "url": "https://github.com/rocq-archive/firing-squad/blob/821676dce0353798b0651d058ffb22b65fb09097/basic.v"
+    },
+    {
+      "path": "bib.v",
+      "git_blob_sha1": "a945b686a00d7bb2641e7bfd29cbe308a01d0ae7",
+      "url": "https://github.com/rocq-archive/firing-squad/blob/821676dce0353798b0651d058ffb22b65fb09097/bib.v"
+    },
+    {
+      "path": "bord.v",
+      "git_blob_sha1": "017a0048a25398690089d95eb46b9c28d81b9327",
+      "url": "https://github.com/rocq-archive/firing-squad/blob/821676dce0353798b0651d058ffb22b65fb09097/bord.v"
+    },
+    {
+      "path": "constr.v",
+      "git_blob_sha1": "3c7503f3383d1c41c2dded29bfb475397ef0e89f",
+      "url": "https://github.com/rocq-archive/firing-squad/blob/821676dce0353798b0651d058ffb22b65fb09097/constr.v"
+    },
+    {
+      "path": "description",
+      "git_blob_sha1": "ea753ebb7ab09c519f5417ff6689174c6ae3a700",
+      "url": "https://github.com/rocq-archive/firing-squad/blob/821676dce0353798b0651d058ffb22b65fb09097/description"
+    },
+    {
+      "path": "double_diag.v",
+      "git_blob_sha1": "eb6c17d9711dfc275dcf132906591035c83ea5d5",
+      "url": "https://github.com/rocq-archive/firing-squad/blob/821676dce0353798b0651d058ffb22b65fb09097/double_diag.v"
+    },
+    {
+      "path": "extract.v",
+      "git_blob_sha1": "52c6cb2f5b3dc2bd5d7c475685b914f815612bb5",
+      "url": "https://github.com/rocq-archive/firing-squad/blob/821676dce0353798b0651d058ffb22b65fb09097/extract.v"
+    },
+    {
+      "path": "final.v",
+      "git_blob_sha1": "613a73ce24a4340fb53bac213d5eb20886773592",
+      "url": "https://github.com/rocq-archive/firing-squad/blob/821676dce0353798b0651d058ffb22b65fb09097/final.v"
+    },
+    {
+      "path": "geom.v",
+      "git_blob_sha1": "bf394558686b08f335c5d7f6635fa051f80b02e2",
+      "url": "https://github.com/rocq-archive/firing-squad/blob/821676dce0353798b0651d058ffb22b65fb09097/geom.v"
+    },
+    {
+      "path": "reflection.v",
+      "git_blob_sha1": "efc052b45dc7fa91b9c153946cd3a59fa770a995",
+      "url": "https://github.com/rocq-archive/firing-squad/blob/821676dce0353798b0651d058ffb22b65fb09097/reflection.v"
+    },
+    {
+      "path": "sommet.v",
+      "git_blob_sha1": "8df00734e0e4b688c74f724a84300774d40b27f5",
+      "url": "https://github.com/rocq-archive/firing-squad/blob/821676dce0353798b0651d058ffb22b65fb09097/sommet.v"
+    },
+    {
+      "path": "trapeze.v",
+      "git_blob_sha1": "fec7adbc5dca665d1b50b79c3de1ee1e310e2f06",
+      "url": "https://github.com/rocq-archive/firing-squad/blob/821676dce0353798b0651d058ffb22b65fb09097/trapeze.v"
+    },
+    {
+      "path": "vertical.v",
+      "git_blob_sha1": "f5e5dc0b21e23c6e86bb15e63d3469f999d9ed49",
+      "url": "https://github.com/rocq-archive/firing-squad/blob/821676dce0353798b0651d058ffb22b65fb09097/vertical.v"
+    }
+  ],
+  "scope": "Upstream Coq source reference only. No Coq statement is imported as a Lean axiom. Lean ports must be checked separately."
+}
