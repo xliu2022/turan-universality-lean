@@ -33,9 +33,9 @@ The strengthened V5 Theorem 1.3 remains incomplete: the concrete root-code famil
 
 That checkpoint passed 3,560 build jobs and audited all 1,377 StructuralThree declarations and all 447 StructuralSuspension declarations. The earlier draft reports are historical checkpoints superseded by that verification. The V5 manuscript is included byte-for-byte as `source/turan_universality_V5.tex`.
 
-**Current verified continuation (2026-12-10):** 13 further modules and 155 theorems connect actual endpoint models, globally legal candidate codes, finite decoded rules, actual code completion and root-block union. `DecodedModelNormalization.exists_normalized_reduction` produces an actual reduced presentation fixed by both completion operations, preserving the full inner graph and surviving normalized payload, with no decrease in the actual union polynomial. The two operations preserve semantic readouts, commute and are idempotent. Actual bounded declaration and illegal-code certificates, independent finite root choices, concrete matching-fork and single-anchor rules, and their consequences on the reduced positive support are also proved. See the [model normalization report](docs/v5-guarded-model-normalization-2026-12-10.md) and [independent scope review](docs/v5-decoded-grammar-scope-2026-12-10.md).
+**Current verified continuation (2026-12-10):** 17 further modules and 200 theorems compile any given finite positive decoded rule list into actual finite rooted three-graphs. Compatible core identifications, independent root choices, declaration certificates and private inner partners are composed with illegal-code and endpoint obstruction families. `RootedGuardedCompiler.unionFree_family_iff` identifies avoidance of the combined family with global code legality, rule legality, endpoint payload compatibility and endpoint shadow independence. `RootedGuardedCompiler.exists_normalized_reduction` preserves the same actual family through score-nondecreasing reduction and both completion operations, keeping the entire inner graph. The strict guarded semantics and a concrete heterogeneous matching catalogue are also compiled. See the [rooted compiler report](docs/v5-rooted-compiler-2026-12-10.md) and [independent scope review](docs/v5-rooted-compiler-scope-2026-12-10.md).
 
-The current aggregate build passes 3,573 jobs. All 1,567 StructuralThree declarations and all 447 StructuralSuspension declarations pass the standard-axiom audit; all 138 previously verified three-uniform modules and 53 suspension modules remain byte-identical. No new proof holes, custom axioms or new-module warnings were introduced. Arbitrary candidate atoms remain semantic; compatible position identifications, the full machine-specific rule catalogue, ordinary unlabelled compilation and final extremal classification remain separate obligations. Strengthened Theorem 1.3 is still incomplete, and Theorem 1.4 remains excluded.
+The current aggregate build passes 3,590 jobs. All 1,847 StructuralThree declarations and all 447 StructuralSuspension declarations pass the standard-axiom audit; all 151 previously verified three-uniform modules and 53 suspension modules remain byte-identical. No new proof holes, custom axioms or new-module warnings were introduced. The compiler excludes arbitrary candidate-membership atoms and its homomorphisms still fix named roots and preserve the data sort. The full machine-specific rule catalogue, inner forbidden-pattern integration, ordinary unlabelled root elimination, encoded primitive-recursive compilation and final extremal classification remain separate obligations. Strengthened Theorem 1.3 is still incomplete, and Theorem 1.4 remains excluded.
 
 ## Results
 
@@ -196,9 +196,9 @@ other dependencies retain their own licenses.
 The pre-submission review was conducted by the agents listed in
 [`formalization.yaml`](formalization.yaml), which also describes AI assistance during development.
 
-### V5 positive private-partner continuation (uncompiled source)
+### Earlier V5 source checkpoint (2026-12-09)
 
-A further source-level continuation isolates genuinely positive inner-edge
+An earlier source-level continuation isolates positive inner-edge
 certificates, cleans zero-weight inner edges without changing the actual
 polynomial, constructs a corresponding finite protected random reduction,
 and proves conditional positive mixed-pattern legality under literal outer-row
@@ -206,5 +206,6 @@ cloning. It also derives exact code-candidate and root-shadow properties
 for the cleaned endpoints and connects the cloned graph polynomial to the
 verified weight-pushforward formula. See
 [positive private-partner report](docs/v5-private-partners-positive-cleaning-2026-12-09.md).
-**These new Lean files are pending compilation and kernel checking.** The
-strengthened V5 Theorem 1.3 remains incomplete; Theorem 1.4 is excluded.
+That report records an earlier source-only checkpoint. Those modules are
+included in the successful current aggregate build and axiom audit reported
+above. The strengthened V5 Theorem 1.3 remains incomplete; Theorem 1.4 is excluded.

@@ -59,6 +59,24 @@ public import TuranUniversality.StructuralThree.DecodedGuardedReduction
 public import TuranUniversality.StructuralThree.DecodedModelNormalization
 public import TuranUniversality.StructuralThree.ReducedDecodedMatching
 
+public import TuranUniversality.StructuralThree.DecodedPatternFamilies
+public import TuranUniversality.StructuralThree.DecodedMatchingCatalogue
+public import TuranUniversality.StructuralThree.DecodedIdentifications
+public import TuranUniversality.StructuralThree.DecodedIdentificationFamilies
+public import TuranUniversality.StructuralThree.DecodedPositiveCertificates
+public import TuranUniversality.StructuralThree.DecodedPositiveIdentifications
+public import TuranUniversality.StructuralThree.RootedPositivePatterns
+public import TuranUniversality.StructuralThree.RootedPatternUnion
+public import TuranUniversality.StructuralThree.RootedPatternFamilies
+public import TuranUniversality.StructuralThree.RootedPatternTransport
+public import TuranUniversality.StructuralThree.DecodedRootedCompiler
+public import TuranUniversality.StructuralThree.RootedIllegalCodes
+public import TuranUniversality.StructuralThree.RootedGrammarCompiler
+public import TuranUniversality.StructuralThree.RootedStrictCompiler
+public import TuranUniversality.StructuralThree.CompiledGuardedReduction
+public import TuranUniversality.StructuralThree.RootedEndpointCertificates
+public import TuranUniversality.StructuralThree.RootedGuardedCompiler
+
 /-! Finite codes, actual declared/ambiguous graph scores, root averaging,
 fine localization, macro uniqueness, algebraicity, rational approximation,
 ambiguity deletion, and physical equality structure in the V5 three-uniform
