@@ -102,6 +102,34 @@ public import TuranUniversality.StructuralThree.RootedCanonicalReduction
 public import TuranUniversality.StructuralThree.RootedCompleteDensity
 public import TuranUniversality.StructuralThree.RootedFreeReduction
 
+public import TuranUniversality.StructuralThree.ComputationalGrammar
+public import TuranUniversality.StructuralThree.ComputationalSemantics
+public import TuranUniversality.StructuralThree.ComputationalArrows
+public import TuranUniversality.StructuralThree.PhysicalComputationalArrows
+public import TuranUniversality.StructuralThree.StructuralPhysicalTypes
+public import TuranUniversality.StructuralThree.ElementaryTypeRules
+public import TuranUniversality.StructuralThree.StructuralLocalGrammar
+public import TuranUniversality.StructuralThree.RootedStrictComplete
+public import TuranUniversality.StructuralThree.StructuralLocalCompiler
+public import TuranUniversality.StructuralThree.StructuralPhaseRules
+public import TuranUniversality.StructuralThree.DecodedMatchingExtraction
+public import TuranUniversality.StructuralThree.DecodedPhaseSystem
+public import TuranUniversality.StructuralThree.PhaseRelations
+public import TuranUniversality.StructuralThree.PhaseCompletion
+public import TuranUniversality.StructuralThree.PhasePathEnergy
+public import TuranUniversality.StructuralThree.PhaseEnergy
+public import TuranUniversality.StructuralThree.MatchingComposition
+public import TuranUniversality.StructuralThree.PhaseAttachment
+public import TuranUniversality.StructuralThree.PhaseZeroEnergy
+public import TuranUniversality.StructuralThree.PhaseTemplates
+public import TuranUniversality.StructuralThree.EffectiveEnergy
+public import TuranUniversality.StructuralThree.ForwardGate
+public import TuranUniversality.StructuralThree.CausalTermination
+public import TuranUniversality.StructuralThree.HorizontalEffectiveEnergy
+public import TuranUniversality.StructuralThree.StructuralPhaseCompletion
+public import TuranUniversality.StructuralThree.StructuralCausalTermination
+public import TuranUniversality.StructuralThree.StructuralHorizontalEnergy
+
 /-! Finite codes, actual declared/ambiguous graph scores, root averaging,
 fine localization, macro uniqueness, algebraicity, rational approximation,
 ambiguity deletion, and physical equality structure in the V5 three-uniform
@@ -114,8 +142,9 @@ and identifies the exact expected polynomial of the actual union graph.
 Weight-independent endpoint legality now permits the entire original inner
 graph to be retained. Each terminal coarse state has an actual legal
 expansion with the same score; reducedness holds after pooling the payload.
-The four-port result classifies complete two-by-two matchings. It does not
-establish that small physical deficit forces completion.
+The actual phase rules now force completion from sufficiently small actual
+phase defect. Their four-position component has precisely the two J/F
+templates, and zero defect concentrates all phase-domain mass there.
 
 Actual code completion and root-block union preserve finite decoded rules.
 The semantic model now records the actual inner forbidden-pattern condition,
@@ -125,6 +154,13 @@ without reducing the actual union score. Finite declaration certificates,
 independent root choices and concrete guarded fork/anchor rules are connected
 to this model; the reduced coarse support supplies their required pair guards.
 
-The concrete rooted/typed causal grammar, the limiting passage, computational
-core extraction, completed-profile uniqueness, and final structural
-classification remain separate obligations. -/
+The concrete local physical grammar now supplies actual state-correct H/V
+arrows, phase matching/opposition/anchor laws, and a finite ordinary output
+family with exact strict semantics. A quantitative forward gate forces an
+actual terminal-state path from the extracted seed. Both the actual phase
+defect and effective-energy thresholds are explicit premises.
+
+The complete machine transition/prefix/commutation grammar, rigid root-code
+construction, global vertical energy accounting, limiting passage, full
+computation-cylinder extraction, completed-profile uniqueness, and final
+structural classification remain separate obligations. -/
