@@ -439,3 +439,19 @@ public import TuranUniversality.StructuralThree.ClockedSuspensionTransfer
 public import TuranUniversality.Effective.ClockedRankCompiler
 public import TuranUniversality.StructuralThree.ClockedMacroConvergence
 public import TuranUniversality.StructuralThree.SaturatedOriginalEdit
+
+public import TuranUniversality.StructuralThree.ClockedNonhaltingRanks
+
+public import TuranUniversality.StructuralThree.ClockedInnerLimits
+
+public import TuranUniversality.StructuralThree.ClockedResultOriginalCoordinates
+
+public import TuranUniversality.StructuralThree.ClockedHaltingLosses
+
+public import TuranUniversality.StructuralThree.ClockedOptimizerConvergence
+
+public import TuranUniversality.StructuralThree.ClockedCoefficientConvergence
+
+public import TuranUniversality.StructuralThree.ClockedClosedCoreAtoms
+
+public import TuranUniversality.StructuralThree.QuadraticKernelTwins

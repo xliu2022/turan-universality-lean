@@ -1,0 +1,49 @@
+{
+  "checkpoint": "v5-nonhalting-structure-2026-12-10",
+  "baseline": "5b08f72527e73b46adb0f767e1eb9ccda2c82da0",
+  "target": "TuranUniversality.Registry.structuralV5Statement",
+  "full_strengthened_theorem_1_3_proved": false,
+  "nonhalting_branch_all_ranks_proved": true,
+  "new_verified_modules": 46,
+  "new_explicit_public_declarations": 262,
+  "new_theorems": 215,
+  "preserved_files": 1415,
+  "old_files_unchanged": true,
+  "only_old_file_edit": "StructuralThree import aggregate",
+  "aggregate_build": {
+    "success": true,
+    "jobs": 4409
+  },
+  "axiom_audit": {
+    "expected": 262,
+    "observed": 262,
+    "all_covered_once": true,
+    "standard_axioms_only": true,
+    "axiom_set_counts": {
+      "Classical.choice, Quot.sound, propext": 262
+    }
+  },
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiom_log_sha256": "9ec3114190a7089bf2e0babcab98e6932e9d6cd6713f07e26b3ef9c13bc18ad9",
+  "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "mathlib_commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "completed": [
+    "literal public nonhalting StableWithPattern on original vertices in every rank at least three",
+    "entire nonhalting ordinary extremal space singleton, fixed patterns and balanced counts and exact individual zero test coordinates",
+    "actual raw original-weight nonhalting extra-edge convergence with carrier-independent thresholds",
+    "exact preserved expectations for every actual outer subgraph under true finite reduction",
+    "actual seven-module core/exterior defect splitting and automatic anchor-free exterior extinction",
+    "unchanged whole original inner profiles converge only to actual inner ordinary extrema",
+    "actual phasewise unique optimizers and original core-coordinate transport"
+  ],
+  "remaining": [
+    "halting original exterior role partition and all individual palette reconstruction",
+    "whole halting ordinary extremal space equality with the two already constructed phase images",
+    "assemble literal structuralV5Statement after reverse inclusion"
+  ],
+  "scope_note": "Intermediate checkpoint during continued work. Full strengthened Theorem 1.3 has not yet been proved."
+}
