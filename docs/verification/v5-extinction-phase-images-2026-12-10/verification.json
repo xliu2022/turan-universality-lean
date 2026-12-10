@@ -1,0 +1,53 @@
+{
+  "checkpoint": "v5-extinction-phase-images-2026-12-10",
+  "baseline": "c63185a622c9636bcc358f2ce0aaed934f61c0e6",
+  "full_strengthened_theorem_1_3_proved": false,
+  "target": "TuranUniversality.Registry.structuralV5Statement",
+  "new_verified_modules": 81,
+  "new_explicit_public_declarations": 545,
+  "new_theorems": 443,
+  "preserved_files": 1012,
+  "old_proofs_unchanged": true,
+  "only_old_source_edit": "StructuralThree import aggregate",
+  "aggregate_build": {
+    "success": true,
+    "jobs": 4355
+  },
+  "new_declaration_axiom_audit": {
+    "expected": 545,
+    "observed": 545,
+    "all_covered_once": true,
+    "standard_axioms_only": true,
+    "axiom_set_counts": {
+      "Classical.choice, Quot.sound, propext": 501,
+      "Quot.sound, propext": 12,
+      "none": 24,
+      "propext": 8
+    }
+  },
+  "axiom_log_sha256": "353e90164790c6ff74da1f13dbfa7fdfb8b053a14f81816ce888aee0700cc8cb",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "mathlib_commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "manuscript_sha256": "9a6245512416551ffdd1897fce782cb6bf7d52aaab1ba83e26d21bf79f41e291",
+  "completed": [
+    "host-size-independent actual nonhalting indexed-atom extinction on covered supports",
+    "actual full inner extremal spaces embedded homeomorphically into two compact nonempty disjoint outer extremal images with exact separate test coordinates",
+    "joint primitive-recursive actual family compiler and exact density dichotomy for every rank at least three",
+    "entire actual ordinary extremal space homeomorphism under rank suspension",
+    "all-input ordinary near-extremal to canonical/rooted transfer retaining original-vertex edit control",
+    "fixed input-independent actual multiset baseline pattern, unique proportions and balanced rounding",
+    "original-carrier weighted template edit estimate including quotient-cloning collision edits"
+  ],
+  "remaining": [
+    "remove uncovered-support reduction hypotheses from full baseline/core classification",
+    "halting actual core closure and exterior defect equality",
+    "whole ordinary extremal-space exhaustion by the two images",
+    "instantiate original-vertex nonhalting StableWithPattern and full structuralV5Statement"
+  ],
+  "scope_note": "This is an intermediate checkpoint during continued work, not a completion claim."
+}
