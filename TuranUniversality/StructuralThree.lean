@@ -471,3 +471,111 @@ public import TuranUniversality.StructuralThree.ClockedRoleTemplateCompactness
 public import TuranUniversality.StructuralThree.FiniteArrayApproximation
 
 public import TuranUniversality.StructuralThree.CylinderFiniteArray
+
+public import TuranUniversality.RegistryStructuralV5
+
+public import TuranUniversality.StructuralThree.CanonicalDataWeights
+
+public import TuranUniversality.StructuralThree.ClassKernelLoss
+
+public import TuranUniversality.StructuralThree.ClassSamplingGoodEdit
+
+public import TuranUniversality.StructuralThree.ClassSamplingHeavyClasses
+
+public import TuranUniversality.StructuralThree.ClassSamplingOuterEdit
+
+public import TuranUniversality.StructuralThree.ClockedArrayReadback
+
+public import TuranUniversality.StructuralThree.ClockedArrayTransport
+
+public import TuranUniversality.StructuralThree.ClockedFiniteArray
+
+public import TuranUniversality.StructuralThree.ClockedFiniteTemplateApproximation
+
+public import TuranUniversality.StructuralThree.ClockedFiniteTemplateReadout
+
+public import TuranUniversality.StructuralThree.ClockedGoodReferenceSelection
+
+public import TuranUniversality.StructuralThree.ClockedGoodSampleCertificate
+
+public import TuranUniversality.StructuralThree.ClockedOriginalNamedCoordinates
+
+public import TuranUniversality.StructuralThree.ClockedReferenceRoles
+
+public import TuranUniversality.StructuralThree.ClockedReferenceTemplateBounds
+
+public import TuranUniversality.StructuralThree.ClockedReferenceWeightedTemplate
+
+public import TuranUniversality.StructuralThree.ClockedReservoirArrayTransport
+
+public import TuranUniversality.StructuralThree.ClockedResultEditTransfer
+
+public import TuranUniversality.StructuralThree.ClockedResultNamedPalette
+
+public import TuranUniversality.StructuralThree.ClockedResultNonNamed
+
+public import TuranUniversality.StructuralThree.ClockedResultRoles
+
+public import TuranUniversality.StructuralThree.ClockedSampleArrayInvariants
+
+public import TuranUniversality.StructuralThree.ClockedSampledArrayAgreement
+
+public import TuranUniversality.StructuralThree.ClockedSampledHeavyClasses
+
+public import TuranUniversality.StructuralThree.ClockedSampledRoles
+
+public import TuranUniversality.StructuralThree.ClockedSampledSmallClasses
+
+public import TuranUniversality.StructuralThree.ClockedSampledTemplateEdit
+
+public import TuranUniversality.StructuralThree.ClockedSamplerEditBound
+
+public import TuranUniversality.StructuralThree.ClockedSamplerPerturbation
+
+public import TuranUniversality.StructuralThree.ClockedSamplingCoverage
+
+public import TuranUniversality.StructuralThree.ClockedSamplingEvents
+
+public import TuranUniversality.StructuralThree.ClockedSamplingMargins
+
+public import TuranUniversality.StructuralThree.ClockedSamplingSettings
+
+public import TuranUniversality.StructuralThree.ClockedSamplingThresholds
+
+public import TuranUniversality.StructuralThree.ClockedSamplingTruncation
+
+public import TuranUniversality.StructuralThree.ClockedSamplingTruncationBounds
+
+public import TuranUniversality.StructuralThree.ClockedTemplateExtremalReadout
+
+public import TuranUniversality.StructuralThree.ClockedUniformRootedSequence
+
+public import TuranUniversality.StructuralThree.ClockedUniformSampling
+
+public import TuranUniversality.StructuralThree.ClockedV5Assembly
+
+public import TuranUniversality.StructuralThree.FiniteGoodEvents
+
+public import TuranUniversality.StructuralThree.FiniteTemplateErrorBudget
+
+public import TuranUniversality.StructuralThree.GraphEmbeddingTransport
+
+public import TuranUniversality.StructuralThree.HeavyEdgePinning
+
+public import TuranUniversality.StructuralThree.IndependentArraySelection
+
+public import TuranUniversality.StructuralThree.ModuleIncidenceTransport
+
+public import TuranUniversality.StructuralThree.NeutralRoleRepetitions
+
+public import TuranUniversality.StructuralThree.ReservoirCoreTransport
+
+public import TuranUniversality.StructuralThree.ReservoirEmbeddingReflection
+
+public import TuranUniversality.StructuralThree.RolePatternPullback
+
+public import TuranUniversality.StructuralThree.SaturatedIncidenceReadback
+
+public import TuranUniversality.StructuralThree.SaturatedIncidenceTransport
+
+public import TuranUniversality.StructuralThree.WeightedPairPerturbation

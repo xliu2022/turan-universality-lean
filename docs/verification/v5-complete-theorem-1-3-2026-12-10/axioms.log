@@ -1,0 +1,1076 @@
+'TuranUniversality.Registry.structural_v5_main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Registry.structural_v5_for_actual_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralThree.CanonicalDataWeights.data_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.CanonicalDataWeights.uniform_data_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.CanonicalDataWeights.squareMass_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.CanonicalDataWeights.squareMass_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClassKernelLoss.within_le_of_small_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClassKernelLoss.kernel_zero_of_role_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClassSamplingGoodEdit.expect_le_of_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClassSamplingGoodEdit.sampled_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClassSamplingGoodEdit.sampled_edit_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClassSamplingGoodEdit.expected_edit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClassSamplingGoodEdit.original_edit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClassSamplingGoodEdit.original_edit_le_small_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClassSamplingHeavyClasses.heavyClasses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClassSamplingHeavyClasses.selectedSlot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClassSamplingHeavyClasses.residual_slot_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClassSamplingHeavyClasses.heavy_iff_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClassSamplingHeavyClasses.classEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClassSamplingHeavyClasses.heavy_set_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClassSamplingHeavyClasses.exists_equiv_of_image_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClassSamplingOuterEdit.isOuter_symmDifference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClassSamplingOuterEdit.kernel_symmDifference_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClassSamplingOuterEdit.within_le_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClassSamplingOuterEdit.data_mass_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClassSamplingOuterEdit.original_edit_le_expect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedArrayReadback.entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedArrayReadback.array' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedArrayReadback.packetType' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedArrayReadback.entry_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedArrayReadback.array_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedArrayReadback.module_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedArrayReadback.kind_saturated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedArrayReadback.entry_saturated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedArrayReadback.kind_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedArrayReadback.entry_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedArrayReadback.relation_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedArrayReadback.entry_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedArrayReadback.kind_of_named_palette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedArrayReadback.entry_of_named_palette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedArrayTransport.palette_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedArrayTransport.same_carrier_palette_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteArray.Slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteArray.labeling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteArray.presentation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteArray.kind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteArray.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteArray.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteArray.kindCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteArray.presentation_kind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteArray.presentation_eq_cylinder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteArray.entry_eq_cylinder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteArray.entry_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteArray.entry_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteArray.entry_boolean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteArray.row_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteArray.offdiagonal_row_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteArray.row_degrees_independent_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteArray.kind_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteArray.kind_counts_independent_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteArray.kind_count_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteArray.card_slot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteArray.kind_count_equiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteArray.offdiagonal_row_degree_equiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteArray.transported_invariants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteTemplateApproximation.finiteTemplateApprox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteTemplateApproximation.reverseInclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteTemplateApproximation.structuralV5Statement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteTemplateReadout.FiniteTemplateApprox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteTemplateReadout.reverseInclusion_of_finiteTemplateApprox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFiniteTemplateReadout.structuralV5Statement_of_finiteTemplateApprox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodReferenceSelection.exists_leaf_good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodReferenceSelection.factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodReferenceSelection.factor_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodReferenceSelection.value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodReferenceSelection.exists_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodSampleCertificate.Properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodSampleCertificate.Certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodSampleCertificate.Certificate.selection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodSampleCertificate.Certificate.neutral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodSampleCertificate.Certificate.neutral_kind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodSampleCertificate.Certificate.names' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodSampleCertificate.Certificate.properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodSampleCertificate.Certificate.supported' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodSampleCertificate.Certificate.covered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodSampleCertificate.Certificate.bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodSampleCertificate.Certificate.points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodSampleCertificate.Certificate.named_palette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodSampleCertificate.Certificate.invariants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodSampleCertificate.Certificate.macro_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodSampleCertificate.Certificate.payload_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodSampleCertificate.Certificate.root_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodSampleCertificate.Certificate.named_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodSampleCertificate.Certificate.ambiguity_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodSampleCertificate.Certificate.edit_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodSampleCertificate.Certificate.outside_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedGoodSampleCertificate.exists_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Named' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.namedCoordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Selection.originalNamedWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Selection.original_named_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Selection.original_named_to_normalized_dist_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Selection.original_named_dist_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceRoles.slotRole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceRoles.slotRole_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceRoles.slotRole_payload_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceRoles.dataRole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceRoles.role' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceRoles.role_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceRoles.role_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceRoles.dataRole_of_macro' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceRoles.dataRole_of_not_macro' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceRoles.dataRole_of_declared_nonmacro' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceRoles.dataRole_eq_of_class_eq_of_macro' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceRoles.role_eq_of_class_eq_of_macro' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceRoles.dataRole_payload_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceRoles.payload_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceRoles.role_samplePoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceRoles.outerTemplate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceRoles.outerTemplate_isOuter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceTemplateBounds.macro_kernel_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceTemplateBounds.within_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceTemplateBounds.full_template_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceTemplateBounds.union_edit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceTemplateBounds.normalized_edit_le_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceTemplateBounds.full_edit_le_outer_add_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReferenceWeightedTemplate.full_edit_le_outer_add_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReservoirArrayTransport.core_kind_ne_neutral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReservoirArrayTransport.kind_neutral_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReservoirArrayTransport.neutral_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReservoirArrayTransport.exists_core_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReservoirArrayTransport.coreMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReservoirArrayTransport.coreMap_inl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReservoirArrayTransport.coreEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReservoirArrayTransport.coreEquiv_inl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReservoirArrayTransport.core_kind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReservoirArrayTransport.core_incidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReservoirArrayTransport.extension_graph_inverseImage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReservoirArrayTransport.roleEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedReservoirArrayTransport.pattern_graph_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultEditTransfer.declaredEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultEditTransfer.graph_eq_pullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultEditTransfer.weight_pullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultEditTransfer.data_range_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultEditTransfer.root_mem_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultEditTransfer.inr_mem_range_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultEditTransfer.omitted_mass_eq_ambiguity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultEditTransfer.pullback_symmDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultEditTransfer.polynomial_le_pullback_add_ambiguity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultEditTransfer.edit_le_declared_add_ambiguity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Selection.namedDeclaredDataEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Selection.namedRootEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Selection.namedDeclaredRootEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Selection.namedOriginalGraph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Selection.named_original_declared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Selection.declared_named_graph_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Selection.neutralExterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Selection.physicalPatch_named_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Selection.namedOriginalGraph_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Selection.original_weight_le_of_not_named' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Selection.declaredDataRole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Selection.declaredRole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Selection.declaredRole_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Selection.declaredRole_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Selection.declaredDataRole_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Selection.declaredDataRole_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Selection.declaredRole_comp_templateEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Selection.declaredRole_named' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedResultClosedCore.Selection.physicalPatch_eq_roleGraph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampleArrayInvariants.sampleArray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampleArrayInvariants.degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampleArrayInvariants.Invariants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampleArrayInvariants.macroSlot_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampleArrayInvariants.invariants_of_named_palette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampledArrayAgreement.kind_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampledArrayAgreement.entry_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampledArrayAgreement.canonical_agreement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampledHeavyClasses.macroClasses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampledHeavyClasses.macroSlot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampledHeavyClasses.samplePoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampledHeavyClasses.classEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampledHeavyClasses.samplePoint_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampledHeavyClasses.heavy_set_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampledHeavyClasses.exists_named_equiv_of_heavy_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampledHeavyClasses.macroClasses_card_of_heavy_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampledHeavyClasses.payload_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampledHeavyClasses.payload_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampledRoles.positive_point_eq_samplePoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampledRoles.reference_named' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampledRoles.reference_declaredRole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampledSmallClasses.selected_mass_le_of_not_macro' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampledSmallClasses.outside_macro_mass_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampledTemplateEdit.reference_pullback_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampledTemplateEdit.edit_le_declared_add_ambiguity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSampledTemplateEdit.edit_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedUniformSampling.Sampler.expected_edit_le_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedUniformSampling.Sampler.original_outer_edit_le_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedUniformSampling.Sampler.data_l1_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedUniformSampling.Sampler.unselected_mass_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedUniformSampling.Sampler.within_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedUniformSampling.Sampler.polynomial_change_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedUniformSampling.Sampler.edit_change_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedUniformSampling.Sampler.original_edit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingSettings.Settings.cutoff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingCoverage.residualMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingCoverage.failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingCoverage.crossMass_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingCoverage.residualMass_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingCoverage.residualMass_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingCoverage.coverageBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingCoverage.pairBudget_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingCoverage.expected_failure_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingCoverage.pairBudget_zero_residual_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingCoverage.expected_failure_zero_residual_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingCoverage.residual_slot_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingEvents.Good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingEvents.failure_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingEvents.good_probability_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingEvents.residual_mass_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingEvents.residual_slot_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingEvents.residual_slot_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingMargins.exteriorFloor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingMargins.exteriorFloor_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingMargins.tolerance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingMargins.tolerance_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingMargins.neutral_subset_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingMargins.exterior_mass_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingMargins.payload_mass_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingMargins.masses_of_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingMargins.retained_of_small_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingSettings.coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingSettings.coefficient_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingSettings.large_residual_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingSettings.Settings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingSettings.exists_settings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingThresholds.tolerance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingThresholds.tolerance_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingThresholds.tolerance_le_margins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingThresholds.errors_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.region' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.retainedData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.discardedMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.retainedMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.exteriorMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.truncated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.mem_region_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.mem_retained_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.retained_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.split_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.root_unchanged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.endpoint_unchanged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.payloadMass_unchanged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.innerWeights_unchanged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.coefficient_unchanged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.inner_polynomial_unchanged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.l1_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.score_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.discarded_eq_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.residual_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.residual_mass_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.scale_ge_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.scale_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.coordinate_le_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncation.selected_class_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncationBounds.pair_le_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncationBounds.kernel_pair_le_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncationBounds.within_le_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncationBounds.cross_le_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncationBounds.square_scale_le_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncationBounds.within_le_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncationBounds.cross_le_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncationBounds.expected_failure_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncationBounds.expected_score_ge_original' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedSamplingTruncationBounds.score_badMass_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedTemplateExtremalReadout.weights_eq_optimizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedTemplateExtremalReadout.edge_of_original_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedTemplateExtremalReadout.original_limit_mem_optimal_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedTemplateExtremalReadout.original_limit_mem_two_optimal_images' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedUniformRootedSequence.exists_uniform_rooted_sequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedUniformRootedSequence.reservoirSquares_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedUniformSampling.selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedUniformSampling.selected_heavy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedUniformSampling.unselected_light' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedUniformSampling.Sampler' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedUniformSampling.Sampler.payload_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedUniformSampling.Sampler.innerWeights_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedUniformSampling.Sampler.coefficient_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedUniformSampling.Sampler.good_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedUniformSampling.of_settings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedUniformSampling.exists_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedV5Assembly.ReverseInclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedV5Assembly.exactTwoPhases_of_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedV5Assembly.suspended_exactTwoPhases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedV5Assembly.familyRankSpecification_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedV5Assembly.rankSpecification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedV5Assembly.statementFor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedV5Assembly.innerDichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedV5Assembly.structuralV5Statement_of_reverseInclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.FiniteGoodEvents.failure_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.FiniteGoodEvents.failure_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.FiniteGoodEvents.failure_and_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.FiniteGoodEvents.failure_ge_eq_badMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.FiniteGoodEvents.expect_le_of_good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.FiniteTemplateErrorBudget.error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.FiniteTemplateErrorBudget.halfMaxError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.FiniteTemplateErrorBudget.maxHalfError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.FiniteTemplateErrorBudget.error_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.FiniteTemplateErrorBudget.continuous_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.FiniteTemplateErrorBudget.diagonal_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.FiniteTemplateErrorBudget.halfMaxError_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.FiniteTemplateErrorBudget.maxHalfError_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.FiniteTemplateErrorBudget.exists_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.FiniteTemplateErrorBudget.exists_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.FiniteTemplateErrorBudget.exists_half_max_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.FiniteTemplateErrorBudget.exists_max_half_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.RGraph.pullback_eq_inverseImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.pullback_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.pullback_eq_of_edit_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralThree.IndependentArraySelection.lift' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.StructuralThree.IndependentArraySelection.lift_fst' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.StructuralThree.IndependentArraySelection.factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.IndependentArraySelection.marginalLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.IndependentArraySelection.expect_restrict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.IndependentArraySelection.failure_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.IndependentArraySelection.exists_good_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ModuleRelation.coLeaves_iff_shared_incidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ModuleRelation.incidence_iff_types_related' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ModuleRelation.incidence_map_iff_of_bits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ModuleRelation.coLeaves_map_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ModuleRelation.link_pair_map_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.CompletedRolePattern.pattern_count_le_one_of_outside_domain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ClockedFixedParameters.Parameters.historyRolePattern_neutral_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ReservoirCoreTransport.kind_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ReservoirCoreTransport.incidence_map_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ReservoirCoreTransport.graph_edge_map_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ReservoirCoreTransport.graph_inverseImage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.ReservoirCoreTransport.roleEquiv' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.StructuralThree.ReservoirCoreTransport.pattern_graph_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.SaturatedReservoirExtension.model_edge_map_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.SaturatedReservoirExtension.graph_edge_map_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.SaturatedReservoirExtension.graph_inverseImage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.SaturatedReservoirExtension.graph_eq_rolePattern' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.FiniteRolePattern.graph_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralThree.SaturatedIncidenceReadback.Opposite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.SaturatedIncidenceReadback.opposite_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.SaturatedIncidenceReadback.readBit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.SaturatedIncidenceReadback.oriented_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.SaturatedIncidenceReadback.symmetric_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.SaturatedIncidenceReadback.readBit_actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.SaturatedIncidenceReadback.readBit_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.SaturatedIncidenceReadback.relation_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.SaturatedIncidenceReadback.readBit_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.SaturatedIncidenceTransport.dataLink_pair_map_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.SaturatedIncidenceTransport.model_edge_map_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.SaturatedIncidenceTransport.graph_edge_map_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.SaturatedIncidenceTransport.graph_pullback_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.SaturatedIncidenceTransport.graph_pullback_eq_of_bits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.WeightedPairPerturbation.pair_term_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.WeightedPairPerturbation.pair_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.WeightedPairPerturbation.half_pair_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.WeightedPairPerturbation.within_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.WeightedPairPerturbation.cell_mass_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.WeightedPairPerturbation.data_mass_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralThree.WeightedPairPerturbation.data_l1_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.RGraph.edgePolynomial_weight_change_le' depends on axioms: [propext, Classical.choice, Quot.sound]

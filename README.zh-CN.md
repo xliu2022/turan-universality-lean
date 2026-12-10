@@ -1,3 +1,26 @@
+# 加强版 V5 Theorem 1.3 已完成（2026-12-10）
+
+独立声明的完整目标 `TuranUniversality.Registry.structuralV5Statement` 已由无额外前提的定理
+`TuranUniversality.Registry.structural_v5_main_theorem` 证明。
+
+公开入口为 [RegistryStructuralV5.lean](TuranUniversality/RegistryStructuralV5.lean)。范围包括所有 `r ≥ 3`、输入之前固定的代数阈值/测试图/模板比例/平衡取整、非停机分支的原顶点修改稳定性，以及停机分支整个普通极值空间恰好分成两个不交紧相位，每个相位同胚于整个内层普通极值空间，两个测试坐标分别为 `(c, 0)` 与 `(0, c)`。
+
+最终总构建通过 **4532 jobs**；新增 **368 个公开声明**的公理审计全部通过，仅依赖 `propext`、`Classical.choice`、`Quot.sound`。最终定理没有留下结构正确性、覆盖性、逆向包含或模板逼近假设，也不依赖独立声明文件中的占位。
+
+完整说明见[完成报告](docs/verification/v5-complete-theorem-1-3-2026-12-10/report.zh.md)、[验证记录](docs/verification/v5-complete-theorem-1-3-2026-12-10/verification.json)与[语义复核](docs/new-final-audit-2026-12-10.md)。Theorem 1.4（独立性定理）不在本轮范围。原有 V4 证明源码与注册配置均保留。
+
+```sh
+lake exe cache get
+lake build TuranUniversality.RegistryStructuralV5 TuranUniversality.StructuralThree
+lake env lean docs/verification/v5-complete-theorem-1-3-2026-12-10/axioms.lean
+```
+
+## 保留的旧版说明
+
+下文逐字保留此前说明，记录历史版本和检查点。其中“V5 尚未完成”是当时的状态；当前完成状态以上述入口及新验证目录为准。
+
+---
+
 # Turing Universality in Hypergraph Turán Theory
 
 

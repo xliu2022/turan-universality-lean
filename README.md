@@ -1,3 +1,31 @@
+# Strengthened V5 Theorem 1.3 — completed (2026-12-10)
+
+The literal independent target `TuranUniversality.Registry.structuralV5Statement` is now proved without additional hypotheses by:
+
+```lean
+TuranUniversality.Registry.structural_v5_main_theorem
+```
+
+The public entry is [RegistryStructuralV5.lean](TuranUniversality/RegistryStructuralV5.lean). It covers every `r ≥ 3`, the fixed algebraic thresholds and fixed tests/proportions/roundings, original-vertex nonhalting edit stability, and the complete halting extremal space as two disjoint compact phase images, each homeomorphic to the whole ordinary inner extremal space, with individual coordinates `(c, 0)` and `(0, c)`.
+
+The final aggregate build passed **4532 jobs**. All **368 newly added public declarations** were audited; only `propext`, `Classical.choice`, and `Quot.sound` occur. In particular, the public theorem has no unproved structural premise and no dependency on a statement placeholder.
+
+See the [completion report](docs/verification/v5-complete-theorem-1-3-2026-12-10/report.zh.md), [machine-readable verification](docs/verification/v5-complete-theorem-1-3-2026-12-10/verification.json), and [semantic review](docs/new-final-audit-2026-12-10.md). Theorem 1.4 (the independence statement) is outside this completion. Existing V4 source proofs and the old submission configuration remain intact.
+
+Reproduce the proof with the pinned toolchain and mathlib revision:
+
+```sh
+lake exe cache get
+lake build TuranUniversality.RegistryStructuralV5 TuranUniversality.StructuralThree
+lake env lean docs/verification/v5-complete-theorem-1-3-2026-12-10/axioms.lean
+```
+
+## Preserved earlier README
+
+The text below records earlier versions and checkpoints. Its statements that V5 was incomplete are historical; the completion record above and the new verification directory give the current status.
+
+---
+
 # Turing Universality in Hypergraph Turán Theory
 
 **Lean formalization of Theorems 1.1, 1.2 and 1.3 as one Palomar project.**

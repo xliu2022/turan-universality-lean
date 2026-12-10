@@ -1,0 +1,73 @@
+{
+  "completion": "strengthened-theorem-1.3-v5",
+  "date": "2026-12-10",
+  "baseline": "766252e6c59a886ab574149cee1cf2c13fc1e83c",
+  "target": "TuranUniversality.Registry.structuralV5Statement",
+  "public_theorem": "TuranUniversality.Registry.structural_v5_main_theorem",
+  "public_module": "TuranUniversality.RegistryStructuralV5",
+  "full_strengthened_theorem_1_3_proved": true,
+  "remaining_theorem_1_3_obligations": [],
+  "theorem_1_4_included": false,
+  "new_verified_modules": 54,
+  "new_explicit_public_declarations": 368,
+  "new_theorems": 278,
+  "preserved_files": 1548,
+  "old_proof_sources_unchanged": true,
+  "old_file_changes": {
+    "TuranUniversality/StructuralThree.lean": "additive public imports only",
+    "README.md": "completion notice prepended; old text preserved verbatim",
+    "README.zh-CN.md": "completion notice prepended; old text preserved verbatim"
+  },
+  "aggregate_build": {
+    "success": true,
+    "jobs": 4532,
+    "targets": [
+      "TuranUniversality",
+      "Solution",
+      "TuranUniversality.StructuralThree",
+      "TuranUniversality.RegistryStructuralV5"
+    ]
+  },
+  "axiom_audit": {
+    "expected": 368,
+    "observed": 368,
+    "all_covered_once": true,
+    "standard_axioms_only": true,
+    "axiom_set_counts": {
+      "Classical.choice, Quot.sound, propext": 365,
+      "Quot.sound, propext": 3
+    }
+  },
+  "public_theorem_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "source_policy": {
+    "new_modules_clean": true,
+    "whole_project_scanned_lean_sources": 1257,
+    "intentional_old_challenge_statement_placeholders": 3,
+    "new_proof_depends_on_challenge": false
+  },
+  "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "mathlib_commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "axiom_log_sha256": "5b7b659fd92eabc9af390d98078f104fbbcda01627cf73239e528d45e4bed89c",
+  "aggregate_build_log_sha256": "c28094534045dedcef95efe5d0930c2447b94f03555541b3f0ed4a5c19425e1e",
+  "snapshot_sha256": "e5d4fbb337bb0263f60ce7a670355da13cc7e49315fae4d95bc913ff2224cb1c",
+  "completed": [
+    "literal independent structuralV5Statement without extra hypotheses",
+    "all ranks r >= 3 including rank three",
+    "actual fixed-rank primitive-recursive compiler and jointly computable rank/input map",
+    "same primitive-recursive inner compiler at all ranks",
+    "fixed algebraic outer thresholds and rational inner threshold",
+    "fixed pattern/proportions/balanced rounding/tests before the input word",
+    "nonhalting singleton full ordinary extremal space, both test values zero, original-vertex edit stability",
+    "halting complete ordinary extremal space exhausted by two disjoint nonempty compact phases",
+    "each phase homeomorphic to the entire ordinary inner extremal space",
+    "individual test coordinates (c,0) and (0,c), c > 0",
+    "finite original-template approximation from arbitrary actual legal near-extremal input",
+    "genuine unconditioned independent reference with all seven actual incidence arrays",
+    "whole original inner graph retained through sampling, editing and limit readout"
+  ],
+  "scope_note": "Completed local Lean proof and dependency audit. No new Palomar submission or official external registration is asserted. Existing V4 submission configuration is preserved."
+}
