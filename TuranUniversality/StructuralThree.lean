@@ -89,6 +89,19 @@ public import TuranUniversality.StructuralThree.PartialRootedObstructions
 public import TuranUniversality.StructuralThree.OrdinaryRootElimination
 public import TuranUniversality.StructuralThree.RootedCompleteUnrooting
 
+public import TuranUniversality.StructuralThree.RootedOrdinaryLagrangian
+public import TuranUniversality.StructuralThree.RootedCanonicalClass
+public import TuranUniversality.StructuralThree.RootedCanonicalPresentation
+public import TuranUniversality.StructuralThree.PartialRootedWeights
+public import TuranUniversality.StructuralThree.RootedWeightedSupremum
+public import TuranUniversality.StructuralThree.RootedCanonicalFamily
+public import TuranUniversality.StructuralThree.RootedCanonicalStructure
+public import TuranUniversality.StructuralThree.RootedCanonicalDensity
+public import TuranUniversality.StructuralThree.RootedCompleteCanonical
+public import TuranUniversality.StructuralThree.RootedCanonicalReduction
+public import TuranUniversality.StructuralThree.RootedCompleteDensity
+public import TuranUniversality.StructuralThree.RootedFreeReduction
+
 /-! Finite codes, actual declared/ambiguous graph scores, root averaging,
 fine localization, macro uniqueness, algebraicity, rational approximation,
 ambiguity deletion, and physical equality structure in the V5 three-uniform
