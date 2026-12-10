@@ -1,0 +1,1105 @@
+'TuranUniversality.Effective.RootedCode.FullOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.fullOK_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.check_eq_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.assignment_ofFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.valid_ofFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.rooting_ofFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.model_ofFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.assignmentWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.assignmentWords_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.mem_assignmentWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.AdmissibleOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.admissibleOK_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.admissibleCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.admissibleCheck_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.fullOK_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.check_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.admissibleOK_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.admissibleCheck_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.allowedCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.allowedCheck_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.allowedCheck_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.filteredGraphCodes' does not depend on any axioms
+'TuranUniversality.Effective.filteredGraphCodes_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.filteredGraphCodes_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.rootSearchBound_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.forbiddenCoreBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.forbiddenCoreBound_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.forbiddenCores_eq_forbiddenBasis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.coreRejection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.coreRejection_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.coreRejection_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.coreCodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.coreCodes_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.coreCodes_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.compileWithChecker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.compileWithChecker_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.compileWithChecker_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.compileWithChecker_has_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.compileWithChecker_density_eq_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.compileWithChecker_density_strict_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.FamilyCode' does not depend on any axioms
+'TuranUniversality.Effective.FiniteApproximation.FamilyHomFreeCode' depends on axioms: [propext]
+'TuranUniversality.Effective.FiniteApproximation.familyHomFreeCode_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.familyHomFreeCode_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.homFreeCodes' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.homFreeCodes_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.listMax' does not depend on any axioms
+'TuranUniversality.Effective.FiniteApproximation.listMax_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.listMax_le_iff' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.le_listMax' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.homFreeMaxCode' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.homFreeMaxCode_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.homFreeMaxCode_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.hasEdgeless_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.edges_nonempty_of_not_hasEdgeless' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.rowCount' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.rowCount_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.rowCount_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.edgeCount' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.decoded_natural_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.edgeCount_eq_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.edgeCount_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.HasEdgeless' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.hasEdgeless_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.innerGraph_relabel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.innerCompile_relabel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.innerFamily_relabel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.fixedGrammarCodes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.family_fixedGrammarCodes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.fixedGrammarCompiler' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.fixedGrammarCompiler_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.fixedGrammarCompiler_decode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.predicateGraphCode' does not depend on any axioms
+'TuranUniversality.Effective.decode_predicateGraphCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.isHom_of_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.EmbeddingAssignment' depends on axioms: [propext]
+'TuranUniversality.Effective.CodeContains' depends on axioms: [propext]
+'TuranUniversality.Effective.codeContains_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.embeddingAssignment_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.codeContains_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Triple' does not depend on any axioms
+'TuranUniversality.Effective.GraphCode' does not depend on any axioms
+'TuranUniversality.Effective.tripleSet' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.allTriples' does not depend on any axioms
+'TuranUniversality.Effective.allTriples_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.mem_allTriples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.decodeGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.mem_decodeGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.decodeGraphCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.encodeGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.decode_encode_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.encodeFiniteGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.decode_encode_finiteGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.graphCodes' does not depend on any axioms
+'TuranUniversality.Effective.graphCodes_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.mem_graphCodes' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.encode_mem_graphCodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.boundedGraphCodes' does not depend on any axioms
+'TuranUniversality.Effective.boundedGraphCodes_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.mem_boundedGraphCodes_size' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.encode_mem_boundedGraphCodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.boundedGraphCodes_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.extensionOrder' does not depend on any axioms
+'TuranUniversality.Effective.tripleInRange' does not depend on any axioms
+'TuranUniversality.Effective.tripleInRange_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.pairExtensionCode' does not depend on any axioms
+'TuranUniversality.Effective.pairExtensionCode_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.pair_lt_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.extensionCore' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.extensionPrivate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.extensionCore_injective' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.extensionCore_ne_private' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.extension_private_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.extension_core_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.extension_edge_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.extension_has_core' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.extensionCollapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.extensionCollapse_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.extensionCollapse_private' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.extensionCollapse_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.extension_lift_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.extensionLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.extensionLift_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.pairExtensionCode_mutual_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.productStep' depends on axioms: [propext]
+'TuranUniversality.Effective.productOption' depends on axioms: [propext]
+'TuranUniversality.Effective.productCode' depends on axioms: [propext]
+'TuranUniversality.Effective.productStep_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.productOption_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.productCode_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.productOption_eq_some' depends on axioms: [propext]
+'TuranUniversality.Effective.productCode_singleton' depends on axioms: [propext]
+'TuranUniversality.Effective.productCode_cons' depends on axioms: [propext]
+'TuranUniversality.Effective.productCode_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.productCode_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.productCode_hom_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.product_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.tripleDiv' does not depend on any axioms
+'TuranUniversality.Effective.tripleMod' does not depend on any axioms
+'TuranUniversality.Effective.tripleDiv_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.tripleMod_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.ProductEdge' does not depend on any axioms
+'TuranUniversality.Effective.productEdge_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.binaryProductCode' depends on axioms: [propext]
+'TuranUniversality.Effective.binaryProductCode_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.productLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.productRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.binaryProductGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.mem_binaryProductGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.decode_binaryProductCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.binaryProductCode_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.binaryProductCode_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.binaryProductCode_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.tripleList' does not depend on any axioms
+'TuranUniversality.Effective.tripleList_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.SameTriple' does not depend on any axioms
+'TuranUniversality.Effective.sameTriple_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.sameTriple_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.WellTriple' does not depend on any axioms
+'TuranUniversality.Effective.wellTriple_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.CodeEdge' does not depend on any axioms
+'TuranUniversality.Effective.codeEdge_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.wellTriple_fin_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.codeEdge_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.fixedGuardCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.GuardPresent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.guardPresent_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.guardPresent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.SurjectiveAssignment' depends on axioms: [propext]
+'TuranUniversality.Effective.Uniform.CoversImageEdges' depends on axioms: [propext]
+'TuranUniversality.Effective.Uniform.IsImage' depends on axioms: [propext]
+'TuranUniversality.Effective.Uniform.surjectiveAssignment_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.Uniform.coversImageEdges_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.isImage_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.maxOrder' does not depend on any axioms
+'TuranUniversality.Effective.Uniform.maxOrder_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.closureCodes' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.Uniform.closureCodes_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.surjectiveAssignment_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.Uniform.coversImageEdges_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.Uniform.isImage_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.imageFamily_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.maxOrder_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.closureCodes_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.encodePosNum_succ' depends on axioms: [propext]
+'TuranUniversality.Effective.encodeNum_succ' depends on axioms: [propext]
+'TuranUniversality.Effective.encodeNat_eq_binaryEncode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.bitSymbol' does not depend on any axioms
+'TuranUniversality.Effective.trPosNum_eq_map' depends on axioms: [propext]
+'TuranUniversality.Effective.trNat_eq_binaryEncode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.trNat_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.singletonStack_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.tapeInput_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.wordTapeInput_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.tapeInput_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.cartesian' does not depend on any axioms
+'TuranUniversality.Effective.cartesian_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.mem_cartesian' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.sublists_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.list_mem_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.filter_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.bounded_exists_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.bounded_forall_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.forall_list_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.exists_list_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.staticInputWord_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.interpreterInput_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.inputPrefix_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.interpreterSpecification_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.witnessBound_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.inputPrefix_get_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.check_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.check_eq_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.check_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode' does not depend on any axioms
+'TuranUniversality.Effective.MatchingTuple' does not depend on any axioms
+'TuranUniversality.Effective.matchingEquiv' does not depend on any axioms
+'TuranUniversality.Effective.MatchingCode.tuple_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.size_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.labels_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.jPairs_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.rPairs_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.sPairs_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.marks_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.boundedRelation' does not depend on any axioms
+'TuranUniversality.Effective.MatchingCode.boundedRelation_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.MatchingCode.mem_boundedRelation' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.J' does not depend on any axioms
+'TuranUniversality.Effective.MatchingCode.R' does not depend on any axioms
+'TuranUniversality.Effective.MatchingCode.S' does not depend on any axioms
+'TuranUniversality.Effective.MatchingCode.horizontal' does not depend on any axioms
+'TuranUniversality.Effective.MatchingCode.vertical' does not depend on any axioms
+'TuranUniversality.Effective.MatchingCode.J_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.R_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.S_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.horizontal_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.vertical_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.H' does not depend on any axioms
+'TuranUniversality.Effective.MatchingCode.V' does not depend on any axioms
+'TuranUniversality.Effective.MatchingCode.H_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.V_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.h_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.v_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.Lab' depends on axioms: [propext]
+'TuranUniversality.Effective.MatchingCode.Lab_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.HasPath' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.HasPath_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.Represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.Represents.H_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.Represents.V_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.Represents.Lab_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.Represents.Path_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.MatchingCode.Q1' does not depend on any axioms
+'TuranUniversality.Effective.MatchingCode.Q2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.Q3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.Q4Marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.Q4Prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.Legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.Represents.q1_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.Represents.q2_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.Represents.q3_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.Represents.q4Marked_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.MatchingCode.Represents.q4Prefix_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.MatchingCode.Represents.legal_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.MatchingCode.Q1_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.Q2_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.Q3_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.Q4Marked_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.Q4Prefix_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.MatchingCode.legal_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.factorial_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.descFactorial_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.choose_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.FiniteApproximation.power_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RelationCode' does not depend on any axioms
+'TuranUniversality.Effective.composeRelation' does not depend on any axioms
+'TuranUniversality.Effective.composeRelation_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.mem_composeRelation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.nextVertices' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.nextVertices_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.mem_nextVertices' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.reachableVertices' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.reachableVertices_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.path_succ_tail' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.mem_reachableVertices' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.CodePath' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.codePath_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.Canonical' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedPatternCodes.canonical_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.canonical_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.compilerAt' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.compilerAt_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.compilerAt_decode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.sourceBound' does not depend on any axioms
+'TuranUniversality.Effective.RootedPatternCodes.sourceBound_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.sourceBound_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.geometricSum' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedPatternCodes.geometricSum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.geometricSum_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.obstructionBound' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedPatternCodes.obstructionBound_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.obstructionBound_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.cutoff' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedPatternCodes.cutoff_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.cutoff_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.compiler' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.compiler_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.compiler_decode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedCode.CandidatesOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.OneRootOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.MatchingOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.OneMarkerOK' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedCode.MarkerTypesOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.IncidenceOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.candidatesOK_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.oneRootOK_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.matchingOK_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.oneMarkerOK_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.markerTypesOK_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.incidenceOK_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode' does not depend on any axioms
+'TuranUniversality.Effective.RootedCode.size' does not depend on any axioms
+'TuranUniversality.Effective.RootedCode.assignment' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedCode.size_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.assignment_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.Valid' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedCode.rooting' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedCode.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.RootPairEdge' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedCode.RootEdge' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedCode.DataEdge' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedCode.rootPairEdge_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.rootEdge_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.dataEdge_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.rootPairEdge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.rootEdge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.dataEdge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.Candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.Declared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.HasType' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.Relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.Marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.candidate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.declared_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.hasType_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.relation_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.marked_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.declared_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.declaredCodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.mem_declaredCodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.label_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.relationList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.markedList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.matchingCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.matchingCode_represents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.validRows' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.shiftRow' does not depend on any axioms
+'TuranUniversality.Effective.RootedPatternCodes.innerDirect' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.validRows_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.shiftRow_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.innerDirect_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.inr_numeric_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.decode_innerDirect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.packed_innerDirect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.packed_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.inner' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.inner_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.packed_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.completeCodes' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.completeCodes_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.family_completeCodes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.DataAssignment' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedPatternCodes.mapVertex' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedPatternCodes.imageRow' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedPatternCodes.EdgeAssignment' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedPatternCodes.Realizes' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedPatternCodes.Free' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedPatternCodes.Admits' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedPatternCodes.dataMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.value_dataMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.valued_hom_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.edgeAssignment_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.realizes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.free_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.admits_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.Code' does not depend on any axioms
+'TuranUniversality.Effective.RootedPatternCodes.ordinary' does not depend on any axioms
+'TuranUniversality.Effective.RootedPatternCodes.vertexEquiv' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.mem_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.rootWords' does not depend on any axioms
+'TuranUniversality.Effective.RootedPatternCodes.Valid' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedPatternCodes.rooting' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedPatternCodes.rooting_some_iff' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedPatternCodes.rootingWord' does not depend on any axioms
+'TuranUniversality.Effective.RootedPatternCodes.rootingWord_getD' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedPatternCodes.rootingWord_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.rootingWord_valid' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedPatternCodes.rooting_rootingWord' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.Unassigned' depends on axioms: [propext]
+'TuranUniversality.Effective.RootedPatternCodes.unassigned_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.value_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.encode_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.edge_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.ordinary_encode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.decode_encode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.encodePacked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.packed_encodePacked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.encodeFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.family_encodeFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.compiler_encodeFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.numberedCodes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.compiler_numberedCodes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.strictCodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.compiler_strictCodes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.ordinary_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.rootWords_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.valid_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.unassigned_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.dataAssignment_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.mapVertex_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.imageRow_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.edgeAssignment_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.realizes_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.free_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedPatternCodes.admits_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedCode.valid_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.rootPairEdge_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.rootEdge_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.dataEdge_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.missingPair_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.allowedRoot_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.candidate_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.declared_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.hasType_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.relation_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.marked_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.candidatesOK_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.oneRootOK_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.matchingOK_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.oneMarkerOK_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.markerTypesOK_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedCode.incidenceOK_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.declaredCodes_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.RootedCode.label_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.relationList_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.markedList_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.RootedCode.matchingCode_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.forall_finite_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.exists_finite_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.implication_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.SpecificationTuple' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.specificationEquiv' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.specificationTuple_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.leftWall_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.initial_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.horizontal_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.evolution_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.trigger_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.inputPrefix_projection_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.finiteSet_mem_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.singletonCode' depends on axioms: [propext]
+'TuranUniversality.Effective.singletonCode_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.cores_ne_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.singletonCode_mutual_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.singletonCode_edges_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.singletonCode_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.maxOrderEdges' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.maxOrderEdges_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.cutoff' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.cutoff_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.maxOrderEdges_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.cutoff_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.cutoff_closureCodes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.compiler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.compiler_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.compiler_computable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.compiler_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.geometricSum' depends on axioms: [propext]
+'TuranUniversality.Effective.StructuralCodes.geometricSum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.geometricSum_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.witnessBound' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.obstructionBound' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.witnessBound_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.obstructionBound_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.witnessBound_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.obstructionBound_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.basisCodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.basisCodes_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.basisCodes_decode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.basisExtensionMax' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.basisExtensionMax_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.basisExtensionMax_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.orderCutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.orderCutoff_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.orderCutoff_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.rootVertex' depends on axioms: [Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.place_eq_rootVertex' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.root_mem_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.root_mem_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.image_eq_edge_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.mem_support_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.root_expected_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.RootCheck' depends on axioms: [propext]
+'TuranUniversality.Effective.StructuralCodes.rootCheck_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.Declares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.declares_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.GoodEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.goodEdge_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.Fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.fits_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.supportCode_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.roleAssignments_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.dataRow_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.rootCheck_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.declares_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.goodEdge_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.fits_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.labelCount' does not depend on any axioms
+'TuranUniversality.Effective.StructuralCodes.labelCount_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.Labels' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.labels_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.rowSet_canonical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.forall_edges_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.AllGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.allGood_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.LocalOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.localOn_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.LocallyLegal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.locallyLegal_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.Admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.admissible_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.RootInjective' depends on axioms: [propext]
+'TuranUniversality.Effective.StructuralCodes.rootInjective_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.Canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.Admits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.canonical_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.admits_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.allGood_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.localOn_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.locallyLegal_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.admissible_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.rootInjective_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.canonical_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.admits_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.ObjectCode' does not depend on any axioms
+'TuranUniversality.Effective.StructuralCodes.objectCodes' does not depend on any axioms
+'TuranUniversality.Effective.StructuralCodes.mem_objectCodes' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.Supported' depends on axioms: [propext]
+'TuranUniversality.Effective.StructuralCodes.supported_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.ImageActive' depends on axioms: [propext]
+'TuranUniversality.Effective.StructuralCodes.imageActive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.ActiveFree' depends on axioms: [propext]
+'TuranUniversality.Effective.StructuralCodes.activeFree_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.Legal' depends on axioms: [propext]
+'TuranUniversality.Effective.StructuralCodes.object' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.encodeObject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.encodeObject_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.encodeObject_legal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.object_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.object_encodeObject' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.supported_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.imageActive_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.activeFree_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.legal_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.objectCodes_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.labelCount_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.iff_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.labels_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.supportEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.rootEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.roleEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.rootEquiv_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.rootEquiv_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.roleEquiv_none' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.roleEquiv_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.roleAssignments' does not depend on any axioms
+'TuranUniversality.Effective.StructuralCodes.roleMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.roleMap_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.roleMap_none_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.roleMap_some_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.encode_roleMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.dataRow' depends on axioms: [propext]
+'TuranUniversality.Effective.StructuralCodes.dataRow_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.rowSet_dataRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.root_mem_imageRow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.supportGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.supportTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.supportCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.supportCode_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.decode_supportCode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.StructuralCodes.supportGraph_image_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.Uniform.Edgeless' depends on axioms: [propext]
+'TuranUniversality.Effective.Uniform.edgeless_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.Core' depends on axioms: [propext]
+'TuranUniversality.Effective.Uniform.rowSet_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.rowSet_subset_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.core_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.Outside' depends on axioms: [propext]
+'TuranUniversality.Effective.Uniform.LinkHomAssignment' depends on axioms: [propext]
+'TuranUniversality.Effective.Uniform.LinkHasHom' depends on axioms: [propext]
+'TuranUniversality.Effective.Uniform.coreLink_mem_of_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.core_union_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.linkAssignmentMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.linkHasHom_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.Admissible' depends on axioms: [propext]
+'TuranUniversality.Effective.Uniform.admissible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.edgeless_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.core_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.outside_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.linkHomAssignment_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.Uniform.linkHasHom_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.admissible_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.coveredPair_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.noIsolates_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.coversAssignment_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.Uniform.isExtension_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.choose_fixed_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.obstructionBound_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.Uniform.extensionBound_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.extensionCodes_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.basisCodes_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.familyCodes_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.compiler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.compiler_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.compiler_computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.compiler_fixed_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.compiler_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.compiler_default' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.compiler_decode_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.compiler_decode_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.decodeFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.mem_decodeFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.decodeFamily_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.Code' does not depend on any axioms
+'TuranUniversality.Effective.Uniform.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.mem_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.decodeFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.allRows' does not depend on any axioms
+'TuranUniversality.Effective.Uniform.allRows_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.mem_allRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.decode_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.encodeFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.decode_encodeFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.graphCodes' does not depend on any axioms
+'TuranUniversality.Effective.Uniform.graphCodes_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.mem_graphCodes' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.Uniform.encode_mem_graphCodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.boundedCodes' does not depend on any axioms
+'TuranUniversality.Effective.Uniform.boundedCodes_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.mem_boundedCodes_size' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.Uniform.encode_mem_boundedCodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.boundedCodes_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.tripleRow' does not depend on any axioms
+'TuranUniversality.Effective.Uniform.liftThree' does not depend on any axioms
+'TuranUniversality.Effective.Uniform.tripleRow_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.liftThree_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.decode_liftThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.decodeFinite_liftThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.CoveredPair' depends on axioms: [propext]
+'TuranUniversality.Effective.Uniform.coveredPair_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.NoIsolates' depends on axioms: [propext]
+'TuranUniversality.Effective.Uniform.noIsolates_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.CoversAssignment' depends on axioms: [propext]
+'TuranUniversality.Effective.Uniform.coversAssignment_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.IsExtension' depends on axioms: [propext]
+'TuranUniversality.Effective.Uniform.isExtension_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.extensionCodes' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.Uniform.extensionCodes_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.basisCodes' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.Uniform.basisCodes_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.familyCodes' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.Uniform.familyCodes_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.subsetRows' does not depend on any axioms
+'TuranUniversality.Effective.Uniform.subsetRows_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.mem_subsetRows' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.Uniform.subsetRows_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.subsetRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.subsetRow_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.rowSet_subsetRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.subsetRow_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.rowSet_subset_iff_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.edge_iff_rowSet_of_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.Uniform.intersectionRow' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.Uniform.intersectionRow_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.rowSet_intersectionRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.intersectionRow_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.imageRow' depends on axioms: [propext]
+'TuranUniversality.Effective.Uniform.assignments' does not depend on any axioms
+'TuranUniversality.Effective.Uniform.InjectiveAssignment' depends on axioms: [propext]
+'TuranUniversality.Effective.Uniform.HomAssignment' depends on axioms: [propext]
+'TuranUniversality.Effective.Uniform.HasHom' depends on axioms: [propext]
+'TuranUniversality.Effective.Uniform.Contains' depends on axioms: [propext]
+'TuranUniversality.Effective.Uniform.assignmentMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.assignmentMap_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.homAssignment_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.injectiveAssignment_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.map_assignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.hasHom_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.contains_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.forall_mem_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.exists_mem_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.distinct_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.sameSet_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.good_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.edge_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.imageRow_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.assignments_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.injectiveAssignment_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.Uniform.homAssignment_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.hasHom_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.contains_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.Distinct' depends on axioms: [propext]
+'TuranUniversality.Effective.Uniform.distinct_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.SameSet' does not depend on any axioms
+'TuranUniversality.Effective.Uniform.sameSet_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.Good' depends on axioms: [propext]
+'TuranUniversality.Effective.Uniform.Edge' depends on axioms: [propext]
+'TuranUniversality.Effective.Uniform.list_map_toFinset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.list_nodup_of_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.edge_iff_of_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.rowSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.mem_rowSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.rowSet_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.edge_rowSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.edge_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.suspendRow' does not depend on any axioms
+'TuranUniversality.Effective.Uniform.suspendCode' does not depend on any axioms
+'TuranUniversality.Effective.Uniform.suspendRow_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.suspendCode_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.good_of_suspendRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.suspendEdge_natImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.mem_suspendCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.decode_suspendCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.clonedSuspensionCode' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.Uniform.clonedSuspensionCode_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.Uniform.decode_clonedSuspensionCode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.Uniform.clonedSuspensionCode_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.Uniform.clonedSuspensionCode_order' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.Uniform.clonedSuspensionCode_uniform_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.Uniform.clonedSuspensionCode_familyHomFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.Uniform.singleton_decode_homFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.Uniform.baselineCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.decodeFinite_baselineCode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.Uniform.baselineCode_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.baselineCode_homFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.baselineCode_uniform_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.Uniform.clonedBaseline_uniform_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.Uniform.clonedBaseline_familyHomFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.Uniform.templateCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.templateCode_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.templateCode_computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.templateCode_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.uniformCodeValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.codedFamilyHomFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.templateCode_order_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.templateCode_uniform_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.Uniform.templateCode_familyHomFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.Uniform.templateCode_blowup_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.Uniform.numericPullback' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.Effective.Uniform.numericPullback_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.mem_decode_numericPullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Effective.Uniform.mixedOrder' does not depend on any axioms
+'TuranUniversality.Effective.Uniform.mixedSizes' does not depend on any axioms
+'TuranUniversality.Effective.Uniform.mixedSplit' does not depend on any axioms
+'TuranUniversality.Effective.Uniform.mixedEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.mixedProjection' does not depend on any axioms
+'TuranUniversality.Effective.Uniform.mixedProjection_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.mixedMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.mixedMap_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.mixedTable' does not depend on any axioms
+'TuranUniversality.Effective.Uniform.mixedTable_get' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.mixedOrder_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.mixedProjection_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.Uniform.mixedTable_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.prependLetters' does not depend on any axioms
+'TuranUniversality.Effective.prependLetters_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.mem_prependLetters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.allWords' does not depend on any axioms
+'TuranUniversality.Effective.allWords_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.Effective.mem_allWords' depends on axioms: [propext, Classical.choice, Quot.sound]

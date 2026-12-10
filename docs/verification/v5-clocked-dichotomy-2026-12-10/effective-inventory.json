@@ -1,0 +1,5801 @@
+{
+  "modules": [
+    {
+      "file": "TuranUniversality/Effective/AdmissibleChecker.lean",
+      "sha256": "9084953d83eb97716fa634300680162679a4cc2d6ff72ca15fa60240b08cff9e"
+    },
+    {
+      "file": "TuranUniversality/Effective/AdmissiblePrimrec.lean",
+      "sha256": "d40f11485f2d5f2ed2fefe800f99368dfd8bb57f546e03f14406b8f7ef54fea3"
+    },
+    {
+      "file": "TuranUniversality/Effective/AllowedChecker.lean",
+      "sha256": "8c93b7643136dc84cf7a71a1a15c2dcf2e48cc06d2233da812cfff48efeb2457"
+    },
+    {
+      "file": "TuranUniversality/Effective/BasisEncoding.lean",
+      "sha256": "57d9599a0c7ae750fa8615aa9ddeea27aa3ec8ff09d7c3f9a4fe92bdfd2a0fb5"
+    },
+    {
+      "file": "TuranUniversality/Effective/BoundEncoding.lean",
+      "sha256": "39e369bc7b35a6b06bd7d4d8d84256aa50d166ac458624b6b697b711126437a3"
+    },
+    {
+      "file": "TuranUniversality/Effective/CompilerAssembly.lean",
+      "sha256": "05f4db7fadba81a344e4874d9b44bc02fea7a33fcda1db24cac9079e354ea1bf"
+    },
+    {
+      "file": "TuranUniversality/Effective/FiniteApproximation.lean",
+      "sha256": "527538c4450a5ba306267fbc8e927b43ebb39f45bd3f935acfb0936467958b88"
+    },
+    {
+      "file": "TuranUniversality/Effective/FiniteEdgeCount.lean",
+      "sha256": "9baab07c4bc3982aab13d2012ac851105c6936560ac0be524da63860282996cf"
+    },
+    {
+      "file": "TuranUniversality/Effective/FixedGrammarCompiler.lean",
+      "sha256": "6613a8c8fc92dc58ae583456c8e38a98f02e9ff8ceb0e2c4db38bb5d163e05f5"
+    },
+    {
+      "file": "TuranUniversality/Effective/GraphBuild.lean",
+      "sha256": "f60781477f8bb4fe3d003531e00163cfcf2a8e347f3911b9fdb93b3b8d07fe4b"
+    },
+    {
+      "file": "TuranUniversality/Effective/GraphEmbedding.lean",
+      "sha256": "63c18fd745cfe14654c3db8ff85fec1d41378ce3e3afb8e09529ed467aa37ba7"
+    },
+    {
+      "file": "TuranUniversality/Effective/GraphEmbeddingPrimrec.lean",
+      "sha256": "c8dbccb19e6f4fe9fcd355371510881d2abcbb76c6cbdb7bbf362eac3fcfba72"
+    },
+    {
+      "file": "TuranUniversality/Effective/GraphEncoding.lean",
+      "sha256": "fa96ba763cf1e11e808792a1af180854cd6dda77cd9ae778aef1798ddb70bfb2"
+    },
+    {
+      "file": "TuranUniversality/Effective/GraphExtension.lean",
+      "sha256": "298798be9a7d0e7ee97433a5ab81ccd1cc1bc61d4aadbb98704288251c36eb81"
+    },
+    {
+      "file": "TuranUniversality/Effective/GraphListProduct.lean",
+      "sha256": "72a4c61539dabf970ceed232d98330a2890da97ec5cf5e46f62e4e28d01538c7"
+    },
+    {
+      "file": "TuranUniversality/Effective/GraphProduct.lean",
+      "sha256": "278a42dc90668acf27cd57f5150e245ecb9f7db2a4ee184720b2816a5dc8bc28"
+    },
+    {
+      "file": "TuranUniversality/Effective/GraphRelations.lean",
+      "sha256": "39f4236b9522ab7f9afbaa70c3ba56fe065fdc794051867199d6fe3e2cee495b"
+    },
+    {
+      "file": "TuranUniversality/Effective/GuardEncoding.lean",
+      "sha256": "d86d8e2717e0012242bb2c82a79f8f6fa984bbaecfc110a7251166879c172060"
+    },
+    {
+      "file": "TuranUniversality/Effective/HomomorphicClosureCodes.lean",
+      "sha256": "9914153222b6ba106bafa45e5bdc983bf1c21086c8af6a22fed71068ed227ca4"
+    },
+    {
+      "file": "TuranUniversality/Effective/HomomorphicClosurePrimrec.lean",
+      "sha256": "cdc1beda1d6580e75c7f4841421efbdbd51b0b0b35b2afd45fa35134d891146c"
+    },
+    {
+      "file": "TuranUniversality/Effective/InputEncoding.lean",
+      "sha256": "89e7367188b7e9c13c12dd9143617ab3e0614db2bfffebd0d020f0635a02dda7"
+    },
+    {
+      "file": "TuranUniversality/Effective/ListOperations.lean",
+      "sha256": "73e85c617baf72cc594bbae5a6f3dfac79efdd8874567c40863ecfa15f5ae005"
+    },
+    {
+      "file": "TuranUniversality/Effective/ListQuantifiers.lean",
+      "sha256": "1b34b2538a511c48f94c1168b97ca857cb54f29a75d9cf881f69662a987e094a"
+    },
+    {
+      "file": "TuranUniversality/Effective/LocalTables.lean",
+      "sha256": "30c66abbb9dcb75d55aa2d8cab674ce9cc9c4b4efacaa21dad3407a8e2e261ad"
+    },
+    {
+      "file": "TuranUniversality/Effective/MatchingDecision.lean",
+      "sha256": "dfe57f429c631f78f2fb93376c2d43db880dc308f0bdde11937a87dccd968540"
+    },
+    {
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "sha256": "7a22adf821be8c4e351a32310f832e62a32e08bbe930f8551dea0d06c4804b69"
+    },
+    {
+      "file": "TuranUniversality/Effective/MatchingRules.lean",
+      "sha256": "75dbe5b64238b4c0d12c276a7372105635968e4b9bddcf304acdc44286e1281c"
+    },
+    {
+      "file": "TuranUniversality/Effective/MatchingRulesPrimrec.lean",
+      "sha256": "0071760d1dd4f32c9f10f3bb370af06ca8cc3f4950bc1be08cc251965eada480"
+    },
+    {
+      "file": "TuranUniversality/Effective/NaturalArithmetic.lean",
+      "sha256": "b66b032f8aa742edeb02ebbdd65de81ac7f2fcbbaaabb6a00f197063c740887c"
+    },
+    {
+      "file": "TuranUniversality/Effective/RelationEncoding.lean",
+      "sha256": "27d3825e31c81dc48fb803f213b9e8ce0d132d0e96bad056bac621ec48452e17"
+    },
+    {
+      "file": "TuranUniversality/Effective/RootedCanonicalCompiler.lean",
+      "sha256": "e91b592651104bc5521b980ed1a4739e12bd61f9a05739bfc76e499da83dab02"
+    },
+    {
+      "file": "TuranUniversality/Effective/RootedChecker.lean",
+      "sha256": "10f2cda4ae6c4542eb3e0304c17bf2e8d4a822bc2f0cf8210a4d13a5d0018962"
+    },
+    {
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "sha256": "6e3df111a1cc5afb9d22a783783f54c273184b83c463bb73504fb7f03bda0a34"
+    },
+    {
+      "file": "TuranUniversality/Effective/RootedInnerCodes.lean",
+      "sha256": "67f111d9bd8af338ad481f817684a75c2364bd1ed5e39ba0dfc398fbd2a64119"
+    },
+    {
+      "file": "TuranUniversality/Effective/RootedPatternChecker.lean",
+      "sha256": "a08eb708a6deb95e9823abe244e2368550e659c1677d20e751f21485554b36ef"
+    },
+    {
+      "file": "TuranUniversality/Effective/RootedPatternCodes.lean",
+      "sha256": "5a311386594734edb73c6756163cfcf64ec23a2f7db9b48aa0e0a7b5e1c3bb41"
+    },
+    {
+      "file": "TuranUniversality/Effective/RootedPatternEncoding.lean",
+      "sha256": "4ac46ce020d2cd3fddb732d6facb1a90504d86e9df422e42141186aae5a0c26c"
+    },
+    {
+      "file": "TuranUniversality/Effective/RootedPatternPrimrec.lean",
+      "sha256": "1b32eb3baedab1be0ae32bb216032a6871d7ed84762c715c41610772b1e3506f"
+    },
+    {
+      "file": "TuranUniversality/Effective/RootedPrimrec.lean",
+      "sha256": "4b75bf717f06f08119c0b7813ee0ea472df1b1bd1521be36a72187e9ee060aac"
+    },
+    {
+      "file": "TuranUniversality/Effective/RuleEncoding.lean",
+      "sha256": "8c6ba0f495960d6faf9a56401f744fa99af3c46bf865e56f5b0bbba1e46360be"
+    },
+    {
+      "file": "TuranUniversality/Effective/SingletonEncoding.lean",
+      "sha256": "fcb4913fb7f179437147a534f2b480913357729e92859151264764047a148fbb"
+    },
+    {
+      "file": "TuranUniversality/Effective/StructuralBounds.lean",
+      "sha256": "cccb183b4c738c4eeee820fa4445464878c93bc367ee5200009da715cde20534"
+    },
+    {
+      "file": "TuranUniversality/Effective/StructuralCompiler.lean",
+      "sha256": "e128a1fe96bb444a692e476bfe774143f8086f98af02ebb2b9e8cd1ce6b5fe10"
+    },
+    {
+      "file": "TuranUniversality/Effective/StructuralCompilerBounds.lean",
+      "sha256": "ef5c8730671ae72361a220cf5a5161aeca7999cbc2bd99b36b3d8468f3310616"
+    },
+    {
+      "file": "TuranUniversality/Effective/StructuralEdges.lean",
+      "sha256": "fbc41fdc833dc31bfffe5827386229c56844c1853d7732c35af2cc4ae60855bf"
+    },
+    {
+      "file": "TuranUniversality/Effective/StructuralEdgesPrimrec.lean",
+      "sha256": "acb24b37e63e1357215c68c97d2d5367399e225047c8817df41f6747d56ae7a3"
+    },
+    {
+      "file": "TuranUniversality/Effective/StructuralLabels.lean",
+      "sha256": "1380150185933dc604d186667b7c714aa39d7c74356c75b179cf20ba4b119908"
+    },
+    {
+      "file": "TuranUniversality/Effective/StructuralLocalChecks.lean",
+      "sha256": "343de600fa90864a081a9a565cf128d2aa248b68d90d61c58cbf880dac9af55d"
+    },
+    {
+      "file": "TuranUniversality/Effective/StructuralLocalPrimrec.lean",
+      "sha256": "47ae7b8bc577919dc26b3ab83c58b2fdae32d02ea475709d15092b54acd34b14"
+    },
+    {
+      "file": "TuranUniversality/Effective/StructuralObjects.lean",
+      "sha256": "6a297e7efbc696ec7278ae0cbf603112200e4d63de9a8cc6731b4815cda2cb43"
+    },
+    {
+      "file": "TuranUniversality/Effective/StructuralObjectsPrimrec.lean",
+      "sha256": "5bef0698b6baedea43cfb58d19de864a4b995e51490cce67189162546fe019ea"
+    },
+    {
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "sha256": "d191070d14418eddea9853081727835ec66f4788d05ab5beeaa154fb86f1b96a"
+    },
+    {
+      "file": "TuranUniversality/Effective/UniformAdmissible.lean",
+      "sha256": "689bebe7fa4ddb45467b8b5bc692417f98c4d3e5491bd1e698f9808f35758eaf"
+    },
+    {
+      "file": "TuranUniversality/Effective/UniformChecksPrimrec.lean",
+      "sha256": "f454c4dfbffe4b80a5caf66ee584cdf4fe706acd4960fc0fe1df533e9ed198fa"
+    },
+    {
+      "file": "TuranUniversality/Effective/UniformCompiler.lean",
+      "sha256": "25e290de575f5d49c0295b577c243cd53bb7839996446a0946ce4d49560303ea"
+    },
+    {
+      "file": "TuranUniversality/Effective/UniformDecodeFamily.lean",
+      "sha256": "6e7c2153216f82d3f4652d3596f6dd3fec6bea37781ef1f2678c91b645437ec3"
+    },
+    {
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "sha256": "1dd5c00934720187d9e5188a26f68e3129fdbb6050f2a895007507c791a97265"
+    },
+    {
+      "file": "TuranUniversality/Effective/UniformExtensions.lean",
+      "sha256": "5b02864919a3edbc1ff5648b73b17a0f5889e0fd46852e769d428a32f893f155"
+    },
+    {
+      "file": "TuranUniversality/Effective/UniformFamily.lean",
+      "sha256": "edaa23eaf90bbdfe90e05d54317d6fa3839735baf86085ab9fcc126a544cf0ac"
+    },
+    {
+      "file": "TuranUniversality/Effective/UniformFiniteSets.lean",
+      "sha256": "bd58c429b6b85d2c028cd476acf4bbc0f62742190e97c18d3f703c88cbad460d"
+    },
+    {
+      "file": "TuranUniversality/Effective/UniformMaps.lean",
+      "sha256": "0a9b22333661a427d4e7473db4159ecc4ebdebdcab74f49e6b4558e94b67aabd"
+    },
+    {
+      "file": "TuranUniversality/Effective/UniformPrimrec.lean",
+      "sha256": "ba76418de5eed983537f2ec3d246f587b9aa848b8ebf66cf15694f1f218349c9"
+    },
+    {
+      "file": "TuranUniversality/Effective/UniformRows.lean",
+      "sha256": "0237682cfc56c3ae1c97f1c3936f77385372c38efc907d3da11adad4488825b5"
+    },
+    {
+      "file": "TuranUniversality/Effective/UniformSuspension.lean",
+      "sha256": "d9c706e6552b70c7567da0f804bae8705be463b367ad9ad8bd4631d1202fc28c"
+    },
+    {
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "sha256": "f38628549d93e761e1c818a5cfe203c45d1275d809220bf4bb3fa20d7c26c2a8"
+    },
+    {
+      "file": "TuranUniversality/Effective/UniformTemplateMap.lean",
+      "sha256": "6305c64b13af2190d6546b52eac6345412914c3736bda68ae6d0049e9201b8ed"
+    },
+    {
+      "file": "TuranUniversality/Effective/WordEnumeration.lean",
+      "sha256": "0a08123c9b1a3b5cdc8e82ef6917536391c42ab29db0118c6bdfe60cb5cb19ab"
+    }
+  ],
+  "entries": [
+    {
+      "name": "TuranUniversality.Effective.RootedCode.FullOK",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/AdmissibleChecker.lean",
+      "line": 22,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.fullOK_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/AdmissibleChecker.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.check",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/AdmissibleChecker.lean",
+      "line": 45,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.check_eq_true",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/AdmissibleChecker.lean",
+      "line": 48,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.assignment_ofFn",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/AdmissibleChecker.lean",
+      "line": 52,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.valid_ofFn",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/AdmissibleChecker.lean",
+      "line": 57,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.rooting_ofFn",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/AdmissibleChecker.lean",
+      "line": 64,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.model_ofFn",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/AdmissibleChecker.lean",
+      "line": 70,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.assignmentWords",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/AdmissibleChecker.lean",
+      "line": 79,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.assignmentWords_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/AdmissibleChecker.lean",
+      "line": 82,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.mem_assignmentWords",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/AdmissibleChecker.lean",
+      "line": 85,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.AdmissibleOK",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/AdmissibleChecker.lean",
+      "line": 89,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.admissibleOK_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/AdmissibleChecker.lean",
+      "line": 100,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.admissibleCheck",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/AdmissibleChecker.lean",
+      "line": 112,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.admissibleCheck_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/AdmissibleChecker.lean",
+      "line": 115,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.fullOK_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/AdmissiblePrimrec.lean",
+      "line": 29,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.check_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/AdmissiblePrimrec.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.admissibleOK_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/AdmissiblePrimrec.lean",
+      "line": 41,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.admissibleCheck_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/AdmissiblePrimrec.lean",
+      "line": 49,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.allowedCheck",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/AllowedChecker.lean",
+      "line": 28,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.allowedCheck_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/AllowedChecker.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.allowedCheck_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/AllowedChecker.lean",
+      "line": 40,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.filteredGraphCodes",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/BasisEncoding.lean",
+      "line": 14,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.filteredGraphCodes_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/BasisEncoding.lean",
+      "line": 17,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.filteredGraphCodes_decode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/BasisEncoding.lean",
+      "line": 27,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.rootSearchBound_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/BoundEncoding.lean",
+      "line": 15,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.forbiddenCoreBound",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/BoundEncoding.lean",
+      "line": 28,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.forbiddenCoreBound_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/BoundEncoding.lean",
+      "line": 32,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.forbiddenCores_eq_forbiddenBasis",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/BoundEncoding.lean",
+      "line": 40,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.coreRejection",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/CompilerAssembly.lean",
+      "line": 22,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.coreRejection_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/CompilerAssembly.lean",
+      "line": 26,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.coreRejection_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/CompilerAssembly.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.coreCodes",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/CompilerAssembly.lean",
+      "line": 46,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.coreCodes_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/CompilerAssembly.lean",
+      "line": 50,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.coreCodes_decode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/CompilerAssembly.lean",
+      "line": 55,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.compileWithChecker",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/CompilerAssembly.lean",
+      "line": 68,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.compileWithChecker_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/CompilerAssembly.lean",
+      "line": 71,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.compileWithChecker_density",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/CompilerAssembly.lean",
+      "line": 75,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.compileWithChecker_has_edges",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/CompilerAssembly.lean",
+      "line": 83,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.compileWithChecker_density_eq_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/CompilerAssembly.lean",
+      "line": 89,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.compileWithChecker_density_strict_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/CompilerAssembly.lean",
+      "line": 99,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.FamilyCode",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Effective/FiniteApproximation.lean",
+      "line": 22,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.FamilyHomFreeCode",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/FiniteApproximation.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.familyHomFreeCode_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/FiniteApproximation.lean",
+      "line": 33,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.familyHomFreeCode_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/FiniteApproximation.lean",
+      "line": 44,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.homFreeCodes",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/FiniteApproximation.lean",
+      "line": 52,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.homFreeCodes_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/FiniteApproximation.lean",
+      "line": 55,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.listMax",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/FiniteApproximation.lean",
+      "line": 61,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.listMax_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/FiniteApproximation.lean",
+      "line": 63,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.listMax_le_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/FiniteApproximation.lean",
+      "line": 68,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.le_listMax",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/FiniteApproximation.lean",
+      "line": 76,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.homFreeMaxCode",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/FiniteApproximation.lean",
+      "line": 80,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.homFreeMaxCode_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/FiniteApproximation.lean",
+      "line": 83,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.homFreeMaxCode_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/FiniteApproximation.lean",
+      "line": 89,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.hasEdgeless_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/FiniteApproximation.lean",
+      "line": 114,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.edges_nonempty_of_not_hasEdgeless",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/FiniteApproximation.lean",
+      "line": 125,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.rowCount",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/FiniteEdgeCount.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.rowCount_card",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/FiniteEdgeCount.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.rowCount_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/FiniteEdgeCount.lean",
+      "line": 42,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.edgeCount",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/FiniteEdgeCount.lean",
+      "line": 57,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.decoded_natural_edges",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/FiniteEdgeCount.lean",
+      "line": 60,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.edgeCount_eq_card",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/FiniteEdgeCount.lean",
+      "line": 79,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.edgeCount_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/FiniteEdgeCount.lean",
+      "line": 84,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.HasEdgeless",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/FiniteEdgeCount.lean",
+      "line": 94,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.hasEdgeless_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/FiniteEdgeCount.lean",
+      "line": 101,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.innerGraph_relabel",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/FixedGrammarCompiler.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.innerCompile_relabel",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/FixedGrammarCompiler.lean",
+      "line": 57,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.innerFamily_relabel",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/FixedGrammarCompiler.lean",
+      "line": 76,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.fixedGrammarCodes",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/FixedGrammarCompiler.lean",
+      "line": 84,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.family_fixedGrammarCodes",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/FixedGrammarCompiler.lean",
+      "line": 90,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.fixedGrammarCompiler",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/FixedGrammarCompiler.lean",
+      "line": 101,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.fixedGrammarCompiler_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/FixedGrammarCompiler.lean",
+      "line": 108,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.fixedGrammarCompiler_decode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/FixedGrammarCompiler.lean",
+      "line": 116,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.predicateGraphCode",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphBuild.lean",
+      "line": 14,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.decode_predicateGraphCode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphBuild.lean",
+      "line": 17,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.isHom_of_triples",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphBuild.lean",
+      "line": 53,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.EmbeddingAssignment",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphEmbedding.lean",
+      "line": 15,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.CodeContains",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphEmbedding.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.codeContains_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphEmbedding.lean",
+      "line": 32,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.embeddingAssignment_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphEmbeddingPrimrec.lean",
+      "line": 13,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.codeContains_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphEmbeddingPrimrec.lean",
+      "line": 23,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Triple",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Effective/GraphEncoding.lean",
+      "line": 20,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.GraphCode",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Effective/GraphEncoding.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.tripleSet",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphEncoding.lean",
+      "line": 23,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.allTriples",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphEncoding.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.allTriples_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphEncoding.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.mem_allTriples",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphEncoding.lean",
+      "line": 32,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.decodeGraph",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphEncoding.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.mem_decodeGraph",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphEncoding.lean",
+      "line": 43,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.decodeGraphCode",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphEncoding.lean",
+      "line": 47,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.encodeGraph",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphEncoding.lean",
+      "line": 49,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.decode_encode_graph",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphEncoding.lean",
+      "line": 53,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.encodeFiniteGraph",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphEncoding.lean",
+      "line": 72,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.decode_encode_finiteGraph",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphEncoding.lean",
+      "line": 74,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.graphCodes",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphEncoding.lean",
+      "line": 81,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.graphCodes_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphEncoding.lean",
+      "line": 84,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.mem_graphCodes",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphEncoding.lean",
+      "line": 88,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.encode_mem_graphCodes",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphEncoding.lean",
+      "line": 98,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.boundedGraphCodes",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphEncoding.lean",
+      "line": 102,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.boundedGraphCodes_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphEncoding.lean",
+      "line": 105,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.mem_boundedGraphCodes_size",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphEncoding.lean",
+      "line": 109,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.encode_mem_boundedGraphCodes",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphEncoding.lean",
+      "line": 116,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.boundedGraphCodes_decode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphEncoding.lean",
+      "line": 122,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.extensionOrder",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphExtension.lean",
+      "line": 22,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.tripleInRange",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphExtension.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.tripleInRange_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphExtension.lean",
+      "line": 30,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.pairExtensionCode",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Effective/GraphExtension.lean",
+      "line": 35,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.pairExtensionCode_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphExtension.lean",
+      "line": 41,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.pair_lt_square",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphExtension.lean",
+      "line": 60,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.extensionCore",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphExtension.lean",
+      "line": 66,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.extensionPrivate",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphExtension.lean",
+      "line": 69,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.extensionCore_injective",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphExtension.lean",
+      "line": 72,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.extensionCore_ne_private",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphExtension.lean",
+      "line": 77,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.extension_private_edge",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphExtension.lean",
+      "line": 85,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.extension_core_hom",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphExtension.lean",
+      "line": 97,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.extension_edge_cases",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphExtension.lean",
+      "line": 112,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.extension_has_core",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphExtension.lean",
+      "line": 146,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.extensionCollapse",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphExtension.lean",
+      "line": 153,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.extensionCollapse_core",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphExtension.lean",
+      "line": 161,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.extensionCollapse_private",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphExtension.lean",
+      "line": 165,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.extensionCollapse_hom",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphExtension.lean",
+      "line": 171,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.extension_lift_exists",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphExtension.lean",
+      "line": 184,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.extensionLift",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphExtension.lean",
+      "line": 194,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.extensionLift_hom",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphExtension.lean",
+      "line": 198,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.pairExtensionCode_mutual_hom",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphExtension.lean",
+      "line": 211,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.productStep",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphListProduct.lean",
+      "line": 13,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.productOption",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphListProduct.lean",
+      "line": 16,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.productCode",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphListProduct.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.productStep_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphListProduct.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.productOption_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphListProduct.lean",
+      "line": 35,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.productCode_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphListProduct.lean",
+      "line": 39,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.productOption_eq_some",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphListProduct.lean",
+      "line": 42,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.productCode_singleton",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphListProduct.lean",
+      "line": 48,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.productCode_cons",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphListProduct.lean",
+      "line": 51,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.productCode_projection",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphListProduct.lean",
+      "line": 57,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.productCode_lift",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphListProduct.lean",
+      "line": 74,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.productCode_hom_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphListProduct.lean",
+      "line": 90,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.product_lift",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphListProduct.lean",
+      "line": 106,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.tripleDiv",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphProduct.lean",
+      "line": 15,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.tripleMod",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphProduct.lean",
+      "line": 16,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.tripleDiv_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphProduct.lean",
+      "line": 18,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.tripleMod_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphProduct.lean",
+      "line": 23,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.ProductEdge",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphProduct.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.productEdge_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphProduct.lean",
+      "line": 35,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.binaryProductCode",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphProduct.lean",
+      "line": 45,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.binaryProductCode_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphProduct.lean",
+      "line": 48,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.productLeft",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphProduct.lean",
+      "line": 54,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.productRight",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphProduct.lean",
+      "line": 57,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.binaryProductGraph",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphProduct.lean",
+      "line": 60,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.mem_binaryProductGraph",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphProduct.lean",
+      "line": 68,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.decode_binaryProductCode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphProduct.lean",
+      "line": 74,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.binaryProductCode_left",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphProduct.lean",
+      "line": 91,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.binaryProductCode_right",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphProduct.lean",
+      "line": 97,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.binaryProductCode_lift",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphProduct.lean",
+      "line": 103,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.tripleList",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphRelations.lean",
+      "line": 11,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.tripleList_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphRelations.lean",
+      "line": 13,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.SameTriple",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphRelations.lean",
+      "line": 18,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.sameTriple_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphRelations.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.sameTriple_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphRelations.lean",
+      "line": 32,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.WellTriple",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphRelations.lean",
+      "line": 48,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.wellTriple_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphRelations.lean",
+      "line": 54,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.CodeEdge",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GraphRelations.lean",
+      "line": 67,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.codeEdge_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphRelations.lean",
+      "line": 74,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.wellTriple_fin_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphRelations.lean",
+      "line": 78,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.codeEdge_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GraphRelations.lean",
+      "line": 85,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.fixedGuardCode",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GuardEncoding.lean",
+      "line": 14,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.GuardPresent",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/GuardEncoding.lean",
+      "line": 17,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.guardPresent_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GuardEncoding.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.guardPresent_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/GuardEncoding.lean",
+      "line": 27,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.SurjectiveAssignment",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/HomomorphicClosureCodes.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.CoversImageEdges",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/HomomorphicClosureCodes.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.IsImage",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/HomomorphicClosureCodes.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.surjectiveAssignment_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/HomomorphicClosureCodes.lean",
+      "line": 44,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.coversImageEdges_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/HomomorphicClosureCodes.lean",
+      "line": 54,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.isImage_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/HomomorphicClosureCodes.lean",
+      "line": 80,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.maxOrder",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/HomomorphicClosureCodes.lean",
+      "line": 100,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.maxOrder_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/HomomorphicClosureCodes.lean",
+      "line": 102,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.closureCodes",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/HomomorphicClosureCodes.lean",
+      "line": 116,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.closureCodes_decode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/HomomorphicClosureCodes.lean",
+      "line": 119,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.surjectiveAssignment_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/HomomorphicClosurePrimrec.lean",
+      "line": 19,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.coversImageEdges_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/HomomorphicClosurePrimrec.lean",
+      "line": 22,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.isImage_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/HomomorphicClosurePrimrec.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.imageFamily_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/HomomorphicClosurePrimrec.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.maxOrder_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/HomomorphicClosurePrimrec.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.closureCodes_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/HomomorphicClosurePrimrec.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.encodePosNum_succ",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/InputEncoding.lean",
+      "line": 29,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.encodeNum_succ",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/InputEncoding.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.encodeNat_eq_binaryEncode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/InputEncoding.lean",
+      "line": 44,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.bitSymbol",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/InputEncoding.lean",
+      "line": 52,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.trPosNum_eq_map",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/InputEncoding.lean",
+      "line": 54,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.trNat_eq_binaryEncode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/InputEncoding.lean",
+      "line": 61,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.trNat_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/InputEncoding.lean",
+      "line": 71,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.singletonStack_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/InputEncoding.lean",
+      "line": 76,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.tapeInput_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/InputEncoding.lean",
+      "line": 82,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.wordTapeInput_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/InputEncoding.lean",
+      "line": 95,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.tapeInput_nonempty",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/InputEncoding.lean",
+      "line": 98,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.cartesian",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/ListOperations.lean",
+      "line": 14,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.cartesian_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/ListOperations.lean",
+      "line": 17,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.mem_cartesian",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/ListOperations.lean",
+      "line": 22,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.sublists_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/ListOperations.lean",
+      "line": 27,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.list_mem_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/ListOperations.lean",
+      "line": 37,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.filter_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/ListOperations.lean",
+      "line": 41,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.bounded_exists_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/ListOperations.lean",
+      "line": 47,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.bounded_forall_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/ListOperations.lean",
+      "line": 53,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.forall_list_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/ListQuantifiers.lean",
+      "line": 13,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.exists_list_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/ListQuantifiers.lean",
+      "line": 18,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.staticInputWord_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/LocalTables.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.interpreterInput_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/LocalTables.lean",
+      "line": 41,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.inputPrefix_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/LocalTables.lean",
+      "line": 45,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.interpreterSpecification_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/LocalTables.lean",
+      "line": 58,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.witnessBound_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/LocalTables.lean",
+      "line": 68,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.inputPrefix_get_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/LocalTables.lean",
+      "line": 76,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.check",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/MatchingDecision.lean",
+      "line": 51,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.check_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingDecision.lean",
+      "line": 53,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.check_eq_true",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingDecision.lean",
+      "line": 55,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.check_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingDecision.lean",
+      "line": 59,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode",
+      "kind": "structure",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 14,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingTuple",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 23,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.matchingEquiv",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 26,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.tuple_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 39,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.size_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 40,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.labels_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 41,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.jPairs_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.rPairs_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 45,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.sPairs_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 47,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.marks_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 50,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.boundedRelation",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 54,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.boundedRelation_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 57,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.mem_boundedRelation",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 61,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.J",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 65,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.R",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 66,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.S",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 67,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.horizontal",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 68,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.vertical",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 69,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.J_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 71,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.R_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 73,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.S_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 75,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.horizontal_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 77,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.vertical_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 79,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.H",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 82,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.V",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 83,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.H_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 85,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.V_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 87,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.h_bound",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 90,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.v_bound",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 95,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Lab",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 102,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Lab_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 109,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.HasPath",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 119,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.HasPath_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 121,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Represents",
+      "kind": "structure",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 127,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Represents.H_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 140,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Represents.V_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 149,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Represents.Lab_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 158,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Represents.Path_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingEncoding.lean",
+      "line": 165,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Q1",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/MatchingRules.lean",
+      "line": 15,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Q2",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/MatchingRules.lean",
+      "line": 19,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Q3",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/MatchingRules.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Q4Marked",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/MatchingRules.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Q4Prefix",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/MatchingRules.lean",
+      "line": 32,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Legal",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/MatchingRules.lean",
+      "line": 37,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Represents.q1_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingRules.lean",
+      "line": 47,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Represents.q2_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingRules.lean",
+      "line": 59,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Represents.q3_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingRules.lean",
+      "line": 72,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Represents.q4Marked_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingRules.lean",
+      "line": 81,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Represents.q4Prefix_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingRules.lean",
+      "line": 90,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Represents.legal_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingRules.lean",
+      "line": 103,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Q1_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingRulesPrimrec.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Q2_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingRulesPrimrec.lean",
+      "line": 27,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Q3_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingRulesPrimrec.lean",
+      "line": 30,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Q4Marked_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingRulesPrimrec.lean",
+      "line": 33,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.Q4Prefix_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingRulesPrimrec.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.MatchingCode.legal_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/MatchingRulesPrimrec.lean",
+      "line": 40,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.factorial_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/NaturalArithmetic.lean",
+      "line": 15,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.descFactorial_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/NaturalArithmetic.lean",
+      "line": 23,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.choose_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/NaturalArithmetic.lean",
+      "line": 33,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.FiniteApproximation.power_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/NaturalArithmetic.lean",
+      "line": 38,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RelationCode",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Effective/RelationEncoding.lean",
+      "line": 14,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.composeRelation",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RelationEncoding.lean",
+      "line": 16,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.composeRelation_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RelationEncoding.lean",
+      "line": 19,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.mem_composeRelation",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RelationEncoding.lean",
+      "line": 27,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.nextVertices",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RelationEncoding.lean",
+      "line": 40,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.nextVertices_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RelationEncoding.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.mem_nextVertices",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RelationEncoding.lean",
+      "line": 49,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.reachableVertices",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RelationEncoding.lean",
+      "line": 58,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.reachableVertices_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RelationEncoding.lean",
+      "line": 61,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.path_succ_tail",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RelationEncoding.lean",
+      "line": 67,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.mem_reachableVertices",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RelationEncoding.lean",
+      "line": 80,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.CodePath",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RelationEncoding.lean",
+      "line": 88,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.codePath_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RelationEncoding.lean",
+      "line": 93,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.Canonical",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedCanonicalCompiler.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.canonical_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedCanonicalCompiler.lean",
+      "line": 35,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.canonical_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedCanonicalCompiler.lean",
+      "line": 51,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.compilerAt",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedCanonicalCompiler.lean",
+      "line": 61,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.compilerAt_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedCanonicalCompiler.lean",
+      "line": 64,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.compilerAt_decode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedCanonicalCompiler.lean",
+      "line": 73,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.sourceBound",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedCanonicalCompiler.lean",
+      "line": 91,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.sourceBound_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedCanonicalCompiler.lean",
+      "line": 94,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.sourceBound_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedCanonicalCompiler.lean",
+      "line": 110,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.geometricSum",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedCanonicalCompiler.lean",
+      "line": 115,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.geometricSum_eq",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedCanonicalCompiler.lean",
+      "line": 117,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.geometricSum_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedCanonicalCompiler.lean",
+      "line": 124,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.obstructionBound",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedCanonicalCompiler.lean",
+      "line": 132,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.obstructionBound_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedCanonicalCompiler.lean",
+      "line": 135,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.obstructionBound_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedCanonicalCompiler.lean",
+      "line": 140,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.cutoff",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedCanonicalCompiler.lean",
+      "line": 145,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.cutoff_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedCanonicalCompiler.lean",
+      "line": 148,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.cutoff_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedCanonicalCompiler.lean",
+      "line": 153,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.compiler",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedCanonicalCompiler.lean",
+      "line": 157,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.compiler_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedCanonicalCompiler.lean",
+      "line": 161,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.compiler_decode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedCanonicalCompiler.lean",
+      "line": 165,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.CandidatesOK",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedChecker.lean",
+      "line": 17,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.OneRootOK",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedChecker.lean",
+      "line": 20,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.MatchingOK",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedChecker.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.OneMarkerOK",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedChecker.lean",
+      "line": 30,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.MarkerTypesOK",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedChecker.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.IncidenceOK",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedChecker.lean",
+      "line": 38,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.candidatesOK_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedChecker.lean",
+      "line": 52,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.oneRootOK_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedChecker.lean",
+      "line": 62,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.matchingOK_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedChecker.lean",
+      "line": 86,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.oneMarkerOK_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedChecker.lean",
+      "line": 117,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.markerTypesOK_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedChecker.lean",
+      "line": 147,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.incidenceOK_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedChecker.lean",
+      "line": 169,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 16,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.size",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 22,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.assignment",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 23,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.size_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.assignment_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 26,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.Valid",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.rooting",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 39,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.model",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 42,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.RootPairEdge",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 45,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.RootEdge",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 49,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.DataEdge",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 53,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.rootPairEdge_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 70,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.rootEdge_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 88,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.dataEdge_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 105,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.rootPairEdge_bound",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 120,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.rootEdge_bound",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 125,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.dataEdge_bound",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 130,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.Candidate",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 137,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.Declared",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 141,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.HasType",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 145,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.Relation",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 149,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.Marked",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 154,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.candidate_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 183,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.declared_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 198,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.hasType_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 212,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.relation_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 218,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.marked_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 226,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.declared_unique",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 247,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.declaredCodes",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 251,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.mem_declaredCodes",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 255,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.label",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 262,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.label_eq",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 266,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.relationList",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 290,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.markedList",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 294,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.matchingCode",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 297,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.matchingCode_represents",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedEncoding.lean",
+      "line": 311,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.validRows",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedInnerCodes.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.shiftRow",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedInnerCodes.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.innerDirect",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedInnerCodes.lean",
+      "line": 26,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.validRows_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedInnerCodes.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.shiftRow_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedInnerCodes.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.innerDirect_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedInnerCodes.lean",
+      "line": 38,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.inr_numeric_image",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedInnerCodes.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.decode_innerDirect",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedInnerCodes.lean",
+      "line": 51,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.packed_innerDirect",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedInnerCodes.lean",
+      "line": 86,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.packed_empty",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedInnerCodes.lean",
+      "line": 92,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.inner",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedInnerCodes.lean",
+      "line": 105,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.inner_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedInnerCodes.lean",
+      "line": 108,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.packed_inner",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedInnerCodes.lean",
+      "line": 115,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.completeCodes",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedInnerCodes.lean",
+      "line": 123,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.completeCodes_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedInnerCodes.lean",
+      "line": 126,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.family_completeCodes",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedInnerCodes.lean",
+      "line": 131,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.DataAssignment",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternChecker.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.mapVertex",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternChecker.lean",
+      "line": 29,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.imageRow",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternChecker.lean",
+      "line": 32,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.EdgeAssignment",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternChecker.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.Realizes",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternChecker.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.Free",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternChecker.lean",
+      "line": 50,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.Admits",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternChecker.lean",
+      "line": 58,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.dataMap",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternChecker.lean",
+      "line": 65,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.value_dataMap",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternChecker.lean",
+      "line": 71,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.valued_hom_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternChecker.lean",
+      "line": 87,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.edgeAssignment_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternChecker.lean",
+      "line": 114,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.realizes_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternChecker.lean",
+      "line": 141,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.free_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternChecker.lean",
+      "line": 164,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.admits_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternChecker.lean",
+      "line": 176,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.Code",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Effective/RootedPatternCodes.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.ordinary",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternCodes.lean",
+      "line": 27,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.vertexEquiv",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternCodes.lean",
+      "line": 29,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.decode",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternCodes.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.packed",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternCodes.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.family",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternCodes.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.mem_family",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternCodes.lean",
+      "line": 39,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.rootWords",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternCodes.lean",
+      "line": 44,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.Valid",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternCodes.lean",
+      "line": 46,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.rooting",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternCodes.lean",
+      "line": 53,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.rooting_some_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternCodes.lean",
+      "line": 65,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.rootingWord",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternCodes.lean",
+      "line": 78,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.rootingWord_getD",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternCodes.lean",
+      "line": 81,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.rootingWord_mem",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternCodes.lean",
+      "line": 85,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.rootingWord_valid",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternCodes.lean",
+      "line": 96,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.rooting_rootingWord",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternCodes.lean",
+      "line": 114,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.Unassigned",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternCodes.lean",
+      "line": 128,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.unassigned_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternCodes.lean",
+      "line": 135,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.value",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternCodes.lean",
+      "line": 146,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.value_encode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternCodes.lean",
+      "line": 150,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.encode_value",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternCodes.lean",
+      "line": 159,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.edge_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternCodes.lean",
+      "line": 171,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.encode",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternEncoding.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.ordinary_encode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternEncoding.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.decode_encode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternEncoding.lean",
+      "line": 33,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.encodePacked",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternEncoding.lean",
+      "line": 52,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.packed_encodePacked",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternEncoding.lean",
+      "line": 54,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.encodeFamily",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternEncoding.lean",
+      "line": 60,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.family_encodeFamily",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternEncoding.lean",
+      "line": 63,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.compiler_encodeFamily",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternEncoding.lean",
+      "line": 76,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.numberedCodes",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternEncoding.lean",
+      "line": 88,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.compiler_numberedCodes",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternEncoding.lean",
+      "line": 92,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.strictCodes",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RootedPatternEncoding.lean",
+      "line": 102,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.compiler_strictCodes",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternEncoding.lean",
+      "line": 109,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.ordinary_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternPrimrec.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.rootWords_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternPrimrec.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.valid_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternPrimrec.lean",
+      "line": 29,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.unassigned_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternPrimrec.lean",
+      "line": 45,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.dataAssignment_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternPrimrec.lean",
+      "line": 52,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.mapVertex_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternPrimrec.lean",
+      "line": 59,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.imageRow_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternPrimrec.lean",
+      "line": 66,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.edgeAssignment_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternPrimrec.lean",
+      "line": 72,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.realizes_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternPrimrec.lean",
+      "line": 87,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.free_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternPrimrec.lean",
+      "line": 96,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedPatternCodes.admits_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPatternPrimrec.lean",
+      "line": 103,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.valid_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPrimrec.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.rootPairEdge_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPrimrec.lean",
+      "line": 27,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.rootEdge_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPrimrec.lean",
+      "line": 30,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.dataEdge_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPrimrec.lean",
+      "line": 33,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.missingPair_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPrimrec.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.allowedRoot_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPrimrec.lean",
+      "line": 48,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.candidate_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPrimrec.lean",
+      "line": 55,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.declared_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPrimrec.lean",
+      "line": 58,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.hasType_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPrimrec.lean",
+      "line": 61,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.relation_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPrimrec.lean",
+      "line": 64,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.marked_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPrimrec.lean",
+      "line": 67,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.candidatesOK_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPrimrec.lean",
+      "line": 70,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.oneRootOK_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPrimrec.lean",
+      "line": 73,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.matchingOK_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPrimrec.lean",
+      "line": 76,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.oneMarkerOK_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPrimrec.lean",
+      "line": 79,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.markerTypesOK_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPrimrec.lean",
+      "line": 82,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.incidenceOK_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPrimrec.lean",
+      "line": 86,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.declaredCodes_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPrimrec.lean",
+      "line": 90,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.label_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPrimrec.lean",
+      "line": 98,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.relationList_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPrimrec.lean",
+      "line": 102,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.markedList_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPrimrec.lean",
+      "line": 111,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.RootedCode.matchingCode_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RootedPrimrec.lean",
+      "line": 114,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.forall_finite_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RuleEncoding.lean",
+      "line": 20,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.exists_finite_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RuleEncoding.lean",
+      "line": 26,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.implication_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RuleEncoding.lean",
+      "line": 32,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.SpecificationTuple",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Effective/RuleEncoding.lean",
+      "line": 39,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.specificationEquiv",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/RuleEncoding.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.specificationTuple_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RuleEncoding.lean",
+      "line": 52,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.leftWall_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RuleEncoding.lean",
+      "line": 55,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.initial_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RuleEncoding.lean",
+      "line": 58,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.horizontal_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RuleEncoding.lean",
+      "line": 61,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.evolution_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RuleEncoding.lean",
+      "line": 64,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.trigger_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RuleEncoding.lean",
+      "line": 68,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.inputPrefix_projection_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RuleEncoding.lean",
+      "line": 72,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.finiteSet_mem_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/RuleEncoding.lean",
+      "line": 76,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.singletonCode",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/SingletonEncoding.lean",
+      "line": 16,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.singletonCode_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/SingletonEncoding.lean",
+      "line": 19,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.cores_ne_nil",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/SingletonEncoding.lean",
+      "line": 23,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.singletonCode_mutual_hom",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/SingletonEncoding.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.singletonCode_edges_nonempty",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/SingletonEncoding.lean",
+      "line": 71,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.singletonCode_density",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/SingletonEncoding.lean",
+      "line": 79,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.maxOrderEdges",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralBounds.lean",
+      "line": 14,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.maxOrderEdges_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralBounds.lean",
+      "line": 16,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.cutoff",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralBounds.lean",
+      "line": 33,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.cutoff_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralBounds.lean",
+      "line": 35,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.maxOrderEdges_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralBounds.lean",
+      "line": 38,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.cutoff_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralBounds.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.cutoff_closureCodes",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralBounds.lean",
+      "line": 47,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.compiler",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralCompiler.lean",
+      "line": 22,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.compiler_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralCompiler.lean",
+      "line": 27,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.compiler_computable",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralCompiler.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.compiler_decode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralCompiler.lean",
+      "line": 39,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.geometricSum",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralCompilerBounds.lean",
+      "line": 19,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.geometricSum_eq",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralCompilerBounds.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.geometricSum_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralCompilerBounds.lean",
+      "line": 26,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.witnessBound",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralCompilerBounds.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.obstructionBound",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralCompilerBounds.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.witnessBound_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralCompilerBounds.lean",
+      "line": 39,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.obstructionBound_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralCompilerBounds.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.witnessBound_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralCompilerBounds.lean",
+      "line": 47,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.obstructionBound_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralCompilerBounds.lean",
+      "line": 51,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.basisCodes",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralCompilerBounds.lean",
+      "line": 57,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.basisCodes_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralCompilerBounds.lean",
+      "line": 61,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.basisCodes_decode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralCompilerBounds.lean",
+      "line": 69,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.basisExtensionMax",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralCompilerBounds.lean",
+      "line": 91,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.basisExtensionMax_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralCompilerBounds.lean",
+      "line": 95,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.basisExtensionMax_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralCompilerBounds.lean",
+      "line": 113,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.orderCutoff",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralCompilerBounds.lean",
+      "line": 120,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.orderCutoff_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralCompilerBounds.lean",
+      "line": 125,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.orderCutoff_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralCompilerBounds.lean",
+      "line": 131,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.rootVertex",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralEdges.lean",
+      "line": 15,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.place_eq_rootVertex",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralEdges.lean",
+      "line": 18,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.root_mem_image",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralEdges.lean",
+      "line": 26,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.root_mem_edge",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralEdges.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.image_eq_edge_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralEdges.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.mem_support_image",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralEdges.lean",
+      "line": 54,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.root_expected_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralEdges.lean",
+      "line": 64,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.RootCheck",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralEdges.lean",
+      "line": 74,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.rootCheck_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralEdges.lean",
+      "line": 81,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.Declares",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralEdges.lean",
+      "line": 99,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.declares_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralEdges.lean",
+      "line": 108,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.GoodEdge",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralEdges.lean",
+      "line": 142,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.goodEdge_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralEdges.lean",
+      "line": 151,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.Fits",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralEdges.lean",
+      "line": 169,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.fits_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralEdges.lean",
+      "line": 178,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.supportCode_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralEdgesPrimrec.lean",
+      "line": 15,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.roleAssignments_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralEdgesPrimrec.lean",
+      "line": 20,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.dataRow_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralEdgesPrimrec.lean",
+      "line": 26,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.rootCheck_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralEdgesPrimrec.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.declares_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralEdgesPrimrec.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.goodEdge_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralEdgesPrimrec.lean",
+      "line": 37,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.fits_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralEdgesPrimrec.lean",
+      "line": 40,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.labelCount",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralLabels.lean",
+      "line": 14,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.labelCount_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralLabels.lean",
+      "line": 16,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.Labels",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralLabels.lean",
+      "line": 19,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.labels_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralLabels.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.rowSet_canonical",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralLocalChecks.lean",
+      "line": 16,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.forall_edges_rows",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralLocalChecks.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.AllGood",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralLocalChecks.lean",
+      "line": 34,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.allGood_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralLocalChecks.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.LocalOn",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralLocalChecks.lean",
+      "line": 49,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.localOn_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralLocalChecks.lean",
+      "line": 60,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.LocallyLegal",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralLocalChecks.lean",
+      "line": 99,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.locallyLegal_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralLocalChecks.lean",
+      "line": 108,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.Admissible",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralLocalChecks.lean",
+      "line": 127,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.admissible_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralLocalChecks.lean",
+      "line": 136,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.RootInjective",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralLocalChecks.lean",
+      "line": 148,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.rootInjective_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralLocalChecks.lean",
+      "line": 155,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.Canonical",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralLocalChecks.lean",
+      "line": 174,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.Admits",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralLocalChecks.lean",
+      "line": 183,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.canonical_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralLocalChecks.lean",
+      "line": 192,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.admits_correct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralLocalChecks.lean",
+      "line": 205,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.allGood_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralLocalPrimrec.lean",
+      "line": 16,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.localOn_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralLocalPrimrec.lean",
+      "line": 19,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.locallyLegal_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralLocalPrimrec.lean",
+      "line": 22,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.admissible_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralLocalPrimrec.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.rootInjective_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralLocalPrimrec.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.canonical_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralLocalPrimrec.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.admits_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralLocalPrimrec.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.ObjectCode",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Effective/StructuralObjects.lean",
+      "line": 22,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.objectCodes",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralObjects.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.mem_objectCodes",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralObjects.lean",
+      "line": 29,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.Supported",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralObjects.lean",
+      "line": 41,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.supported_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralObjects.lean",
+      "line": 48,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.ImageActive",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralObjects.lean",
+      "line": 60,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.imageActive_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralObjects.lean",
+      "line": 67,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.ActiveFree",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralObjects.lean",
+      "line": 75,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.activeFree_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralObjects.lean",
+      "line": 84,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.Legal",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralObjects.lean",
+      "line": 100,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.object",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralObjects.lean",
+      "line": 109,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.encodeObject",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralObjects.lean",
+      "line": 127,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.encodeObject_mem",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralObjects.lean",
+      "line": 131,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.encodeObject_legal",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralObjects.lean",
+      "line": 136,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.object_ext",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralObjects.lean",
+      "line": 152,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.object_encodeObject",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralObjects.lean",
+      "line": 160,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.supported_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralObjectsPrimrec.lean",
+      "line": 16,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.imageActive_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralObjectsPrimrec.lean",
+      "line": 19,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.activeFree_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralObjectsPrimrec.lean",
+      "line": 22,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.legal_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralObjectsPrimrec.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.objectCodes_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralObjectsPrimrec.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.labelCount_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralObjectsPrimrec.lean",
+      "line": 37,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.iff_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralObjectsPrimrec.lean",
+      "line": 40,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.labels_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralObjectsPrimrec.lean",
+      "line": 45,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.supportEquiv",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "line": 21,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.rootEquiv",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "line": 24,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.roleEquiv",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "line": 27,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.rootEquiv_left",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "line": 30,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.rootEquiv_right",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "line": 33,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.roleEquiv_none",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "line": 36,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.roleEquiv_some",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "line": 38,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.roleAssignments",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "line": 42,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.roleMap",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "line": 45,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.roleMap_index",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "line": 49,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.roleMap_none_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "line": 53,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.roleMap_some_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "line": 63,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.encode_roleMap",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "line": 74,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.dataRow",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "line": 84,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.dataRow_good",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "line": 86,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.rowSet_dataRow",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "line": 92,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.root_mem_imageRow",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "line": 97,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.supportGraph",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "line": 110,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.supportTable",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "line": 114,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.supportCode",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "line": 117,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.supportCode_eq",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "line": 120,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.decode_supportCode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "line": 124,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.StructuralCodes.supportGraph_image_mem",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/StructuralRoleEncoding.lean",
+      "line": 131,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.Edgeless",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformAdmissible.lean",
+      "line": 14,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.edgeless_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformAdmissible.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.Core",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformAdmissible.lean",
+      "line": 33,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.rowSet_card",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformAdmissible.lean",
+      "line": 41,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.rowSet_subset_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformAdmissible.lean",
+      "line": 46,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.core_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformAdmissible.lean",
+      "line": 59,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.Outside",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformAdmissible.lean",
+      "line": 77,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.LinkHomAssignment",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformAdmissible.lean",
+      "line": 84,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.LinkHasHom",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformAdmissible.lean",
+      "line": 93,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.coreLink_mem_of_card",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformAdmissible.lean",
+      "line": 100,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.core_union_image",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformAdmissible.lean",
+      "line": 115,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.linkAssignmentMap",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformAdmissible.lean",
+      "line": 132,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.linkHasHom_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformAdmissible.lean",
+      "line": 139,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.Admissible",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformAdmissible.lean",
+      "line": 180,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.admissible_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformAdmissible.lean",
+      "line": 187,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.edgeless_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformChecksPrimrec.lean",
+      "line": 14,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.core_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformChecksPrimrec.lean",
+      "line": 17,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.outside_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformChecksPrimrec.lean",
+      "line": 20,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.linkHomAssignment_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformChecksPrimrec.lean",
+      "line": 23,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.linkHasHom_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformChecksPrimrec.lean",
+      "line": 26,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.admissible_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformChecksPrimrec.lean",
+      "line": 29,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.coveredPair_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformChecksPrimrec.lean",
+      "line": 32,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.noIsolates_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformChecksPrimrec.lean",
+      "line": 35,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.coversAssignment_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformChecksPrimrec.lean",
+      "line": 38,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.isExtension_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformChecksPrimrec.lean",
+      "line": 41,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.choose_fixed_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformChecksPrimrec.lean",
+      "line": 44,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.obstructionBound_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformChecksPrimrec.lean",
+      "line": 54,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.extensionBound_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformChecksPrimrec.lean",
+      "line": 59,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.extensionCodes_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformChecksPrimrec.lean",
+      "line": 64,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.basisCodes_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformChecksPrimrec.lean",
+      "line": 73,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.familyCodes_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformChecksPrimrec.lean",
+      "line": 82,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.compiler",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformCompiler.lean",
+      "line": 23,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.compiler_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformCompiler.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.compiler_computable",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformCompiler.lean",
+      "line": 38,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.compiler_fixed_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformCompiler.lean",
+      "line": 40,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.compiler_three",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformCompiler.lean",
+      "line": 43,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.compiler_default",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformCompiler.lean",
+      "line": 46,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.compiler_decode_three",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformCompiler.lean",
+      "line": 49,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.compiler_decode_other",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformCompiler.lean",
+      "line": 54,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.decodeFamily",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformDecodeFamily.lean",
+      "line": 12,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.mem_decodeFamily",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformDecodeFamily.lean",
+      "line": 16,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.decodeFamily_singleton",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformDecodeFamily.lean",
+      "line": 21,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.Code",
+      "kind": "abbrev",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 20,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.decode",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 22,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.mem_decode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 29,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.decodeFinite",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.allRows",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.allRows_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 38,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.mem_allRows",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 41,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.encode",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 45,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.decode_encode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 49,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.encodeFinite",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 75,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.decode_encodeFinite",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 77,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.graphCodes",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 83,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.graphCodes_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 86,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.mem_graphCodes",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 90,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.encode_mem_graphCodes",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 100,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.boundedCodes",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 105,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.boundedCodes_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 108,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.mem_boundedCodes_size",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 112,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.encode_mem_boundedCodes",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 119,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.boundedCodes_decode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 123,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.tripleRow",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 133,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.liftThree",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 135,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.tripleRow_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 137,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.liftThree_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 142,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.decode_liftThree",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 146,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.decodeFinite_liftThree",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformEncoding.lean",
+      "line": 153,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.CoveredPair",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformExtensions.lean",
+      "line": 14,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.coveredPair_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformExtensions.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.NoIsolates",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformExtensions.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.noIsolates_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformExtensions.lean",
+      "line": 41,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.CoversAssignment",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformExtensions.lean",
+      "line": 51,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.coversAssignment_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformExtensions.lean",
+      "line": 58,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.IsExtension",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformExtensions.lean",
+      "line": 70,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.isExtension_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformExtensions.lean",
+      "line": 78,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.extensionCodes",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformExtensions.lean",
+      "line": 92,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.extensionCodes_decode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformExtensions.lean",
+      "line": 95,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.basisCodes",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformFamily.lean",
+      "line": 15,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.basisCodes_decode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformFamily.lean",
+      "line": 18,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.familyCodes",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformFamily.lean",
+      "line": 37,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.familyCodes_decode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformFamily.lean",
+      "line": 40,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.subsetRows",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformFiniteSets.lean",
+      "line": 14,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.subsetRows_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformFiniteSets.lean",
+      "line": 16,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.mem_subsetRows",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformFiniteSets.lean",
+      "line": 19,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.subsetRows_good",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformFiniteSets.lean",
+      "line": 22,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.subsetRow",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformFiniteSets.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.subsetRow_mem",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformFiniteSets.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.rowSet_subsetRow",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformFiniteSets.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.subsetRow_length",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformFiniteSets.lean",
+      "line": 44,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.rowSet_subset_iff_mem",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformFiniteSets.lean",
+      "line": 47,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.edge_iff_rowSet_of_distinct",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformFiniteSets.lean",
+      "line": 55,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.intersectionRow",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformFiniteSets.lean",
+      "line": 65,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.intersectionRow_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformFiniteSets.lean",
+      "line": 67,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.rowSet_intersectionRow",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformFiniteSets.lean",
+      "line": 70,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.intersectionRow_good",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformFiniteSets.lean",
+      "line": 75,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.imageRow",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformMaps.lean",
+      "line": 14,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.assignments",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformMaps.lean",
+      "line": 16,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.InjectiveAssignment",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformMaps.lean",
+      "line": 18,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.HomAssignment",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformMaps.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.HasHom",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformMaps.lean",
+      "line": 32,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.Contains",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformMaps.lean",
+      "line": 39,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.assignmentMap",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformMaps.lean",
+      "line": 46,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.assignmentMap_image",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformMaps.lean",
+      "line": 54,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.homAssignment_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformMaps.lean",
+      "line": 60,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.injectiveAssignment_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformMaps.lean",
+      "line": 81,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.map_assignment",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformMaps.lean",
+      "line": 91,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.hasHom_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformMaps.lean",
+      "line": 105,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.contains_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformMaps.lean",
+      "line": 114,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.forall_mem_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformPrimrec.lean",
+      "line": 13,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.exists_mem_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformPrimrec.lean",
+      "line": 19,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.distinct_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformPrimrec.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.sameSet_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformPrimrec.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.good_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformPrimrec.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.edge_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformPrimrec.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.imageRow_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformPrimrec.lean",
+      "line": 37,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.assignments_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformPrimrec.lean",
+      "line": 41,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.injectiveAssignment_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformPrimrec.lean",
+      "line": 45,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.homAssignment_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformPrimrec.lean",
+      "line": 48,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.hasHom_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformPrimrec.lean",
+      "line": 51,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.contains_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformPrimrec.lean",
+      "line": 54,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.Distinct",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformRows.lean",
+      "line": 16,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.distinct_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformRows.lean",
+      "line": 23,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.SameSet",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformRows.lean",
+      "line": 35,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.sameSet_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformRows.lean",
+      "line": 42,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.Good",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformRows.lean",
+      "line": 52,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.Edge",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformRows.lean",
+      "line": 59,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.list_map_toFinset",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformRows.lean",
+      "line": 66,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.list_nodup_of_card",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformRows.lean",
+      "line": 71,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.edge_iff_of_image",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformRows.lean",
+      "line": 75,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.rowSet",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformRows.lean",
+      "line": 94,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.mem_rowSet",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformRows.lean",
+      "line": 97,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.rowSet_image",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformRows.lean",
+      "line": 100,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.edge_rowSet",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformRows.lean",
+      "line": 110,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.edge_canonical",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformRows.lean",
+      "line": 114,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.suspendRow",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformSuspension.lean",
+      "line": 16,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.suspendCode",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformSuspension.lean",
+      "line": 19,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.suspendRow_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformSuspension.lean",
+      "line": 22,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.suspendCode_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformSuspension.lean",
+      "line": 27,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.good_of_suspendRow",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformSuspension.lean",
+      "line": 32,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.suspendEdge_natImage",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformSuspension.lean",
+      "line": 46,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.mem_suspendCode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformSuspension.lean",
+      "line": 69,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.decode_suspendCode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformSuspension.lean",
+      "line": 96,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.clonedSuspensionCode",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 26,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.clonedSuspensionCode_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 29,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.decode_clonedSuspensionCode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 39,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.clonedSuspensionCode_projection",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 68,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.clonedSuspensionCode_order",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 75,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.clonedSuspensionCode_uniform_polynomial",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 81,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.clonedSuspensionCode_familyHomFree",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 100,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.singleton_decode_homFree",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 109,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.baselineCode",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 114,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.decodeFinite_baselineCode",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 116,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.baselineCode_order",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 119,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.baselineCode_homFree",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 124,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.baselineCode_uniform_value",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 131,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.clonedBaseline_uniform_value",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 139,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.clonedBaseline_familyHomFree",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 147,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.templateCode",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 154,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.templateCode_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 157,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.templateCode_computable",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 162,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.templateCode_three",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 164,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.uniformCodeValue",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 166,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.codedFamilyHomFree",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 169,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.templateCode_order_pos",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 172,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.templateCode_uniform_value",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 179,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.templateCode_familyHomFree",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 193,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.templateCode_blowup_free",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplate.lean",
+      "line": 207,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.numericPullback",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformTemplateMap.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.numericPullback_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplateMap.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.mem_decode_numericPullback",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplateMap.lean",
+      "line": 39,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.mixedOrder",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformTemplateMap.lean",
+      "line": 73,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.mixedSizes",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformTemplateMap.lean",
+      "line": 75,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.mixedSplit",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformTemplateMap.lean",
+      "line": 78,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.mixedEquiv",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformTemplateMap.lean",
+      "line": 89,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.mixedProjection",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformTemplateMap.lean",
+      "line": 92,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.mixedProjection_equiv",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplateMap.lean",
+      "line": 95,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.mixedMap",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformTemplateMap.lean",
+      "line": 113,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.mixedMap_val",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplateMap.lean",
+      "line": 116,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.mixedTable",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/UniformTemplateMap.lean",
+      "line": 121,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.mixedTable_get",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplateMap.lean",
+      "line": 124,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.mixedOrder_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplateMap.lean",
+      "line": 129,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.mixedProjection_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplateMap.lean",
+      "line": 133,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.Uniform.mixedTable_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/UniformTemplateMap.lean",
+      "line": 142,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.prependLetters",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/WordEnumeration.lean",
+      "line": 13,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.prependLetters_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/WordEnumeration.lean",
+      "line": 16,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.mem_prependLetters",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/WordEnumeration.lean",
+      "line": 20,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.allWords",
+      "kind": "def",
+      "file": "TuranUniversality/Effective/WordEnumeration.lean",
+      "line": 29,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.allWords_primrec",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/WordEnumeration.lean",
+      "line": 32,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Effective.mem_allWords",
+      "kind": "theorem",
+      "file": "TuranUniversality/Effective/WordEnumeration.lean",
+      "line": 36,
+      "column": 1
+    }
+  ],
+  "private": [],
+  "public_count": 789,
+  "theorems": 536,
+  "driver_sha256": "4577bd4edbb682bc8b7c01f9bf3ce0c06d83e1e876e4ce5ca1fee4f2e22e593d"
+}

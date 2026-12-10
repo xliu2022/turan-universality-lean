@@ -1,0 +1,77 @@
+{
+  "modules": [
+    {
+      "file": "TuranUniversality/RegistryStructuralV5Statement.lean",
+      "sha256": "2167bcbc9e8ec1fbbb6ceb022d680e322437022c52c74ed8527299259abc40dc"
+    }
+  ],
+  "entries": [
+    {
+      "name": "TuranUniversality.Registry.StructuralV5.ExactTwoPhases",
+      "kind": "def",
+      "file": "TuranUniversality/RegistryStructuralV5Statement.lean",
+      "line": 33,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Registry.StructuralV5.exactTwoPhases_separator",
+      "kind": "theorem",
+      "file": "TuranUniversality/RegistryStructuralV5Statement.lean",
+      "line": 45,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Registry.StructuralV5.exactTwoPhases_not_singleton",
+      "kind": "theorem",
+      "file": "TuranUniversality/RegistryStructuralV5Statement.lean",
+      "line": 72,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Registry.StructuralV5.InnerDichotomy",
+      "kind": "def",
+      "file": "TuranUniversality/RegistryStructuralV5Statement.lean",
+      "line": 89,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Registry.StructuralV5.FamilyRankSpecification",
+      "kind": "def",
+      "file": "TuranUniversality/RegistryStructuralV5Statement.lean",
+      "line": 100,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Registry.StructuralV5.RankSpecification",
+      "kind": "def",
+      "file": "TuranUniversality/RegistryStructuralV5Statement.lean",
+      "line": 121,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Registry.StructuralV5.StatementFor",
+      "kind": "def",
+      "file": "TuranUniversality/RegistryStructuralV5Statement.lean",
+      "line": 129,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Registry.StructuralV5.statementFor_rank_three",
+      "kind": "theorem",
+      "file": "TuranUniversality/RegistryStructuralV5Statement.lean",
+      "line": 137,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Registry.structuralV5Statement",
+      "kind": "def",
+      "file": "TuranUniversality/RegistryStructuralV5Statement.lean",
+      "line": 148,
+      "column": 1
+    }
+  ],
+  "private": [],
+  "public_count": 9,
+  "theorems": 3,
+  "driver_sha256": "4ac432d396f7b3f36aeb130fb61624fc587cb8ce1ee48191eeeb5a3868e420d7"
+}

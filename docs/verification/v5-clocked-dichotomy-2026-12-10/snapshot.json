@@ -1,0 +1,40 @@
+{
+  "baseline": "5f02013fc52af33d5593d0bee086524601950a70",
+  "groups": {
+    "three": {
+      "modules": 388,
+      "declarations": 4396,
+      "theorems": 3385
+    },
+    "suspension": {
+      "modules": 56,
+      "declarations": 453,
+      "theorems": 376
+    },
+    "computation": {
+      "modules": 80,
+      "declarations": 1153,
+      "theorems": 815
+    },
+    "effective": {
+      "modules": 67,
+      "declarations": 789,
+      "theorems": 536
+    },
+    "target": {
+      "modules": 1,
+      "declarations": 9,
+      "theorems": 3
+    }
+  },
+  "public_count": 6800,
+  "generator_sha256": "899892b07b043a6a551bfa3c427fa0ed02ee4d5cb1dc3f0faef0158dcf110c65",
+  "excluded_active_sources": [
+    "TuranUniversality/StructuralThree/ClockedCommonFrames.lean",
+    "TuranUniversality/StructuralThree/CoreReservoirComparison.lean",
+    "TuranUniversality/StructuralThree/OrdinaryFrameDensity.lean",
+    "TuranUniversality/StructuralThree/PhysicalSubcoreBounds.lean",
+    "TuranUniversality/StructuralThree/StructuralCylinderRelations.lean"
+  ],
+  "target_status": "definition only; structuralV5Statement is not proved"
+}
