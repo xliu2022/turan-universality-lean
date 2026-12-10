@@ -45,6 +45,20 @@ public import TuranUniversality.StructuralThree.EndpointPatternLegality
 public import TuranUniversality.StructuralThree.EndpointUnmarkedReduction
 public import TuranUniversality.StructuralThree.EndpointProtectedReduction
 
+public import TuranUniversality.StructuralThree.ActualRootedLinks
+public import TuranUniversality.StructuralThree.ActualCodeCompletion
+public import TuranUniversality.StructuralThree.ActualTypeCertificates
+public import TuranUniversality.StructuralThree.RootBlockUnion
+public import TuranUniversality.StructuralThree.GuardedEndpointModel
+public import TuranUniversality.StructuralThree.GuardedEndpointReduction
+public import TuranUniversality.StructuralThree.DecodedGuardedPatterns
+public import TuranUniversality.StructuralThree.DecodedRootChoices
+public import TuranUniversality.StructuralThree.DecodedMatchingRules
+public import TuranUniversality.StructuralThree.DecodedPatternOperations
+public import TuranUniversality.StructuralThree.DecodedGuardedReduction
+public import TuranUniversality.StructuralThree.DecodedModelNormalization
+public import TuranUniversality.StructuralThree.ReducedDecodedMatching
+
 /-! Finite codes, actual declared/ambiguous graph scores, root averaging,
 fine localization, macro uniqueness, algebraicity, rational approximation,
 ambiguity deletion, and physical equality structure in the V5 three-uniform
@@ -59,6 +73,14 @@ graph to be retained. Each terminal coarse state has an actual legal
 expansion with the same score; reducedness holds after pooling the payload.
 The four-port result classifies complete two-by-two matchings. It does not
 establish that small physical deficit forces completion.
+
+Actual code completion and root-block union preserve finite decoded rules.
+The semantic model now records the actual inner forbidden-pattern condition,
+endpoint codes, shadow independence and globally nonempty candidate sets.
+Its reduced presentation can also be fixed by both completion operations,
+without reducing the actual union score. Finite declaration certificates,
+independent root choices and concrete guarded fork/anchor rules are connected
+to this model; the reduced coarse support supplies their required pair guards.
 
 The concrete rooted/typed causal grammar, the limiting passage, computational
 core extraction, completed-profile uniqueness, and final structural

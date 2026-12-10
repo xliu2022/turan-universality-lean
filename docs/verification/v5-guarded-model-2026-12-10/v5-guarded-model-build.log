@@ -1,0 +1,513 @@
+⚠ [3120/3148] Replayed TuranUniversality.Density.WeightedSampling
+warning: TuranUniversality/Density/WeightedSampling.lean:102:0: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.orderingFunction_weight`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3121/3148] Replayed TuranUniversality.Density.WeightedHom
+warning: TuranUniversality/Density/WeightedHom.lean:69:27: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.prod_const, ← Finset.mul_sum, div_eq_mul_inv, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3122/3148] Replayed TuranUniversality.Density.WeightedHomCoupling
+warning: TuranUniversality/Density/WeightedHomCoupling.lean:87:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [hg, hh]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3131/3148] Replayed TuranUniversality.Hypergraph.Clique
+warning: TuranUniversality/Hypergraph/Clique.lean:16:10: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3132/3148] Replayed TuranUniversality.Density.CliqueBound
+warning: TuranUniversality/Density/CliqueBound.lean:105:0: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.edgePolynomial_div`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3133/3148] Replayed TuranUniversality.Hypergraph.Lagrangian
+warning: TuranUniversality/Hypergraph/Lagrangian.lean:23:0: automatically included section variable(s) unused in theorem `TuranUniversality.ProbabilityWeights.apply_le_one`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3263/3316] Replayed TuranUniversality.Hypergraph.PartitionRounding
+warning: TuranUniversality/Hypergraph/PartitionRounding.lean:31:0: automatically included section variable(s) unused in theorem `TuranUniversality.PartitionRounding.sum_fiberSize`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TuranUniversality/Hypergraph/PartitionRounding.lean:35:0: automatically included section variable(s) unused in theorem `TuranUniversality.PartitionRounding.exists_fiberSize`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3264/3316] Replayed TuranUniversality.Hypergraph.PartitionCounts
+warning: TuranUniversality/Hypergraph/PartitionCounts.lean:35:4: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: TuranUniversality/Hypergraph/PartitionCounts.lean:56:4: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: TuranUniversality/Hypergraph/PartitionCounts.lean:61:52: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: TuranUniversality/Hypergraph/PartitionCounts.lean:70:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: TuranUniversality/Hypergraph/PartitionCounts.lean:142:17: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: TuranUniversality/Hypergraph/PartitionCounts.lean:145:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: TuranUniversality/Hypergraph/PartitionCounts.lean:161:17: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: TuranUniversality/Hypergraph/PartitionCounts.lean:161:28: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: TuranUniversality/Hypergraph/PartitionCounts.lean:163:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [3349/3428] Replayed TuranUniversality.Uniformity.Suspension
+warning: TuranUniversality/Uniformity/Suspension.lean:26:0: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.suspendEdge_disjoint`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3355/3428] Replayed TuranUniversality.Uniformity.MassOptimization
+warning: TuranUniversality/Uniformity/MassOptimization.lean:147:8: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: TuranUniversality/Uniformity/MassOptimization.lean:147:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: TuranUniversality/Uniformity/MassOptimization.lean:158:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3371/3428] Replayed TuranUniversality.Density.FamilyVariational
+warning: TuranUniversality/Density/FamilyVariational.lean:51:6: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3400/3428] Replayed TuranUniversality.Density.WeightedHomPushforward
+warning: TuranUniversality/Density/WeightedHomPushforward.lean:87:10: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [3427/3475] Built TuranUniversality.StructuralThree (1.8s)
+⚠ [3431/3475] Replayed TuranUniversality.Hypergraph.Twins
+warning: TuranUniversality/Hypergraph/Twins.lean:95:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: TuranUniversality/Hypergraph/Twins.lean:105:23: This simp argument is unused:
+  and_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [d, hw, and_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3433/3475] Replayed TuranUniversality.Hypergraph.Clone
+warning: TuranUniversality/Hypergraph/Clone.lean:57:8: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.cloneMap_self`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TuranUniversality/Hypergraph/Clone.lean:59:8: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.cloneMap_other`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3434/3475] Replayed TuranUniversality.Hypergraph.InducedDegree
+warning: TuranUniversality/Hypergraph/InducedDegree.lean:20:0: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.induced_isEmbedding`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TuranUniversality/Hypergraph/InducedDegree.lean:27:0: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.degree_induced`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TuranUniversality/Hypergraph/InducedDegree.lean:60:0: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.degreeOn_eq_link_filter`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3437/3475] Replayed TuranUniversality.Uniformity.Admissible
+warning: TuranUniversality/Uniformity/Admissible.lean:27:8: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: TuranUniversality/Uniformity/Admissible.lean:43:0: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.IsCore.sdiff_card`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TuranUniversality/Uniformity/Admissible.lean:74:0: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.exists_pullback_edge`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TuranUniversality/Uniformity/Admissible.lean:143:0: automatically included section variable(s) unused in theorem `TuranUniversality.Uniformity.Admissible.edgeless`:
+  [Fintype X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TuranUniversality/Uniformity/Admissible.lean:148:0: automatically included section variable(s) unused in theorem `TuranUniversality.Uniformity.Admissible.of_embedding`:
+  [Fintype X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3440/3475] Replayed TuranUniversality.Density.WeightedCollisions
+warning: TuranUniversality/Density/WeightedCollisions.lean:25:0: automatically included section variable(s) unused in theorem `TuranUniversality.Density.sum_productWeight_mass`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3444/3475] Replayed TuranUniversality.Density.NearMaxLinks
+warning: TuranUniversality/Density/NearMaxLinks.lean:70:0: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.linkPolynomial_scale`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TuranUniversality/Density/NearMaxLinks.lean:115:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3455/3475] Replayed TuranUniversality.Hypergraph.InducedMaps
+warning: TuranUniversality/Hypergraph/InducedMaps.lean:18:0: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.IsHom.into_induced`:
+  [Fintype U]
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype U] [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3463/3475] Replayed TuranUniversality.Hypergraph.VertexDeletion
+warning: TuranUniversality/Hypergraph/VertexDeletion.lean:28:8: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.mem_keepVertices`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TuranUniversality/Hypergraph/VertexDeletion.lean:31:0: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.keepVertices_subset`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3469/3475] Replayed TuranUniversality.Structural.OuterWeights
+warning: TuranUniversality/Structural/OuterWeights.lean:53:44: `isCompact_stdSimplex` has been deprecated: Use `Convexity.StdSimplex.compactSpace` instead
+
+Note: The updated constant has a different type:
+  ∀ (R : Type u_1) (M : Type u_2) [inst : Ring R] [inst_1 : TopologicalSpace R] [IsTopologicalRing R]
+    [inst_3 : PartialOrder R] [inst_4 : IsStrictOrderedRing R] [CompactIccSpace R] [OrderClosedTopology R] [Finite M],
+    CompactSpace (Convexity.StdSimplex R M)
+instead of
+  ∀ (𝕜 : Type u_1) (ι : Type u_2) [inst : Fintype ι] [inst_1 : TopologicalSpace 𝕜] [inst_2 : Semiring 𝕜]
+    [inst_3 : PartialOrder 𝕜] [OrderClosedTopology 𝕜] [ContinuousAdd 𝕜] [CompactIccSpace 𝕜] [IsOrderedAddMonoid 𝕜],
+    IsCompact (stdSimplex 𝕜 ι)
+warning: TuranUniversality/Structural/OuterWeights.lean:124:17: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: TuranUniversality/Structural/OuterWeights.lean:124:17: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [3470/3475] Replayed TuranUniversality.Uniformity.Extensions
+warning: TuranUniversality/Uniformity/Extensions.lean:73:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3479/3558] Replayed TuranUniversality.Density.LowDegree
+warning: TuranUniversality/Density/LowDegree.lean:71:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: TuranUniversality/Density/LowDegree.lean:73:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [3488/3558] Replayed TuranUniversality.Stability.Psi
+warning: TuranUniversality/Stability/Psi.lean:122:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3495/3558] Replayed TuranUniversality.Density.LowDegreeConvergence
+warning: TuranUniversality/Density/LowDegreeConvergence.lean:62:8: Variable name `v` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _v
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3496/3558] Replayed TuranUniversality.Stability.NearExtremal
+warning: TuranUniversality/Stability/NearExtremal.lean:78:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: TuranUniversality/Stability/NearExtremal.lean:78:39: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3502/3558] Replayed TuranUniversality.Density.EditDistance
+warning: TuranUniversality/Density/EditDistance.lean:23:0: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.edgeSymmDifference_eq_difference`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3507/3558] Replayed TuranUniversality.Effective.ListOperations
+warning: TuranUniversality/Effective/ListOperations.lean:22:8: automatically included section variable(s) unused in theorem `TuranUniversality.Effective.mem_cartesian`:
+  [Primcodable A]
+  [Primcodable B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Primcodable A] [Primcodable B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3539/3558] Replayed TuranUniversality.Hypergraph.Labeled
+warning: TuranUniversality/Hypergraph/Labeled.lean:49:0: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.product_edges_nonempty`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TuranUniversality/Hypergraph/Labeled.lean:73:2: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3540/3558] Replayed TuranUniversality.Structural.WeightedBlowups
+warning: TuranUniversality/Structural/WeightedBlowups.lean:33:0: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.isHom_blowup_iff`:
+  [Fintype U]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype U] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3547/3558] Replayed TuranUniversality.Hypergraph.FiniteProfiles
+warning: TuranUniversality/Hypergraph/FiniteProfiles.lean:31:10: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: TuranUniversality/Hypergraph/FiniteProfiles.lean:74:0: automatically included section variable(s) unused in theorem `TuranUniversality.FiniteRolePattern.map_eq_of_equiv`:
+  [DecidableEq R]
+  [DecidableEq V]
+  [DecidableEq W]
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [DecidableEq V] [DecidableEq W] [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TuranUniversality/Hypergraph/FiniteProfiles.lean:88:0: automatically included section variable(s) unused in theorem `TuranUniversality.FiniteRolePattern.fiber_card`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TuranUniversality/Hypergraph/FiniteProfiles.lean:99:0: automatically included section variable(s) unused in theorem `TuranUniversality.FiniteRolePattern.exists_equiv_of_map_eq`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3551/3573] Replayed TuranUniversality.Structural.WeightedProfiles
+warning: TuranUniversality/Structural/WeightedProfiles.lean:29:0: automatically included section variable(s) unused in theorem `TuranUniversality.Structural.WeightedProfile.cloneCount_pos`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TuranUniversality/Structural/WeightedProfiles.lean:35:0: automatically included section variable(s) unused in theorem `TuranUniversality.Structural.WeightedProfile.cloneCount_ratio_tendsto`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TuranUniversality/Structural/WeightedProfiles.lean:103:2: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3552/3573] Replayed TuranUniversality.Structural.ExtremalProfiles
+warning: TuranUniversality/Structural/ExtremalProfiles.lean:69:24: `Set.setOf_forall` has been deprecated: Use `Set.ofPred_forall` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵f̵o̵r̵a̵l̵l̵S̲e̲t̲.̲o̲f̲P̲r̲e̲d̲_̲f̲o̲r̲a̲l̲l̲
+warning: TuranUniversality/Structural/ExtremalProfiles.lean:93:2: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3553/3573] Replayed TuranUniversality.Density.FiniteProfiles
+warning: TuranUniversality/Density/FiniteProfiles.lean:35:0: automatically included section variable(s) unused in theorem `TuranUniversality.FiniteRolePattern.continuous_coordinate`:
+  [DecidableEq R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TuranUniversality/Density/FiniteProfiles.lean:45:0: automatically included section variable(s) unused in theorem `TuranUniversality.FiniteRolePattern.compatible_iff_of_injective`:
+  [Fintype R]
+  [Fintype U]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [Fintype U] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3556/3573] Replayed TuranUniversality.Density.EditPullback
+warning: TuranUniversality/Density/EditPullback.lean:17:0: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.edgeSymmDifference_inverseImage`:
+  [Fintype W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3559/3573] Replayed TuranUniversality.Density.FiniteProfileRounding
+warning: TuranUniversality/Density/FiniteProfileRounding.lean:85:12: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  tendsto_finset_̵s̵S̲um
+warning: TuranUniversality/Density/FiniteProfileRounding.lean:86:73: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3560/3573] Replayed TuranUniversality.Density.FiniteProfileRelabel
+warning: TuranUniversality/Density/FiniteProfileRelabel.lean:29:8: automatically included section variable(s) unused in theorem `TuranUniversality.FiniteRolePattern.mem_relabel_map`:
+  [DecidableEq R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TuranUniversality/Density/FiniteProfileRelabel.lean:66:0: automatically included section variable(s) unused in theorem `TuranUniversality.FiniteRolePattern.pushforward_equiv`:
+  [DecidableEq R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TuranUniversality/Density/FiniteProfileRelabel.lean:83:10: `Equiv.apply_eq_iff_eq_symm_apply` has been deprecated: Use `Equiv.eq_symm_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u_1} {β : Sort u_2} (e : α ≃ β) {x : β} {y : α}, y = e.symm x ↔ e y = x
+instead of
+  ∀ {α : Sort u} {β : Sort v} {x : α} {y : β} (f : α ≃ β), f x = y ↔ x = f.symm y
+warning: TuranUniversality/Density/FiniteProfileRelabel.lean:77:0: automatically included section variable(s) unused in theorem `TuranUniversality.FiniteRolePattern.fiberSize_relabel`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3565/3573] Replayed TuranUniversality.Structural.ProfileSupport
+warning: TuranUniversality/Structural/ProfileSupport.lean:28:0: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.sourcePullback_edges`:
+  [Fintype U]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype U] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TuranUniversality/Structural/ProfileSupport.lean:36:0: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.sourcePullback_hom_iff`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TuranUniversality/Structural/ProfileSupport.lean:78:8: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.mem_sourceSupport`:
+  [Fintype U]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype U] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TuranUniversality/Structural/ProfileSupport.lean:89:32: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: TuranUniversality/Structural/ProfileSupport.lean:111:9: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: TuranUniversality/Structural/ProfileSupport.lean:113:0: automatically included section variable(s) unused in theorem `TuranUniversality.RGraph.noIsolates_pullback_equiv`:
+  [Fintype U]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype U] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TuranUniversality/Structural/ProfileSupport.lean:153:2: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: TuranUniversality/Structural/ProfileSupport.lean:166:2: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Build completed successfully (3573 jobs).
