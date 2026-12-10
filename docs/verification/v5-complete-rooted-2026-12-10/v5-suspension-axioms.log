@@ -1,0 +1,1122 @@
+'TuranUniversality.StructuralSuspension.Canonical.suspension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.admissibleFamily_suspension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.exists_coreLink_suspension_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.AdmissibleFamily.canonical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.eventually_hom_avoiding_pinned_edges_and_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.eventually_hom_avoiding_pinned_difference_and_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.eventually_embedding_avoiding_pinned_difference_and_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.uniform_mass_tendsto_zero_of_card_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.eventually_hom_avoiding_pinned_difference_and_vertices_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.eventually_hom_avoiding_pinned_difference_of_completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataOf_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.collapse_image_of_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataOf_card_of_presentationHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.projected_hom_comp_of_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.hom_projected_comp_of_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.Presents.precomp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.Canonical.of_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.Canonical.of_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Canonical.edgeless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.Canonical.pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.Canonical.inverseImage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Canonical.induced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.Canonical.blowup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.canonical_classMonotone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.canonicalFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.mem_canonicalFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.Canonical.familyHomFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Canonical.familyFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.canonicalFamily_has_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.canonicalFamily_closed_under_homomorphicImage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.homomorphicClosure_canonicalFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.canonicalFamily_free_iff_homFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.canonicalFamily_free_of_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.canonicalFamily_blowup_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.exists_canonicalFamily_embedding_of_not_canonical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.canonical_of_familyFree_of_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.canonicalFamily_free_iff_canonical_of_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.canonical_induced_of_familyFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.FrameVertex' does not depend on any axioms
+'TuranUniversality.StructuralSuspension.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.IsCommonFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.commonFrame_of_avoiding_pinned_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.exists_commonFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.eventually_commonFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.eventually_commonFrame_of_completion_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.edge_data_of_pinned_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.root_exists_in_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.data_role_of_edge_pinned_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.edge_data_role_preserved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.data_role_preserved_of_supported_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.DataVertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.mem_dataSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataGraph_isEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.Presents.dataGraph_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.rootMass_uniform_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataMass_uniform_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataMass_uniform_mul_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataMass_uniform_pos_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_uniform_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_uniform_on_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_eq_zero_of_not_mem_dataSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataGraph_polynomial_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataGraph_weightedHomDensity_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataGraph_polynomial_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_weightedHom_eq_dataGraph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataSet_size_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.freeClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.canonicalClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.freeClass_homClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.canonicalClass_embeddingClosed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.freeClass_polynomialBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.symmetrized_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.output_vertexExtendable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.degree_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.eventually_canonical_induced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.retainedRetraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.retainedRetraction_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.retainedRetraction_isHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.exists_retained_presentation_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.induced_keepVertices_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.retainedSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.mem_retainedSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.retainedSet_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.retainedSet_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.retainedSet_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.commonFrame_of_induced_erase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.incident_keepVertices_of_induced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.incident_keepVertices_erase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.densityFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.densityFactor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.densityFactor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.suspension_factorial_le' depends on axioms: [propext]
+'TuranUniversality.StructuralSuspension.densityFactor_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.densityFactor_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.densityFactor_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.outputFamily_density_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.outputFamily_density_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.outputFamily_density_lt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.outputFamily_density_mem_Ioo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.outputFamily_density_zero_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.densityFactor_eq_ratCast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.densityFactor_isAlgebraic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.outputFamily_density_isAlgebraic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.canonicalFamily_density_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.canonicalFamily_density_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.outputFamily_density_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.outputFamily_density_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.RGraph.sumGraphHomEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.sumGraph_weightedHomDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.NoExactTransversal.sumGraph_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.sumGraph_noIsolates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.recoveryData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.recoveryData_noExactTransversal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.recoveryData_noIsolates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.weightedHomDensity_recoveryData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.RGraph.IsExactTransversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.NoExactTransversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.NoExactTransversal.edges_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.IsExactTransversal.subsingleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.noExactTransversal_of_coversPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.clique_four_noExactTransversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.clique_four_incident' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.AdmissibleFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.AdmissibleFamily.edgeless' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.AdmissibleFamily.of_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.AdmissibleFamily.pullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.admissibleFamily_classMonotone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.familyObstructionBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.FamilyCoreFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.exists_familyCoreFailure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.small_nonadmissibleFamily_subgraph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.bounded_nonadmissibleFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.admissibleFamilyBasis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.mem_admissibleFamilyBasis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.admissibleFamilyBasis_has_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.admissibleFamilyBasis_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.admissibleFamilyBasis_spec_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.extensionWitnessBound' does not depend on any axioms
+'TuranUniversality.StructuralSuspension.extensionCutoff' does not depend on any axioms
+'TuranUniversality.StructuralSuspension.exists_all_role_failure_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.extensionVertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.extensionVertices_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.mem_extensionVertices_of_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.subset_extensionVertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.noncanonical_extension_induced_of_certificates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.exists_extension_obstruction_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.finite_profile_approximation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.numberedSuspension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.numberedSuspensionWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.numberedSuspensionWeight_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.numberedSuspensionCounts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.numberedSuspensionCounts_balanced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.stableWithPattern_suspension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.FiniteRolePattern.suspendMultiset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.FiniteRolePattern.suspendMultiset_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.FiniteRolePattern.count_inl_suspendMultiset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.FiniteRolePattern.inl_mem_suspendMultiset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.FiniteRolePattern.suspension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.FiniteRolePattern.suspendEdge_multiset_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.FiniteRolePattern.root_fiber_card_of_suspension_pattern' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.suspensionRole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.suspensionRole_eq_inl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.suspensionRole_eq_inr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.suspensionRole_root_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.suspensionRole_data_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.suspension_graph_eq_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.massWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.massWeights_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.massWeights_l1_balanced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.weightedHomDensity_massWeights_abs_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.weightedHomDensity_inverseImage_massWeights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.weightedHomDensity_completion_abs_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.weightedHomDensity_completion_sub_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.fixedRootMap' does not depend on any axioms
+'TuranUniversality.StructuralSuspension.fixedRootMap_injective' depends on axioms: [Quot.sound]
+'TuranUniversality.StructuralSuspension.suspendEdge_image_fixedRootMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.fixedRootMap_isHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.fixedRootHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.productWeight_fixedRootMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.weightedHomDensity_suspension_fixedRoot_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.weightedHomDensity_tetrahedron_suspension_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.weightedHomDensity_tetrahedron_suspension_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.weightedHomDensity_tetrahedron_balanced_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.weightedHomDensity_tetrahedron_balanced_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.weightedHomDensity_clique_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.weightedHomDensity_tetrahedron_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.balancedFrameLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.balancedFrameLower_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.weightedHomDensity_balanced_frame_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.balancedFrameLower_pos_and_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.replacementFrameLower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.replacementFrameLower_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.eventually_frame_lower_of_profile_approximation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.RGraph.root_mem_suspension_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.suspension_hom_root_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.suspension_hom_root_permutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.suspension_hom_data_of_incident' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.suspension_hom_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.suspension_hom_rigid_of_noIsolates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.suspension_hom_data_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.suspension_hom_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.suspension_coversPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.clique_four_suspension_coversPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.clique_four_suspension_hom_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.RGraph.clique_four_suspension_hom_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.clique_four_suspension_hom_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Canonical.polynomial_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.canonical_support_of_coversWeightSupport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.canonicalFamily_free_polynomial_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.canonicalFamily_density_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Specification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.outputFamily_specification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.structural_suspension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.MassConvergence.Slot' does not depend on any axioms
+'TuranUniversality.StructuralSuspension.MassConvergence.slot_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.MassConvergence.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.MassConvergence.cap_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.MassConvergence.cap_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.MassConvergence.cap_mul_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.MassConvergence.cap_mul_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.MassConvergence.cap_eq_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.MassConvergence.factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.MassConvergence.massVector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.MassConvergence.factor_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.MassConvergence.factor_le_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.MassConvergence.massVector_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.MassConvergence.factor_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.MassConvergence.massVector_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.MassConvergence.mass_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.MassConvergence.factor_and_inner_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.MassConvergence.near_optimal_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.weighted_edge_lower_of_minimum_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.edgePolynomial_tendsto_of_minimum_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.near_extremal_canonical_presentation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.near_extremal_suspended_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.presentation_edgePolynomial_tendsto_of_minimum_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.eventually_frame_lower_of_near_optimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.eventually_commonFrame_of_minimum_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.eventually_commonFrame_of_minimum_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.ordinary_structural_approximation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.Uniformity.extensionBound_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.admissibleFamily_of_extension_canonical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.not_canonical_of_nonadmissible_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.extension_mem_canonicalFamily_of_mem_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.admissibleFamilyBasis_free_of_pairCovered_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.admissibleFamily_of_pairCovered_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.canonical_of_pairCovered_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.canonicalFamily_free_iff_canonical_of_pairCovered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.optimum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.optimum_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.optimum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.outputCutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.extensionCutoff_le_outputCutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.pairCutoff_le_outputCutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.outputFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.mem_outputFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.outputFamily_has_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.Role' does not depend on any axioms
+'TuranUniversality.StructuralSuspension.Partition.collapse' does not depend on any axioms
+'TuranUniversality.StructuralSuspension.Partition.collapse_eq_inl' depends on axioms: [propext]
+'TuranUniversality.StructuralSuspension.Partition.collapse_eq_inr' depends on axioms: [propext]
+'TuranUniversality.StructuralSuspension.Partition.dataOf' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.mem_dataOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataOf_eq_of_image_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.mem_projected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.projected_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.projected_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.projected_subset_of_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.hom_projected_of_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.Presents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.Presents.of_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.completion_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.subset_completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.projected_completion_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.Presents.completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.completion_idempotent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.presentation_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.presentation_eventually_dataMass_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.presentation_eventually_normalizedDataWeight_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.presentation_mass_deviation_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.presentation_coordinate_sub_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.rootMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.rootMass_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataWeight_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataMass_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.rootMass_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataWeight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataMass_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataMass_add_rootMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataMass_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.pushforward_eq_massWeights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.completion_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.completion_polynomial_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.polynomial_le_completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.Presents.poly_le_completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.polynomial_le_mass_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataWeight_eq_zero_of_dataMass_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.completion_polynomial_eq_zero_of_dataMass_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_eq_zero_of_dataMass_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.completion_polynomial_normalized_of_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataMass_pos_of_polynomial_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_inner_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_inner_cap_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.completion_polynomial_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.Presents.completion_polynomial_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.Presents.polynomial_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.singleton_extremalProfiles_suspension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.compactPhaseHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.twoPhases_suspension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.roles_pinned_by_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.roles_agree_on_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.exists_normalized_presentation_on_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.weightedProfile_mem_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_mem_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.exists_inner_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.extremalProfiles_eq_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.suspensionTest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.frameDataTest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.frameTest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.recoveryTest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_suspension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.frameDataTest_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_frame_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_recovery_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_injOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.extremal_profileMap_injOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.extremalHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.extremalHomeomorph_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.extremal_frame_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.extremalHomeomorph_symm_apply_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.recoveryProfile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.extremalHomeomorph_symm_eq_recoveryProfile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.EdgeFits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataOf_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.EdgeFits.congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.hom_projected_iff_edgeFits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.AgreeOnEdges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.ForcesFailure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.ForcesFailure.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.exists_lifted_hom_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.failureEdgeBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.one_le_failureEdgeBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.edges_card_le_failureEdgeBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.failureEdgeBound_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.exists_failure_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.exists_failure_edges_of_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.exists_all_role_failure_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.exists_all_role_failure_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.failure_edge_support_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.exists_failure_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.permuteRole' depends on axioms: [Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.permuteRole_inl' depends on axioms: [Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.permuteRole_inr' depends on axioms: [Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.permuteRole_symm_apply' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.permuteRole_apply_symm' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.permuteRole_eq_data' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.collapse_permuteRole' depends on axioms: [propext, Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataOf_permuteRole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.projected_permuteRole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.suspendEdge_image_rootPerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.suspension_rootPerm_isHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.Presents.permute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.presents_permute_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.root_replacement_pinned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.IsCommonFrame.roots_pinned_by_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.IsCommonFrame.root_roles_agree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.separatorFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.separatorFactor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.weightedHomDensity_suspension_separator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.weightedHomDensity_suspension_separator_pos_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_separator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_separator_pos_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_separator_neg_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_separator_eq_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_separator_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_phase_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.RGraph.edgeSymmDifference_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.RGraph.normalizedEditDistance_pullback_equiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.FiniteRolePattern.graph_pullback_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.PartitionRounding.fiberSize_precomp_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.stableWithPattern_finite_carrier_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.balancedCounts_ratio_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.stableWithPattern_finite_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.RGraph.edgeSymmDifference_suspension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataPlace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataPlace_eq_inl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.dataPlace_eq_inr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.collapse_eq_map_dataPlace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.pushforward_dataPlace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.suspendedProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.suspendedProduct_dataGraph_eq_completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.suspendedProduct_edit_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.suspendedProduct_edit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.suspendedProduct_edit_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.sampleVertex' does not depend on any axioms
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.sampleMap' does not depend on any axioms
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.sampleMap_eq_fixedRootMap' depends on axioms: [propext,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.sampleMap_eq_inl' depends on axioms: [propext]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.sampleMap_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.Fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.isHom_sampleMap_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.homIndicator_sampleMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.roleWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.roleWeight_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.sample_pushforward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.continuous_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.weightedHomDensity_suspension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.continuous_profileMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_weightedProfile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.suspendEdge_image_sumMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.suspension_sumMap_isHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.suspensionHomEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.suspensionHomEquiv_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.productWeight_sumMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.weightedHomDensity_suspension_massWeights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.weightedHomDensity_suspension_balanced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.weightedHomDensity_tetrahedron_balanced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.weightedHomDensity_tetrahedron_balanced_pos_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.weightedHomDensity_recovery_suspension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.weightedHomDensity_recovery_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.weightedHomDensity_recovery_ratio_of_frame_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.weightedHomDensity_recovery_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.canonical_of_symmetrized_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.eventually_commonFrame_of_minimum_degree_growing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.UniformCommonFrames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.Partition.uniform_commonFrames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.vertexExtendable_of_uniform_commonFrames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.canonicalFamily_vertexExtendable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.incidentSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuranUniversality.StructuralSuspension.subset_incidentSupport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.edge_subset_incidentSupport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.incidentSupport_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TuranUniversality.StructuralSuspension.exists_incidentSupport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

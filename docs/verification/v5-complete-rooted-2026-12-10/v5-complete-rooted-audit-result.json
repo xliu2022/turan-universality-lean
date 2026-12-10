@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "expected": 2037,
+  "observed": 2037,
+  "all_covered_once": true,
+  "standard_axioms_only": true,
+  "axiom_set_counts": {
+    "Classical.choice, Quot.sound, propext": 2008,
+    "Classical.choice, propext": 1,
+    "Quot.sound, propext": 9,
+    "none": 10,
+    "propext": 9
+  },
+  "modules": 179,
+  "theorems": 1632,
+  "baseline_covered": 1847,
+  "expected_sha256": "f7cfaf510c3fd4ca406493c0d4de5b7be8c166895cb517b60b4413c2de8ae565",
+  "log_sha256": "6626b5928d2eee43feae1395374e08b2ff9b1cb91107ddaaa50c367a74a2fff0",
+  "source_hashes_verified": true,
+  "driver_hash_verified": true,
+  "warning_lines": 0
+}
