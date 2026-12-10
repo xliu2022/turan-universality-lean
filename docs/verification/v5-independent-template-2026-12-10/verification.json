@@ -1,0 +1,54 @@
+{
+  "checkpoint": "v5-independent-template-2026-12-10",
+  "baseline": "4af26d2899bea04454a6e86db1f8329bff453d99",
+  "target": "TuranUniversality.Registry.structuralV5Statement",
+  "full_strengthened_theorem_1_3_proved": false,
+  "nonhalting_branch_all_ranks_proved": true,
+  "new_verified_modules": 69,
+  "new_explicit_public_declarations": 680,
+  "new_theorems": 512,
+  "preserved_files": 1471,
+  "old_files_unchanged": true,
+  "only_old_file_edit": "StructuralThree import aggregate",
+  "aggregate_build": {
+    "success": true,
+    "jobs": 4478
+  },
+  "axiom_audit": {
+    "expected": 680,
+    "observed": 680,
+    "all_covered_once": true,
+    "standard_axioms_only": true,
+    "axiom_set_counts": {
+      "Classical.choice, Quot.sound, propext": 671,
+      "Quot.sound, propext": 3,
+      "none": 4,
+      "propext": 2
+    }
+  },
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiom_log_sha256": "2f76af42fa9341794c2a601232a67f3a0f16627cf7fc5fe360c76408fb6a36ab",
+  "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "mathlib_commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "completed": [
+    "dimension-free clustering of original exterior zero-shadow with actual discrepancy tending to zero",
+    "genuine independent class/residual sampling with exact quadratic moments and high-score probability",
+    "coverage probability for selected class representatives including zero residual branch",
+    "actual sample support gives genuine reduction result with unchanged entire original inner coefficient",
+    "uniform positive original-weight core plus neutral classification and actual whole-palette template edits",
+    "quantitative finite-array rigidity for actual independent product law",
+    "canonical physical kind counts and all seven literal incidence row degrees",
+    "whole-inner compact subsequence and phase-image readout from actual same-carrier template sequences",
+    "exterior-only truncation with exact mass, L1 and whole-inner preservation"
+  ],
+  "remaining": [
+    "identify fixed original macroscopic classes and coherently assign their roles from actual independent samples",
+    "transfer sample template editing and role mass control back to the unchanged original graph",
+    "deduce halting whole-space reverse inclusion and assemble literal structuralV5Statement"
+  ],
+  "scope_note": "Intermediate checkpoint during continued work. The full strengthened Theorem 1.3 is not yet proved."
+}

@@ -455,3 +455,19 @@ public import TuranUniversality.StructuralThree.ClockedCoefficientConvergence
 public import TuranUniversality.StructuralThree.ClockedClosedCoreAtoms
 
 public import TuranUniversality.StructuralThree.QuadraticKernelTwins
+
+public import TuranUniversality.StructuralThree.ClockedSamplingGoodProbability
+
+public import TuranUniversality.StructuralThree.FiniteIndependentMarginals
+
+public import TuranUniversality.StructuralThree.ClassSamplingCoverage
+
+public import TuranUniversality.StructuralThree.FiniteSubsetTruncation
+
+public import TuranUniversality.StructuralThree.ClockedResultUniformTemplate
+
+public import TuranUniversality.StructuralThree.ClockedRoleTemplateCompactness
+
+public import TuranUniversality.StructuralThree.FiniteArrayApproximation
+
+public import TuranUniversality.StructuralThree.CylinderFiniteArray

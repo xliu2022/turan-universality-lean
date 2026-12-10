@@ -1,0 +1,12 @@
+{
+  "expected": 680,
+  "observed": 680,
+  "all_covered_once": true,
+  "standard_axioms_only": true,
+  "axiom_set_counts": {
+    "Classical.choice, Quot.sound, propext": 671,
+    "Quot.sound, propext": 3,
+    "none": 4,
+    "propext": 2
+  }
+}
