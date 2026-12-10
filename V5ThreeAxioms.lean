@@ -4,6 +4,8 @@ public import TuranUniversality.StructuralThree.ActiveFirstCompletion
 public import TuranUniversality.StructuralThree.ActiveFirstReduction
 public import TuranUniversality.StructuralThree.ActiveFirstRigidity
 public import TuranUniversality.StructuralThree.ActualCodeCompletion
+public import TuranUniversality.StructuralThree.ActualDeclaredScore
+public import TuranUniversality.StructuralThree.ActualModuleLinkBounds
 public import TuranUniversality.StructuralThree.ActualRootedLinks
 public import TuranUniversality.StructuralThree.ActualTypeCertificates
 public import TuranUniversality.StructuralThree.AlgebraicOptimization
@@ -25,12 +27,18 @@ public import TuranUniversality.StructuralThree.AmbiguousScore
 public import TuranUniversality.StructuralThree.AmbiguousSubgraphDeletion
 public import TuranUniversality.StructuralThree.CappedCoarse
 public import TuranUniversality.StructuralThree.CappedFineLocalization
+public import TuranUniversality.StructuralThree.CausalCommutationGrammar
+public import TuranUniversality.StructuralThree.CausalCommutationSemantics
+public import TuranUniversality.StructuralThree.CausalEnergyComparison
 public import TuranUniversality.StructuralThree.CausalTermination
+public import TuranUniversality.StructuralThree.CausalWindowGrammar
+public import TuranUniversality.StructuralThree.CausalWindowSemantics
 public import TuranUniversality.StructuralThree.CleanGuardedCloning
 public import TuranUniversality.StructuralThree.CleanedEndpointCodes
 public import TuranUniversality.StructuralThree.CleanedProtectedReduction
 public import TuranUniversality.StructuralThree.CoarseEnvelope
 public import TuranUniversality.StructuralThree.CodeCandidates
+public import TuranUniversality.StructuralThree.CommutingHorizontalRows
 public import TuranUniversality.StructuralThree.CompiledGuardedReduction
 public import TuranUniversality.StructuralThree.ComputationalArrows
 public import TuranUniversality.StructuralThree.ComputationalGrammar
@@ -64,8 +72,10 @@ public import TuranUniversality.StructuralThree.EndpointPatternLegality
 public import TuranUniversality.StructuralThree.EndpointProtectedReduction
 public import TuranUniversality.StructuralThree.EndpointUnmarkedReduction
 public import TuranUniversality.StructuralThree.FineLocalization
+public import TuranUniversality.StructuralThree.FiniteCausalCylinder
 public import TuranUniversality.StructuralThree.FiniteCloneLaw
 public import TuranUniversality.StructuralThree.FiniteDecoratedReduction
+public import TuranUniversality.StructuralThree.FiniteHorizontalCycles
 public import TuranUniversality.StructuralThree.FiniteLawAttach
 public import TuranUniversality.StructuralThree.FiniteLawConstruction
 public import TuranUniversality.StructuralThree.FiniteLawTransfer
@@ -73,6 +83,7 @@ public import TuranUniversality.StructuralThree.FiniteReductionLaw
 public import TuranUniversality.StructuralThree.ForwardGate
 public import TuranUniversality.StructuralThree.FourPortPhase
 public import TuranUniversality.StructuralThree.FunctionalPullback
+public import TuranUniversality.StructuralThree.GainMatchingDefect
 public import TuranUniversality.StructuralThree.GeneralAmbiguityDeficit
 public import TuranUniversality.StructuralThree.GeneralAmbiguityDeletion
 public import TuranUniversality.StructuralThree.GraphDeletionDerivative
@@ -115,6 +126,8 @@ public import TuranUniversality.StructuralThree.MacroStationarity
 public import TuranUniversality.StructuralThree.MacroUniqueness
 public import TuranUniversality.StructuralThree.MacroWindow
 public import TuranUniversality.StructuralThree.MatchingComposition
+public import TuranUniversality.StructuralThree.MatchingCoreLinks
+public import TuranUniversality.StructuralThree.MatchingPortBounds
 public import TuranUniversality.StructuralThree.ModuleDomains
 public import TuranUniversality.StructuralThree.ModuleLinks
 public import TuranUniversality.StructuralThree.ModuleRelations
@@ -204,23 +217,43 @@ public import TuranUniversality.StructuralThree.RootedWeightedSupremum
 public import TuranUniversality.StructuralThree.SaturationLoss
 public import TuranUniversality.StructuralThree.SimplexGrid
 public import TuranUniversality.StructuralThree.StrictMacroCurvature
+public import TuranUniversality.StructuralThree.StructuralActualScore
+public import TuranUniversality.StructuralThree.StructuralBudgetCompletion
+public import TuranUniversality.StructuralThree.StructuralCausalCylinder
+public import TuranUniversality.StructuralThree.StructuralCausalRules
 public import TuranUniversality.StructuralThree.StructuralCausalTermination
+public import TuranUniversality.StructuralThree.StructuralEffectiveCompletion
 public import TuranUniversality.StructuralThree.StructuralHorizontalEnergy
+public import TuranUniversality.StructuralThree.StructuralInputCylinder
+public import TuranUniversality.StructuralThree.StructuralLegalCylinder
 public import TuranUniversality.StructuralThree.StructuralLocalCompiler
 public import TuranUniversality.StructuralThree.StructuralLocalGrammar
+public import TuranUniversality.StructuralThree.StructuralMachineWindows
+public import TuranUniversality.StructuralThree.StructuralModuleCores
 public import TuranUniversality.StructuralThree.StructuralPhaseCompletion
 public import TuranUniversality.StructuralThree.StructuralPhaseRules
+public import TuranUniversality.StructuralThree.StructuralPhysicalDefect
 public import TuranUniversality.StructuralThree.StructuralPhysicalTypes
+public import TuranUniversality.StructuralThree.StructuralPositiveGain
+public import TuranUniversality.StructuralThree.StructuralScoreCylinder
+public import TuranUniversality.StructuralThree.StructuralTimeEnergy
+public import TuranUniversality.StructuralThree.StructuralTimeExtraction
+public import TuranUniversality.StructuralThree.StructuralTimeLinks
+public import TuranUniversality.StructuralThree.StructuralWindowCompiler
 public import TuranUniversality.StructuralThree.SubgraphDeletionPath
 public import TuranUniversality.StructuralThree.SupportEdgeLoss
 public import TuranUniversality.StructuralThree.TimeModuleLinks
 public import TuranUniversality.StructuralThree.TimeStars
+public import TuranUniversality.StructuralThree.TwoLeafTimeLinks
+public import TuranUniversality.StructuralThree.TwoLeafTimeStars
 public import TuranUniversality.StructuralThree.TypedData
 public import TuranUniversality.StructuralThree.TypedDeclarations
 public import TuranUniversality.StructuralThree.TypedModel
+public import TuranUniversality.StructuralThree.VerticalEffectiveEnergy
 
-/-! Public declaration audit for all V5 StructuralThree source modules.
-Generated by prepare-v5-physical-grammar-phase-audit.py; preserves the 2229-name baseline.
+/-! Generated by docs/verification/v5-causal-cylinder-2026-12-10/prepare-audit.py.
+Public declaration axiom audit: three.
+An axiom audit of a specification does not prove that specification.
 -/
 
 
@@ -297,6 +330,26 @@ Generated by prepare-v5-physical-grammar-phase-audit.py; preserves the 2229-name
 #print axioms TuranUniversality.StructuralThree.ActualCodeCompletion.isOuter
 #print axioms TuranUniversality.StructuralThree.ActualCodeCompletion.idempotent
 #print axioms TuranUniversality.StructuralThree.ActualCodeCompletion.score_mono
+
+-- TuranUniversality/StructuralThree/ActualDeclaredScore.lean
+#print axioms TuranUniversality.StructuralThree.ActualDeclaredScore.codeCoefficient
+#print axioms TuranUniversality.StructuralThree.ActualDeclaredScore.codeCoefficient_matching
+#print axioms TuranUniversality.StructuralThree.ActualDeclaredScore.rootLink_subset_of_declared
+#print axioms TuranUniversality.StructuralThree.ActualDeclaredScore.rootTriples_weight_le
+#print axioms TuranUniversality.StructuralThree.ActualDeclaredScore.rootLink_weight_le
+#print axioms TuranUniversality.StructuralThree.ActualDeclaredScore.rootPairs_weight_le
+#print axioms TuranUniversality.StructuralThree.ActualDeclaredScore.decomposition_bound
+#print axioms TuranUniversality.StructuralThree.ActualDeclaredScore.decomposition_bound_of_sum
+
+-- TuranUniversality/StructuralThree/ActualModuleLinkBounds.lean
+#print axioms TuranUniversality.StructuralThree.ActualModuleLinkBounds.vertices_eq
+#print axioms TuranUniversality.StructuralThree.ActualModuleLinkBounds.domain_eq
+#print axioms TuranUniversality.StructuralThree.ActualModuleLinkBounds.completedLink
+#print axioms TuranUniversality.StructuralThree.ActualModuleLinkBounds.cross_pair
+#print axioms TuranUniversality.StructuralThree.ActualModuleLinkBounds.mem_domain
+#print axioms TuranUniversality.StructuralThree.ActualModuleLinkBounds.dataLink_subset
+#print axioms TuranUniversality.StructuralThree.ActualModuleLinkBounds.completedLink_weight
+#print axioms TuranUniversality.StructuralThree.ActualModuleLinkBounds.dataLink_weight_le
 
 -- TuranUniversality/StructuralThree/ActualRootedLinks.lean
 #print axioms TuranUniversality.StructuralThree.ActualRootedLinks.model_ext
@@ -537,6 +590,50 @@ Generated by prepare-v5-physical-grammar-phase-audit.py; preserves the 2229-name
 #print axioms TuranUniversality.StructuralThree.ScalarData.coeffA_le_of_near_reference
 #print axioms TuranUniversality.StructuralThree.ScalarData.fine_localization_near_reference
 
+-- TuranUniversality/StructuralThree/CausalCommutationGrammar.lean
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.Edge
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.declarationAtoms
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.relationAtoms
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.equalityError
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.equalityError_positive
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.equalityError_atoms_card_le
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.squareRoles
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.squareEdges
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.squareError
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.logicalSquares
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.squares
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.squares_positive
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.squares_count_le
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.squareEdges_card_le
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.squareError_atoms_le
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.squares_atoms_le
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.horizontalError
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.horizontalRoles
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.logicalHorizontal
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.horizontal
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.horizontalError_positive
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.horizontal_positive
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.horizontal_count_le
+#print axioms TuranUniversality.StructuralThree.CausalCommutationGrammar.horizontal_atoms_le
+
+-- TuranUniversality/StructuralThree/CausalCommutationSemantics.lean
+#print axioms TuranUniversality.StructuralThree.CausalCommutationSemantics.EdgesHold
+#print axioms TuranUniversality.StructuralThree.CausalCommutationSemantics.equalityError_atoms_iff
+#print axioms TuranUniversality.StructuralThree.CausalCommutationSemantics.SquareLaw
+#print axioms TuranUniversality.StructuralThree.CausalCommutationSemantics.weakFree_logicalSquares_iff
+#print axioms TuranUniversality.StructuralThree.CausalCommutationSemantics.free_squares_iff
+#print axioms TuranUniversality.StructuralThree.CausalCommutationSemantics.declaredIn_inter
+#print axioms TuranUniversality.StructuralThree.CausalCommutationSemantics.commute_of_free
+#print axioms TuranUniversality.StructuralThree.CausalCommutationSemantics.horizontalError_atoms_iff
+#print axioms TuranUniversality.StructuralThree.CausalCommutationSemantics.HorizontalLaw
+#print axioms TuranUniversality.StructuralThree.CausalCommutationSemantics.weakFree_logicalHorizontal_iff
+#print axioms TuranUniversality.StructuralThree.CausalCommutationSemantics.free_horizontal_iff
+#print axioms TuranUniversality.StructuralThree.CausalCommutationSemantics.horizontal_allowed_of_free
+
+-- TuranUniversality/StructuralThree/CausalEnergyComparison.lean
+#print axioms TuranUniversality.StructuralThree.CausalEnergyComparison.missingTime_sum_le
+#print axioms TuranUniversality.StructuralThree.CausalEnergyComparison.network_energy_le
+
 -- TuranUniversality/StructuralThree/CausalTermination.lean
 #print axioms TuranUniversality.StructuralThree.CausalTermination.ArrowSystem
 #print axioms TuranUniversality.StructuralThree.CausalTermination.ArrowSystem.ofMatchings
@@ -556,6 +653,44 @@ Generated by prepare-v5-physical-grammar-phase-audit.py; preserves the 2229-name
 #print axioms TuranUniversality.StructuralThree.CausalTermination.ArrowSystem.exists_terminal
 #print axioms TuranUniversality.StructuralThree.CausalTermination.ArrowSystem.exists_terminal_path
 #print axioms TuranUniversality.StructuralThree.CausalTermination.ArrowSystem.exists_terminal_of_positive_gain
+
+-- TuranUniversality/StructuralThree/CausalWindowGrammar.lean
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.Window
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.count
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.cell
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.hPort
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.vHPort
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.vBPort
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.assignment
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.assignment_cell
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.assignment_hPort
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.assignment_vHPort
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.assignment_vBPort
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.cellRoles
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.roles
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.hEdges
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.vEdges
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.physicalEdges
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.tableError
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.cellLabels
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.logicalFamily
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.family
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.tableError_positive
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.family_positive
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.family_count_le
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.physicalEdges_card_le
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.tableError_atoms_le
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.family_atoms_le
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.prefixWindow
+#print axioms TuranUniversality.StructuralThree.CausalWindowGrammar.radiusOne
+
+-- TuranUniversality/StructuralThree/CausalWindowSemantics.lean
+#print axioms TuranUniversality.StructuralThree.CausalWindowSemantics.tableError_atoms_iff
+#print axioms TuranUniversality.StructuralThree.CausalWindowSemantics.TableLaw
+#print axioms TuranUniversality.StructuralThree.CausalWindowSemantics.weakFree_logicalFamily_iff
+#print axioms TuranUniversality.StructuralThree.CausalWindowSemantics.free_family_iff
+#print axioms TuranUniversality.StructuralThree.CausalWindowSemantics.kind_mem_of_declared
+#print axioms TuranUniversality.StructuralThree.CausalWindowSemantics.actual_window_legal
 
 -- TuranUniversality/StructuralThree/CleanGuardedCloning.lean
 #print axioms TuranUniversality.StructuralThree.HasPositiveInnerEdge.of_edge_subset
@@ -620,6 +755,18 @@ Generated by prepare-v5-physical-grammar-phase-audit.py; preserves the 2229-name
 #print axioms TuranUniversality.StructuralThree.CodeCandidates.completedModel_dataLink
 #print axioms TuranUniversality.StructuralThree.CodeCandidates.completedModel_dataTriples
 #print axioms TuranUniversality.StructuralThree.CodeCandidates.edges_subset_completedModel
+
+-- TuranUniversality/StructuralThree/CommutingHorizontalRows.lean
+#print axioms TuranUniversality.StructuralThree.CommutingHorizontalRows.Commutes
+#print axioms TuranUniversality.StructuralThree.CommutingHorizontalRows.Preserves
+#print axioms TuranUniversality.StructuralThree.CommutingHorizontalRows.label_constant
+#print axioms TuranUniversality.StructuralThree.CommutingHorizontalRows.length_le_of_return
+#print axioms TuranUniversality.StructuralThree.CommutingHorizontalRows.vertical_at_every_position
+#print axioms TuranUniversality.StructuralThree.CommutingHorizontalRows.length_eq
+#print axioms TuranUniversality.StructuralThree.CommutingHorizontalRows.target_mem_of_source_mem
+#print axioms TuranUniversality.StructuralThree.CommutingHorizontalRows.source_mem_of_target_mem
+#print axioms TuranUniversality.StructuralThree.CommutingHorizontalRows.outgoing_on_nonterminal_row
+#print axioms TuranUniversality.StructuralThree.CommutingHorizontalRows.transport_of_nonterminal
 
 -- TuranUniversality/StructuralThree/CompiledGuardedReduction.lean
 #print axioms TuranUniversality.StructuralThree.CompiledGuardedReduction.dataOnly_of_endpoint_eq
@@ -1168,6 +1315,31 @@ Generated by prepare-v5-physical-grammar-phase-audit.py; preserves the 2229-name
 #print axioms TuranUniversality.StructuralThree.ScalarData.maximizer_positive
 #print axioms TuranUniversality.StructuralThree.ScalarData.exists_positive_blockConstant_maximizer
 
+-- TuranUniversality/StructuralThree/FiniteCausalCylinder.lean
+#print axioms TuranUniversality.StructuralThree.FiniteCausalCylinder.Step
+#print axioms TuranUniversality.StructuralThree.FiniteCausalCylinder.Reachable
+#print axioms TuranUniversality.StructuralThree.FiniteCausalCylinder.NoTimeReturn
+#print axioms TuranUniversality.StructuralThree.FiniteCausalCylinder.horizontal_symm
+#print axioms TuranUniversality.StructuralThree.FiniteCausalCylinder.horizontal_reachable
+#print axioms TuranUniversality.StructuralThree.FiniteCausalCylinder.row_reachable
+#print axioms TuranUniversality.StructuralThree.FiniteCausalCylinder.fin_chain_reachable
+#print axioms TuranUniversality.StructuralThree.FiniteCausalCylinder.Cylinder
+#print axioms TuranUniversality.StructuralThree.FiniteCausalCylinder.of_rows
+#print axioms TuranUniversality.StructuralThree.FiniteCausalCylinder.Cylinder.spine_vertical
+#print axioms TuranUniversality.StructuralThree.FiniteCausalCylinder.Cylinder.spine_reachable
+#print axioms TuranUniversality.StructuralThree.FiniteCausalCylinder.Cylinder.row_label
+#print axioms TuranUniversality.StructuralThree.FiniteCausalCylinder.Cylinder.first_row_label
+#print axioms TuranUniversality.StructuralThree.FiniteCausalCylinder.Cylinder.last_row_label
+#print axioms TuranUniversality.StructuralThree.FiniteCausalCylinder.Cylinder.rows_disjoint_of_lt
+#print axioms TuranUniversality.StructuralThree.FiniteCausalCylinder.Cylinder.rows_disjoint
+#print axioms TuranUniversality.StructuralThree.FiniteCausalCylinder.Cylinder.cell
+#print axioms TuranUniversality.StructuralThree.FiniteCausalCylinder.Cylinder.cell_mem_row
+#print axioms TuranUniversality.StructuralThree.FiniteCausalCylinder.Cylinder.cell_mem
+#print axioms TuranUniversality.StructuralThree.FiniteCausalCylinder.Cylinder.cell_injective
+#print axioms TuranUniversality.StructuralThree.FiniteCausalCylinder.Cylinder.size_le
+#print axioms TuranUniversality.StructuralThree.FiniteCausalCylinder.reachable_in_network
+#print axioms TuranUniversality.StructuralThree.FiniteCausalCylinder.noTimeReturn_of_small_energy
+
 -- TuranUniversality/StructuralThree/FiniteCloneLaw.lean
 #print axioms TuranUniversality.StructuralThree.RandomClone.endpointLaw
 #print axioms TuranUniversality.StructuralThree.RandomClone.endpointLaw_all
@@ -1203,6 +1375,34 @@ Generated by prepare-v5-physical-grammar-phase-audit.py; preserves the 2229-name
 #print axioms TuranUniversality.StructuralThree.FiniteDecoratedReduction.Certificate.mean_linear_statistic
 #print axioms TuranUniversality.StructuralThree.FiniteDecoratedReduction.Certificate.zero_stays_zero
 #print axioms TuranUniversality.StructuralThree.FiniteDecoratedReduction.Certificate.exists_reduced_ge
+
+-- TuranUniversality/StructuralThree/FiniteHorizontalCycles.lean
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.reachableVertices
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.mem_reachableVertices
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.reachableVertices_card_le
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.Outgoing
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.ForwardClosed
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.successor
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.successor_edge
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.successor_injective
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.permutation
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.permutation_edge
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.edge_iff_permutation
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.incoming_reachable
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.Cycle
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.Cycle.length_le
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.Cycle.closes
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.Cycle.vertices
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.Cycle.card_vertices
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.Cycle.start_mem
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.Cycle.outgoing_closed
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.Cycle.incoming_closed
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.Cycle.component_iff
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.cycle
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.exists_cycle
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.exists_positive_period
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.outgoing_of_small_energy
+#print axioms TuranUniversality.StructuralThree.FiniteHorizontalCycles.cycle_of_small_energy
 
 -- TuranUniversality/StructuralThree/FiniteLawAttach.lean
 #print axioms TuranUniversality.StructuralThree.FiniteLaw.attach
@@ -1323,6 +1523,21 @@ Generated by prepare-v5-physical-grammar-phase-audit.py; preserves the 2229-name
 #print axioms TuranUniversality.RGraph.familyHomFree_functionalPullback
 #print axioms TuranUniversality.RGraph.familyFree_homomorphicClosure_functionalPullback
 #print axioms TuranUniversality.RGraph.functionalPullback_fixed_edge_iff
+
+-- TuranUniversality/StructuralThree/GainMatchingDefect.lean
+#print axioms TuranUniversality.Weighted.PartialMatching.gainDefect
+#print axioms TuranUniversality.Weighted.PartialMatching.gainDefect_nonneg
+#print axioms TuranUniversality.Weighted.PartialMatching.gainDefect_one
+#print axioms TuranUniversality.Weighted.PartialMatching.gainDefect_identity
+#print axioms TuranUniversality.Weighted.PartialMatching.gainDefect_two_identity
+#print axioms TuranUniversality.Weighted.PartialMatching.sum_liftWeight_sq_eq
+#print axioms TuranUniversality.Weighted.PartialMatching.gainDefect_targetwise
+#print axioms TuranUniversality.Weighted.PartialMatching.gainDefect_pairs_le
+#print axioms TuranUniversality.StructuralThree.GainMatchingDefect.doublingNetwork
+#print axioms TuranUniversality.StructuralThree.GainMatchingDefect.doublingNetwork_energy
+#print axioms TuranUniversality.StructuralThree.GainMatchingDefect.doublingNetwork_energy_le
+#print axioms TuranUniversality.StructuralThree.GainMatchingDefect.doublingNetwork_step
+#print axioms TuranUniversality.StructuralThree.GainMatchingDefect.missing_source_grounded
 
 -- TuranUniversality/StructuralThree/GeneralAmbiguityDeficit.lean
 #print axioms TuranUniversality.StructuralThree.ScalarData.controlled_cubic_lt_one_of_high_score
@@ -1780,6 +1995,18 @@ Generated by prepare-v5-physical-grammar-phase-audit.py; preserves the 2229-name
 #print axioms TuranUniversality.Weighted.PartialMatching.restrict
 #print axioms TuranUniversality.Weighted.PartialMatching.mem_restrict
 #print axioms TuranUniversality.Weighted.PartialMatching.restrict_defect_le
+
+-- TuranUniversality/StructuralThree/MatchingCoreLinks.lean
+#print axioms TuranUniversality.StructuralThree.MatchingCoreLinks.core
+#print axioms TuranUniversality.StructuralThree.MatchingCoreLinks.core_subset
+#print axioms TuranUniversality.StructuralThree.MatchingCoreLinks.core_weight
+#print axioms TuranUniversality.StructuralThree.MatchingCoreLinks.pair_mem_core
+
+-- TuranUniversality/StructuralThree/MatchingPortBounds.lean
+#print axioms TuranUniversality.StructuralThree.MatchingPortBounds.present_error_le_defect
+#print axioms TuranUniversality.StructuralThree.MatchingPortBounds.missing_left_sq_le_defect
+#print axioms TuranUniversality.StructuralThree.MatchingPortBounds.partner_of_small_defect
+#print axioms TuranUniversality.StructuralThree.MatchingPortBounds.quadratic_of_cubic_budget
 
 -- TuranUniversality/StructuralThree/ModuleDomains.lean
 #print axioms TuranUniversality.StructuralThree.verticesOfTypes
@@ -3196,6 +3423,58 @@ Generated by prepare-v5-physical-grammar-phase-audit.py; preserves the 2229-name
 #print axioms TuranUniversality.StructuralThree.sum_sq_pos_of_ne_zero
 #print axioms TuranUniversality.StructuralThree.ScalarData.jointPhi_line_second_derivative_neg
 
+-- TuranUniversality/StructuralThree/StructuralActualScore.lean
+#print axioms TuranUniversality.StructuralThree.StructuralActualScore.blockMass
+#print axioms TuranUniversality.StructuralThree.StructuralActualScore.sum_blockMass
+#print axioms TuranUniversality.StructuralThree.StructuralActualScore.rawMacro
+#print axioms TuranUniversality.StructuralThree.StructuralActualScore.macro_eq_phi
+#print axioms TuranUniversality.StructuralThree.StructuralActualScore.oneRoot_weight_le
+#print axioms TuranUniversality.StructuralThree.StructuralActualScore.edgePolynomial_le
+#print axioms TuranUniversality.StructuralThree.StructuralActualScore.budget_of_positive_score
+
+-- TuranUniversality/StructuralThree/StructuralBudgetCompletion.lean
+#print axioms TuranUniversality.StructuralThree.StructuralBudgetCompletion.moduleDefect_le_total
+#print axioms TuranUniversality.StructuralThree.StructuralBudgetCompletion.totalDefect_lt_quadratic
+#print axioms TuranUniversality.StructuralThree.StructuralBudgetCompletion.reachable_of_budget
+#print axioms TuranUniversality.StructuralThree.StructuralBudgetCompletion.cycle_of_budget
+#print axioms TuranUniversality.StructuralThree.StructuralBudgetCompletion.horizontal_port_of_budget
+#print axioms TuranUniversality.StructuralThree.StructuralBudgetCompletion.output_port_of_budget
+
+-- TuranUniversality/StructuralThree/StructuralCausalCylinder.lean
+#print axioms TuranUniversality.StructuralThree.StructuralCausalCylinder.masterFlag
+#print axioms TuranUniversality.StructuralThree.StructuralCausalCylinder.masterFlag_declared
+#print axioms TuranUniversality.StructuralThree.StructuralCausalCylinder.declared_of_master_mem
+#print axioms TuranUniversality.StructuralThree.StructuralCausalCylinder.master_mem_of_declared
+#print axioms TuranUniversality.StructuralThree.StructuralCausalCylinder.nonterminal_mem_of_flag
+#print axioms TuranUniversality.StructuralThree.StructuralCausalCylinder.actual_commutes
+#print axioms TuranUniversality.StructuralThree.StructuralCausalCylinder.actual_flag_preservation
+#print axioms TuranUniversality.StructuralThree.StructuralCausalCylinder.vertical_source_flag
+#print axioms TuranUniversality.StructuralThree.StructuralCausalCylinder.vertical_target_master
+#print axioms TuranUniversality.StructuralThree.StructuralCausalCylinder.vertical_edge_id
+#print axioms TuranUniversality.StructuralThree.StructuralCausalCylinder.noTimeReturn_of_budget
+#print axioms TuranUniversality.StructuralThree.StructuralCausalCylinder.Certificate
+#print axioms TuranUniversality.StructuralThree.StructuralCausalCylinder.cylinder_of_path
+#print axioms TuranUniversality.StructuralThree.StructuralCausalCylinder.phase_and_cylinder_of_budget
+
+-- TuranUniversality/StructuralThree/StructuralCausalRules.lean
+#print axioms TuranUniversality.StructuralThree.StructuralCausalRules.allowedHorizontal
+#print axioms TuranUniversality.StructuralThree.StructuralCausalRules.mem_allowedHorizontal
+#print axioms TuranUniversality.StructuralThree.StructuralCausalRules.family
+#print axioms TuranUniversality.StructuralThree.StructuralCausalRules.positive
+#print axioms TuranUniversality.StructuralThree.StructuralCausalRules.count_le
+#print axioms TuranUniversality.StructuralThree.StructuralCausalRules.atoms_le
+#print axioms TuranUniversality.StructuralThree.StructuralCausalRules.rootedFamily
+#print axioms TuranUniversality.StructuralThree.StructuralCausalRules.ordinaryFamily
+#print axioms TuranUniversality.StructuralThree.StructuralCausalRules.rooted_order_le
+#print axioms TuranUniversality.StructuralThree.StructuralCausalRules.ordinary_order_le
+#print axioms TuranUniversality.StructuralThree.StructuralCausalRules.density_eq
+#print axioms TuranUniversality.StructuralThree.StructuralCausalRules.free_iff
+#print axioms TuranUniversality.StructuralThree.StructuralCausalRules.model_iff
+#print axioms TuranUniversality.StructuralThree.StructuralCausalRules.rules_of_free
+#print axioms TuranUniversality.StructuralThree.StructuralCausalRules.local_avoidance
+#print axioms TuranUniversality.StructuralThree.StructuralCausalRules.commute
+#print axioms TuranUniversality.StructuralThree.StructuralCausalRules.horizontal_flags
+
 -- TuranUniversality/StructuralThree/StructuralCausalTermination.lean
 #print axioms TuranUniversality.StructuralThree.StructuralCausalTermination.timeExempt
 #print axioms TuranUniversality.StructuralThree.StructuralCausalTermination.timeExempt_declared
@@ -3207,6 +3486,28 @@ Generated by prepare-v5-physical-grammar-phase-audit.py; preserves the 2229-name
 #print axioms TuranUniversality.StructuralThree.StructuralCausalTermination.terminal_path_of_reachable
 #print axioms TuranUniversality.StructuralThree.StructuralCausalTermination.phase_and_terminal_of_small_defect
 
+-- TuranUniversality/StructuralThree/StructuralEffectiveCompletion.lean
+#print axioms TuranUniversality.StructuralThree.StructuralEffectiveCompletion.horizontal_step
+#print axioms TuranUniversality.StructuralThree.StructuralEffectiveCompletion.horizontal_step_reverse
+#print axioms TuranUniversality.StructuralThree.StructuralEffectiveCompletion.vertical_step
+#print axioms TuranUniversality.StructuralThree.StructuralEffectiveCompletion.attachment_step
+#print axioms TuranUniversality.StructuralThree.StructuralEffectiveCompletion.attachment_step_reverse
+#print axioms TuranUniversality.StructuralThree.StructuralEffectiveCompletion.horizontal_missing_source_grounded
+#print axioms TuranUniversality.StructuralThree.StructuralEffectiveCompletion.horizontal_missing_target_grounded
+#print axioms TuranUniversality.StructuralThree.StructuralEffectiveCompletion.vertical_missing_source_grounded
+#print axioms TuranUniversality.StructuralThree.StructuralEffectiveCompletion.vertical_missing_target_grounded
+#print axioms TuranUniversality.StructuralThree.StructuralEffectiveCompletion.attachment_missing_source_grounded
+#print axioms TuranUniversality.StructuralThree.StructuralEffectiveCompletion.attachment_missing_target_grounded
+#print axioms TuranUniversality.StructuralThree.StructuralEffectiveCompletion.IncidenceComplete
+#print axioms TuranUniversality.StructuralThree.StructuralEffectiveCompletion.reachable_completion
+#print axioms TuranUniversality.StructuralThree.StructuralEffectiveCompletion.horizontal_cycle_of_small_energy
+#print axioms TuranUniversality.StructuralThree.StructuralEffectiveCompletion.cycle_edge_certificate
+#print axioms TuranUniversality.StructuralThree.StructuralEffectiveCompletion.cycle_vertex_mem_support
+#print axioms TuranUniversality.StructuralThree.StructuralEffectiveCompletion.cycle_length_le_support
+#print axioms TuranUniversality.StructuralThree.StructuralEffectiveCompletion.reachable_vertical_successor
+#print axioms TuranUniversality.StructuralThree.StructuralEffectiveCompletion.reachable_payload_seed
+#print axioms TuranUniversality.StructuralThree.StructuralEffectiveCompletion.of_small_energy
+
 -- TuranUniversality/StructuralThree/StructuralHorizontalEnergy.lean
 #print axioms TuranUniversality.StructuralThree.StructuralHorizontalEnergy.capacityMatching
 #print axioms TuranUniversality.StructuralThree.StructuralHorizontalEnergy.jcMatching
@@ -3217,6 +3518,36 @@ Generated by prepare-v5-physical-grammar-phase-audit.py; preserves the 2229-name
 #print axioms TuranUniversality.StructuralThree.StructuralHorizontalEnergy.mem_typedHorizontal
 #print axioms TuranUniversality.StructuralThree.StructuralHorizontalEnergy.horizontal_pairs_eq
 #print axioms TuranUniversality.StructuralThree.StructuralHorizontalEnergy.horizontal_defect_le
+
+-- TuranUniversality/StructuralThree/StructuralInputCylinder.lean
+#print axioms TuranUniversality.StructuralThree.StructuralInputCylinder.rowState
+#print axioms TuranUniversality.StructuralThree.StructuralInputCylinder.rowState_periodic
+#print axioms TuranUniversality.StructuralThree.StructuralInputCylinder.rowState_declared
+#print axioms TuranUniversality.StructuralThree.StructuralInputCylinder.initial_rowState
+#print axioms TuranUniversality.StructuralThree.StructuralInputCylinder.terminal_rowState
+#print axioms TuranUniversality.StructuralThree.StructuralInputCylinder.initial_prefix_valid
+#print axioms TuranUniversality.StructuralThree.StructuralInputCylinder.initial_input_read
+#print axioms TuranUniversality.StructuralThree.StructuralInputCylinder.width_gt_inputWord
+#print axioms TuranUniversality.StructuralThree.StructuralInputCylinder.transition_trace
+
+-- TuranUniversality/StructuralThree/StructuralLegalCylinder.lean
+#print axioms TuranUniversality.StructuralThree.StructuralLegalCylinder.Cell
+#print axioms TuranUniversality.StructuralThree.StructuralLegalCylinder.state
+#print axioms TuranUniversality.StructuralThree.StructuralLegalCylinder.state_declared
+#print axioms TuranUniversality.StructuralThree.StructuralLegalCylinder.HorizontalCoordinates
+#print axioms TuranUniversality.StructuralThree.StructuralLegalCylinder.VerticalCoordinates
+#print axioms TuranUniversality.StructuralThree.StructuralLegalCylinder.row_vertex_mod
+#print axioms TuranUniversality.StructuralThree.StructuralLegalCylinder.horizontal_coordinates_arrow
+#print axioms TuranUniversality.StructuralThree.StructuralLegalCylinder.vertical_coordinates_arrow
+#print axioms TuranUniversality.StructuralThree.StructuralLegalCylinder.Realizes
+#print axioms TuranUniversality.StructuralThree.StructuralLegalCylinder.WindowLegal
+#print axioms TuranUniversality.StructuralThree.StructuralLegalCylinder.window_legal_of_free
+#print axioms TuranUniversality.StructuralThree.StructuralLegalCylinder.coordinate
+#print axioms TuranUniversality.StructuralThree.StructuralLegalCylinder.coordinate_horizontal
+#print axioms TuranUniversality.StructuralThree.StructuralLegalCylinder.coordinate_vertical
+#print axioms TuranUniversality.StructuralThree.StructuralLegalCylinder.prefix_legal
+#print axioms TuranUniversality.StructuralThree.StructuralLegalCylinder.radiusOne_legal
+#print axioms TuranUniversality.StructuralThree.StructuralLegalCylinder.phase_and_legal_cylinder_of_budget
 
 -- TuranUniversality/StructuralThree/StructuralLocalCompiler.lean
 #print axioms TuranUniversality.StructuralThree.StructuralLocalCompiler.rootedFamily
@@ -3253,6 +3584,41 @@ Generated by prepare-v5-physical-grammar-phase-audit.py; preserves the 2229-name
 #print axioms TuranUniversality.StructuralThree.StructuralLocalGrammar.free_laws_iff
 #print axioms TuranUniversality.StructuralThree.StructuralLocalGrammar.allowed_of_free
 
+-- TuranUniversality/StructuralThree/StructuralMachineWindows.lean
+#print axioms TuranUniversality.StructuralThree.StructuralMachineWindows.liftedTable
+#print axioms TuranUniversality.StructuralThree.StructuralMachineWindows.mem_liftedTable
+#print axioms TuranUniversality.StructuralThree.StructuralMachineWindows.stateRule
+#print axioms TuranUniversality.StructuralThree.StructuralMachineWindows.transitionRule
+#print axioms TuranUniversality.StructuralThree.StructuralMachineWindows.InputSymbol
+#print axioms TuranUniversality.StructuralThree.StructuralMachineWindows.inputWord
+#print axioms TuranUniversality.StructuralThree.StructuralMachineWindows.inputWord_length
+#print axioms TuranUniversality.StructuralThree.StructuralMachineWindows.inputWord_no_rightWall
+#print axioms TuranUniversality.StructuralThree.StructuralMachineWindows.inputWord_no_leftWall
+#print axioms TuranUniversality.StructuralThree.StructuralMachineWindows.wordPrefixAllowed
+#print axioms TuranUniversality.StructuralThree.StructuralMachineWindows.prefixAllowed
+#print axioms TuranUniversality.StructuralThree.StructuralMachineWindows.mem_wordPrefixAllowed
+#print axioms TuranUniversality.StructuralThree.StructuralMachineWindows.mem_prefixAllowed
+#print axioms TuranUniversality.StructuralThree.StructuralMachineWindows.wordPrefixRule
+#print axioms TuranUniversality.StructuralThree.StructuralMachineWindows.prefixRule
+#print axioms TuranUniversality.StructuralThree.StructuralMachineWindows.prefixRestrictions
+#print axioms TuranUniversality.StructuralThree.StructuralMachineWindows.truncated_prefixRule_mem
+#print axioms TuranUniversality.StructuralThree.StructuralMachineWindows.full_prefixRule_mem
+#print axioms TuranUniversality.StructuralThree.StructuralMachineWindows.state_window_legal
+#print axioms TuranUniversality.StructuralThree.StructuralMachineWindows.initial_word_prefix_read
+#print axioms TuranUniversality.StructuralThree.StructuralMachineWindows.initial_prefix_read
+#print axioms TuranUniversality.StructuralThree.StructuralMachineWindows.prefix_no_early_rightWall
+
+-- TuranUniversality/StructuralThree/StructuralModuleCores.lean
+#print axioms TuranUniversality.StructuralThree.StructuralModuleCores.vertices_union
+#print axioms TuranUniversality.StructuralThree.StructuralModuleCores.left
+#print axioms TuranUniversality.StructuralThree.StructuralModuleCores.right
+#print axioms TuranUniversality.StructuralThree.StructuralModuleCores.core
+#print axioms TuranUniversality.StructuralThree.StructuralModuleCores.sides_disjoint
+#print axioms TuranUniversality.StructuralThree.StructuralModuleCores.time_right
+#print axioms TuranUniversality.StructuralThree.StructuralModuleCores.core_subset
+#print axioms TuranUniversality.StructuralThree.StructuralModuleCores.core_weight
+#print axioms TuranUniversality.StructuralThree.StructuralModuleCores.actual_pair_mem_core
+
 -- TuranUniversality/StructuralThree/StructuralPhaseCompletion.lean
 #print axioms TuranUniversality.StructuralThree.StructuralPhaseCompletion.Witness
 #print axioms TuranUniversality.StructuralThree.StructuralPhaseCompletion.witness_of_completion
@@ -3285,6 +3651,17 @@ Generated by prepare-v5-physical-grammar-phase-audit.py; preserves the 2229-name
 #print axioms TuranUniversality.StructuralThree.StructuralPhaseRules.path_atoms_iff
 #print axioms TuranUniversality.StructuralThree.StructuralPhaseRules.free_opposition_iff
 #print axioms TuranUniversality.StructuralThree.StructuralPhaseRules.opposite_of_free
+
+-- TuranUniversality/StructuralThree/StructuralPhysicalDefect.lean
+#print axioms TuranUniversality.StructuralThree.StructuralPhysicalDefect.moduleDefect
+#print axioms TuranUniversality.StructuralThree.StructuralPhysicalDefect.totalDefect
+#print axioms TuranUniversality.StructuralThree.StructuralPhysicalDefect.moduleDefect_nonneg
+#print axioms TuranUniversality.StructuralThree.StructuralPhysicalDefect.sum_moduleDefect
+#print axioms TuranUniversality.StructuralThree.StructuralPhysicalDefect.totalDefect_nonneg
+#print axioms TuranUniversality.StructuralThree.StructuralPhysicalDefect.phaseDefect_le_total
+#print axioms TuranUniversality.StructuralThree.StructuralPhysicalDefect.weightedPenalty
+#print axioms TuranUniversality.StructuralThree.StructuralPhysicalDefect.weightedPenalty_ge
+#print axioms TuranUniversality.StructuralThree.StructuralPhysicalDefect.budget_of_score_bound
 
 -- TuranUniversality/StructuralThree/StructuralPhysicalTypes.lean
 #print axioms TuranUniversality.StructuralThree.StructuralPhysicalTypes.Nonterminal
@@ -3330,6 +3707,97 @@ Generated by prepare-v5-physical-grammar-phase-audit.py; preserves the 2229-name
 #print axioms TuranUniversality.StructuralThree.StructuralPhysicalTypes.phase_modules_equal
 #print axioms TuranUniversality.StructuralThree.StructuralPhysicalTypes.terminal_no_output
 #print axioms TuranUniversality.StructuralThree.StructuralPhysicalTypes.initial_no_time_center
+
+-- TuranUniversality/StructuralThree/StructuralPositiveGain.lean
+#print axioms TuranUniversality.StructuralThree.StructuralPositiveGain.paper_gate_coefficient
+#print axioms TuranUniversality.StructuralThree.StructuralPositiveGain.phase_small_of_budget
+#print axioms TuranUniversality.StructuralThree.StructuralPositiveGain.fullNetwork_small_of_budget
+#print axioms TuranUniversality.StructuralThree.StructuralPositiveGain.payload_pos_of_budget
+#print axioms TuranUniversality.StructuralThree.StructuralPositiveGain.causalNetwork_small_of_budget
+#print axioms TuranUniversality.StructuralThree.StructuralPositiveGain.SeedTerminalCertificate
+#print axioms TuranUniversality.StructuralThree.StructuralPositiveGain.phase_and_terminal_of_budget
+#print axioms TuranUniversality.StructuralThree.StructuralPositiveGain.phase_and_terminal_of_score_bound
+#print axioms TuranUniversality.StructuralThree.StructuralPositiveGain.phase_and_terminal_of_paper_budget
+
+-- TuranUniversality/StructuralThree/StructuralScoreCylinder.lean
+#print axioms TuranUniversality.StructuralThree.StructuralScoreCylinder.phase_and_legal_cylinder_of_positive_score
+#print axioms TuranUniversality.StructuralThree.StructuralScoreCylinder.phase_and_legal_cylinder_of_reduced_positive_score
+
+-- TuranUniversality/StructuralThree/StructuralTimeEnergy.lean
+#print axioms TuranUniversality.StructuralThree.StructuralTimeEnergy.timeDefect_eq
+#print axioms TuranUniversality.StructuralThree.StructuralTimeEnergy.vertical_defect_le_six
+#print axioms TuranUniversality.StructuralThree.StructuralTimeEnergy.formalDefect
+#print axioms TuranUniversality.StructuralThree.StructuralTimeEnergy.formalDefect_le_eight
+#print axioms TuranUniversality.StructuralThree.StructuralTimeEnergy.fullNetwork
+#print axioms TuranUniversality.StructuralThree.StructuralTimeEnergy.fullNetwork_energy_le_formal
+#print axioms TuranUniversality.StructuralThree.StructuralTimeEnergy.fullNetwork_energy_le_eight
+#print axioms TuranUniversality.StructuralThree.StructuralTimeEnergy.causalNetwork_energy_le_formal
+#print axioms TuranUniversality.StructuralThree.StructuralTimeEnergy.causalNetwork_energy_le_eight
+
+-- TuranUniversality/StructuralThree/StructuralTimeExtraction.lean
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.kcMatching
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.timeHMatching
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.timeBMatching
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.mem_kcMatching
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.mem_timeHMatching
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.mem_timeBMatching
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.declaredIn_iff_of_candidate
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.jc_domain_compat
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.jcNonterminal
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.mem_jcNonterminal
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.mem_jcNonterminal_iff_target
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.jcNonterminal_defect_le
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.horizontalRoute
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.outputRoute
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.mem_horizontalRoute
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.mem_outputRoute
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.route_same_target
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.route_same_source
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.route_union_right_unique
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.route_union_left_unique
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.routeUnionMatching
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.routeUnionMatching_pairs
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.typedVertical
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.typedVertical_pairs
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.mem_typedVertical
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.vertical_pairs_eq
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.time_centers_leaves_disjoint
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.time_leaves_disjoint
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.timeSystem
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.actual_star_recorded
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.mem_actual_star_recorded
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.actual_star_leaf_card_le_two
+#print axioms TuranUniversality.StructuralThree.StructuralTimeExtraction.actual_star_defect
+
+-- TuranUniversality/StructuralThree/StructuralTimeLinks.lean
+#print axioms TuranUniversality.StructuralThree.StructuralTimeLinks.same_star_leaf_no_time
+#print axioms TuranUniversality.StructuralThree.StructuralTimeLinks.sibling_no_time
+#print axioms TuranUniversality.StructuralThree.StructuralTimeLinks.center_leaf_recorded
+#print axioms TuranUniversality.StructuralThree.StructuralTimeLinks.timePairs
+#print axioms TuranUniversality.StructuralThree.StructuralTimeLinks.mem_timePairs
+#print axioms TuranUniversality.StructuralThree.StructuralTimeLinks.actual_time_pairs_subset
+#print axioms TuranUniversality.StructuralThree.StructuralTimeLinks.actual_time_pairs_weight_le
+#print axioms TuranUniversality.StructuralThree.StructuralTimeLinks.actual_time_pairs_weight_le_explicit
+#print axioms TuranUniversality.StructuralThree.StructuralTimeLinks.rootPairs
+#print axioms TuranUniversality.StructuralThree.StructuralTimeLinks.rootPairs_subset_timePairs
+#print axioms TuranUniversality.StructuralThree.StructuralTimeLinks.rootPairs_weight_le
+#print axioms TuranUniversality.StructuralThree.StructuralTimeLinks.weighted_rootPairs_le
+
+-- TuranUniversality/StructuralThree/StructuralWindowCompiler.lean
+#print axioms TuranUniversality.StructuralThree.StructuralWindowCompiler.Rule
+#print axioms TuranUniversality.StructuralThree.StructuralWindowCompiler.tableFamily
+#print axioms TuranUniversality.StructuralThree.StructuralWindowCompiler.family
+#print axioms TuranUniversality.StructuralThree.StructuralWindowCompiler.tableFamily_positive
+#print axioms TuranUniversality.StructuralThree.StructuralWindowCompiler.positive
+#print axioms TuranUniversality.StructuralThree.StructuralWindowCompiler.table_subset
+#print axioms TuranUniversality.StructuralThree.StructuralWindowCompiler.rootedFamily
+#print axioms TuranUniversality.StructuralThree.StructuralWindowCompiler.ordinaryFamily
+#print axioms TuranUniversality.StructuralThree.StructuralWindowCompiler.density_eq
+#print axioms TuranUniversality.StructuralThree.StructuralWindowCompiler.model_iff
+#print axioms TuranUniversality.StructuralThree.StructuralWindowCompiler.rules_of_free
+#print axioms TuranUniversality.StructuralThree.StructuralWindowCompiler.causal_avoidance
+#print axioms TuranUniversality.StructuralThree.StructuralWindowCompiler.window_free
+#print axioms TuranUniversality.StructuralThree.StructuralWindowCompiler.window_law
 
 -- TuranUniversality/StructuralThree/SubgraphDeletionPath.lean
 #print axioms TuranUniversality.StructuralThree.PhysicalDeletionPolynomial.ambiguousTag
@@ -3384,6 +3852,53 @@ Generated by prepare-v5-physical-grammar-phase-audit.py; preserves the 2229-name
 #print axioms TuranUniversality.StructuralThree.StarForest.defect_identity
 #print axioms TuranUniversality.StructuralThree.StarForest.pairs_weight
 
+-- TuranUniversality/StructuralThree/TwoLeafTimeLinks.lean
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.siblings
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.mem_siblings
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.leaf_withinPairs
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.recordedPairs_eq
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.pairs_eq
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.relationPairs
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.mem_relationPairs
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.relationPairs_subset
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.completed_pairs_weight
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.relationPairs_weight_le
+
+-- TuranUniversality/StructuralThree/TwoLeafTimeStars.lean
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.fiber
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.mem_fiber
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.fiber_subset
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.fiber_subset_matched
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.fiber_card_le_one
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.fiber_index_unique
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.fiber_eq_singleton
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.fiber_mass
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.Components
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.centerBlock
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.leafBlock
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.centerBlock_index_unique
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.centerBlock_subset
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.centerBlock_cover
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.fibers_disjoint
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.leafBlock_subset
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.leafBlock_index_unique
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.leafBlock_cover
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.centerPartition
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.leafPartition
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.toStarForest
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.leaf_card_le_two
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.toStarForest_recorded
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.center_mass
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.leaf_mass
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.isolatedH_center_mass
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.isolatedH_leaf_mass
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.isolatedB_center_mass
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.isolatedB_leaf_mass
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.defect
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.toStarForest_defect
+#print axioms TuranUniversality.StructuralThree.TwoLeafTime.System.defect_nonneg
+
 -- TuranUniversality/StructuralThree/TypedData.lean
 #print axioms TuranUniversality.StructuralThree.typePartition
 #print axioms TuranUniversality.StructuralThree.mem_typePartition
@@ -3407,3 +3922,29 @@ Generated by prepare-v5-physical-grammar-phase-audit.py; preserves the 2229-name
 #print axioms TuranUniversality.StructuralThree.TypedModel.edgePolynomial
 #print axioms TuranUniversality.StructuralThree.TypedModel.edges_subset
 #print axioms TuranUniversality.StructuralThree.TypedModel.edgePolynomial_le
+
+-- TuranUniversality/StructuralThree/VerticalEffectiveEnergy.lean
+#print axioms TuranUniversality.Weighted.PartialMatching.reverse_leftMatched
+#print axioms TuranUniversality.Weighted.PartialMatching.liftWeight_sub
+#print axioms TuranUniversality.Weighted.PartialMatching.compose_liftWeight
+#print axioms TuranUniversality.Weighted.PartialMatching.sourceGround
+#print axioms TuranUniversality.Weighted.PartialMatching.sourceGround_nonneg
+#print axioms TuranUniversality.Weighted.PartialMatching.lift_square_balance
+#print axioms TuranUniversality.Weighted.PartialMatching.defect_eq_lift_sourceGround
+#print axioms TuranUniversality.StructuralThree.VerticalEffectiveEnergy.routeCost
+#print axioms TuranUniversality.StructuralThree.VerticalEffectiveEnergy.routeCost_eq
+#print axioms TuranUniversality.StructuralThree.VerticalEffectiveEnergy.route_sourceGround
+#print axioms TuranUniversality.StructuralThree.VerticalEffectiveEnergy.route_cost_grounding
+#print axioms TuranUniversality.StructuralThree.VerticalEffectiveEnergy.interMatching
+#print axioms TuranUniversality.StructuralThree.VerticalEffectiveEnergy.inter_leftMatched
+#print axioms TuranUniversality.StructuralThree.VerticalEffectiveEnergy.inter_sourceGround_le
+#print axioms TuranUniversality.StructuralThree.VerticalEffectiveEnergy.union_inter_liftWeight
+#print axioms TuranUniversality.StructuralThree.VerticalEffectiveEnergy.submatching_lift_difference_le
+#print axioms TuranUniversality.StructuralThree.VerticalEffectiveEnergy.inter_gainDefect_le
+#print axioms TuranUniversality.StructuralThree.VerticalEffectiveEnergy.completeMatching
+#print axioms TuranUniversality.StructuralThree.VerticalEffectiveEnergy.completeMatching_pairs
+#print axioms TuranUniversality.StructuralThree.VerticalEffectiveEnergy.timeDefect
+#print axioms TuranUniversality.StructuralThree.VerticalEffectiveEnergy.timeDefect_nonneg
+#print axioms TuranUniversality.StructuralThree.VerticalEffectiveEnergy.three_errors_bound
+#print axioms TuranUniversality.StructuralThree.VerticalEffectiveEnergy.route_residuals_le
+#print axioms TuranUniversality.StructuralThree.VerticalEffectiveEnergy.complete_gainDefect_le_six

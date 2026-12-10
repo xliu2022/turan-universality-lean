@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "group": "target",
+  "base_commit": "1cb677a87cb4806f36169f5bf32f9e971f281f2d",
+  "source": "TuranUniversality/RegistryStructuralV5Statement.lean",
+  "modules": 1,
+  "declarations": 9,
+  "theorems": 3,
+  "kind_counts": {
+    "def": 6,
+    "theorem": 3
+  },
+  "entries": [
+    {
+      "name": "TuranUniversality.Registry.StructuralV5.ExactTwoPhases",
+      "kind": "def",
+      "file": "TuranUniversality/RegistryStructuralV5Statement.lean",
+      "line": 33,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Registry.StructuralV5.exactTwoPhases_separator",
+      "kind": "theorem",
+      "file": "TuranUniversality/RegistryStructuralV5Statement.lean",
+      "line": 45,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Registry.StructuralV5.exactTwoPhases_not_singleton",
+      "kind": "theorem",
+      "file": "TuranUniversality/RegistryStructuralV5Statement.lean",
+      "line": 72,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Registry.StructuralV5.InnerDichotomy",
+      "kind": "def",
+      "file": "TuranUniversality/RegistryStructuralV5Statement.lean",
+      "line": 89,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Registry.StructuralV5.FamilyRankSpecification",
+      "kind": "def",
+      "file": "TuranUniversality/RegistryStructuralV5Statement.lean",
+      "line": 100,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Registry.StructuralV5.RankSpecification",
+      "kind": "def",
+      "file": "TuranUniversality/RegistryStructuralV5Statement.lean",
+      "line": 121,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Registry.StructuralV5.StatementFor",
+      "kind": "def",
+      "file": "TuranUniversality/RegistryStructuralV5Statement.lean",
+      "line": 129,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Registry.StructuralV5.statementFor_rank_three",
+      "kind": "theorem",
+      "file": "TuranUniversality/RegistryStructuralV5Statement.lean",
+      "line": 137,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Registry.structuralV5Statement",
+      "kind": "def",
+      "file": "TuranUniversality/RegistryStructuralV5Statement.lean",
+      "line": 148,
+      "column": 1
+    }
+  ],
+  "module_entries": [
+    {
+      "module": "TuranUniversality.RegistryStructuralV5Statement",
+      "file": "TuranUniversality/RegistryStructuralV5Statement.lean",
+      "sha256": "2167bcbc9e8ec1fbbb6ceb022d680e322437022c52c74ed8527299259abc40dc",
+      "declarations": 9,
+      "private_declarations": 0
+    }
+  ],
+  "skipped_private": [],
+  "names_sha256": "f3a5b2d3f0854637e515fa0177aa831013ba33e4aea04a9fdff1a98713a7c237",
+  "baseline": {
+    "commit": "1cb677a87cb4806f36169f5bf32f9e971f281f2d",
+    "modules": 0,
+    "count": 0,
+    "names": [],
+    "names_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  "baseline_covered": 0,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "explicitly named public declarations; target specification is not a proof",
+  "generator_sha256": "4ea8cff2d8442bb28158d427ea20f11a36aef3afa98058f24fbd4cf046c6745a",
+  "parser_file": "docs/verification/v5-time-energy-phase-2026-12-10/prepare-v5-time-energy-phase-audit.py",
+  "parser_sha256": "33bd09f97c9916bbf3e8a726cc81ee7604239fba63d790efec227b2dbc8546d1",
+  "preservation_sha256": "15135191526f3eedc5829674495ceffcb75680280d85930cbda30036c21f55a2",
+  "driver": {
+    "file": "V5TargetAxioms.lean",
+    "sha256": "f0f97efdd9e1a94a146277e54bd0d62a8d7011983b6e9875f08134a0a37c80ca"
+  }
+}

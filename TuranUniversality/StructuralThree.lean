@@ -130,37 +130,53 @@ public import TuranUniversality.StructuralThree.StructuralPhaseCompletion
 public import TuranUniversality.StructuralThree.StructuralCausalTermination
 public import TuranUniversality.StructuralThree.StructuralHorizontalEnergy
 
-/-! Finite codes, actual declared/ambiguous graph scores, root averaging,
-fine localization, macro uniqueness, algebraicity, rational approximation,
-ambiguity deletion, and physical equality structure in the V5 three-uniform
-base. Finite endpoint selection and uncovered-pair merging retain the inner
-decoration and preserve outer-score and coordinate expectations.
+public import TuranUniversality.StructuralThree.ActualDeclaredScore
+public import TuranUniversality.StructuralThree.ActualModuleLinkBounds
+public import TuranUniversality.StructuralThree.CausalCommutationGrammar
+public import TuranUniversality.StructuralThree.CausalCommutationSemantics
+public import TuranUniversality.StructuralThree.CausalEnergyComparison
+public import TuranUniversality.StructuralThree.CausalWindowGrammar
+public import TuranUniversality.StructuralThree.CausalWindowSemantics
+public import TuranUniversality.StructuralThree.CommutingHorizontalRows
+public import TuranUniversality.StructuralThree.FiniteCausalCylinder
+public import TuranUniversality.StructuralThree.FiniteHorizontalCycles
+public import TuranUniversality.StructuralThree.GainMatchingDefect
+public import TuranUniversality.StructuralThree.MatchingCoreLinks
+public import TuranUniversality.StructuralThree.MatchingPortBounds
+public import TuranUniversality.StructuralThree.StructuralActualScore
+public import TuranUniversality.StructuralThree.StructuralBudgetCompletion
+public import TuranUniversality.StructuralThree.StructuralCausalCylinder
+public import TuranUniversality.StructuralThree.StructuralCausalRules
+public import TuranUniversality.StructuralThree.StructuralEffectiveCompletion
+public import TuranUniversality.StructuralThree.StructuralLegalCylinder
+public import TuranUniversality.StructuralThree.StructuralMachineWindows
+public import TuranUniversality.StructuralThree.StructuralModuleCores
+public import TuranUniversality.StructuralThree.StructuralPhysicalDefect
+public import TuranUniversality.StructuralThree.StructuralPositiveGain
+public import TuranUniversality.StructuralThree.StructuralScoreCylinder
+public import TuranUniversality.StructuralThree.StructuralTimeEnergy
+public import TuranUniversality.StructuralThree.StructuralTimeExtraction
+public import TuranUniversality.StructuralThree.StructuralTimeLinks
+public import TuranUniversality.StructuralThree.StructuralWindowCompiler
+public import TuranUniversality.StructuralThree.TwoLeafTimeLinks
+public import TuranUniversality.StructuralThree.TwoLeafTimeStars
+public import TuranUniversality.StructuralThree.VerticalEffectiveEnergy
+public import TuranUniversality.StructuralThree.StructuralInputCylinder
 
-The guarded continuation connects actual row-clone graphs to the pooled
-weights, proves positive outer/marked-endpoint pattern closure and cleaning,
-and identifies the exact expected polynomial of the actual union graph.
-Weight-independent endpoint legality now permits the entire original inner
-graph to be retained. Each terminal coarse state has an actual legal
-expansion with the same score; reducedness holds after pooling the payload.
-The actual phase rules now force completion from sufficiently small actual
-phase defect. Their four-position component has precisely the two J/F
-templates, and zero defect concentrates all phase-domain mass there.
+/-! V5 three-uniform continuation.
 
-Actual code completion and root-block union preserve finite decoded rules.
-The semantic model now records the actual inner forbidden-pattern condition,
-endpoint codes, shadow independence and globally nonempty candidate sets.
-Its reduced presentation can also be fixed by both completion operations,
-without reducing the actual union score. Finite declaration certificates,
-independent root choices and concrete guarded fork/anchor rules are connected
-to this model; the reduced coarse support supplies their required pair guards.
+The actual seven physical defects now bound the full effective network.
+Positive gain on a fully declared covered finite model forces an embedded
+initial-to-terminal cylinder with uniform row width and actual physical
+ports. Every supplied finite window table is read on its cyclic coordinates;
+commutation, horizontal flags and binary-input prefix rules are compiled
+into actual finite rooted and ordinary forbidden families.
 
-The concrete local physical grammar now supplies actual state-correct H/V
-arrows, phase matching/opposition/anchor laws, and a finite ordinary output
-family with exact strict semantics. A quantitative forward gate forces an
-actual terminal-state path from the extracted seed. Both the actual phase
-defect and effective-energy thresholds are explicit premises.
-
-The complete machine transition/prefix/commutation grammar, rigid root-code
-construction, global vertical energy accounting, limiting passage, full
-computation-cylinder extraction, completed-profile uniqueness, and final
-structural classification remain separate obligations. -/
+The raw score comparison is proved for the source graph itself on a fully
+declared covered carrier. Macro localization, the inner cubic cap and the
+specific root-code data remain explicit inputs to that positive-score bridge.
+The particular universal machine and synchronizer, its halting equivalence,
+countable zero-defect classification, numerical supremum identification,
+complete extremal spaces, three-uniform original-vertex edit stability and
+encoded compiler effectivity remain obligations. The complete strengthened
+Theorem 1.3 is not asserted by this aggregate. -/

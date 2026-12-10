@@ -1,0 +1,4140 @@
+{
+  "schema_version": 1,
+  "group": "suspension",
+  "base_commit": "1cb677a87cb4806f36169f5bf32f9e971f281f2d",
+  "source": "TuranUniversality/StructuralSuspension",
+  "modules": 56,
+  "declarations": 453,
+  "theorems": 376,
+  "kind_counts": {
+    "abbrev": 4,
+    "def": 71,
+    "structure": 2,
+    "theorem": 376
+  },
+  "entries": [
+    {
+      "name": "TuranUniversality.StructuralSuspension.Canonical.suspension",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/AdmissibleCanonical.lean",
+      "line": 23,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.admissibleFamily_suspension",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/AdmissibleCanonical.lean",
+      "line": 63,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.exists_coreLink_suspension_embedding",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/AdmissibleCanonical.lean",
+      "line": 103,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.AdmissibleFamily.canonical",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/AdmissibleCanonical.lean",
+      "line": 152,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.eventually_hom_avoiding_pinned_edges_and_vertices",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/AsymptoticSampling.lean",
+      "line": 35,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.eventually_hom_avoiding_pinned_difference_and_vertices",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/AsymptoticSampling.lean",
+      "line": 73,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.eventually_embedding_avoiding_pinned_difference_and_vertices",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/AsymptoticSampling.lean",
+      "line": 91,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.uniform_mass_tendsto_zero_of_card_bounded",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/AsymptoticSampling.lean",
+      "line": 114,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.eventually_hom_avoiding_pinned_difference_and_vertices_uniform",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/AsymptoticSampling.lean",
+      "line": 134,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.eventually_hom_avoiding_pinned_difference_of_completion",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/AsymptoticSampling.lean",
+      "line": 163,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataOf_image",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Canonical.lean",
+      "line": 27,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.collapse_image_of_roots",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Canonical.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataOf_card_of_presentationHom",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Canonical.lean",
+      "line": 67,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.projected_hom_comp_of_hom",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Canonical.lean",
+      "line": 75,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.hom_projected_comp_of_hom",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Canonical.lean",
+      "line": 87,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.Presents.precomp",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Canonical.lean",
+      "line": 113,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Canonical",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/Canonical.lean",
+      "line": 129,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Canonical.of_hom",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Canonical.lean",
+      "line": 136,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Canonical.of_embedding",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Canonical.lean",
+      "line": 142,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Canonical.edgeless",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Canonical.lean",
+      "line": 147,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Canonical.pullback",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Canonical.lean",
+      "line": 161,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Canonical.inverseImage",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Canonical.lean",
+      "line": 165,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Canonical.induced",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Canonical.lean",
+      "line": 169,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Canonical.blowup",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Canonical.lean",
+      "line": 173,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.canonical_classMonotone",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Canonical.lean",
+      "line": 179,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.canonicalFamily",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/CanonicalFamily.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.mem_canonicalFamily",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/CanonicalFamily.lean",
+      "line": 32,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Canonical.familyHomFree",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/CanonicalFamily.lean",
+      "line": 39,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Canonical.familyFree",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/CanonicalFamily.lean",
+      "line": 45,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.canonicalFamily_has_edges",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/CanonicalFamily.lean",
+      "line": 51,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.canonicalFamily_closed_under_homomorphicImage",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/CanonicalFamily.lean",
+      "line": 60,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.homomorphicClosure_canonicalFamily",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/CanonicalFamily.lean",
+      "line": 74,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.canonicalFamily_free_iff_homFree",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/CanonicalFamily.lean",
+      "line": 86,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.canonicalFamily_free_of_hom",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/CanonicalFamily.lean",
+      "line": 92,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.canonicalFamily_blowup_free",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/CanonicalFamily.lean",
+      "line": 102,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.exists_canonicalFamily_embedding_of_not_canonical",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/CanonicalFamily.lean",
+      "line": 110,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.canonical_of_familyFree_of_card_le",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/CanonicalFamily.lean",
+      "line": 122,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.canonicalFamily_free_iff_canonical_of_card_le",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/CanonicalFamily.lean",
+      "line": 131,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.canonical_induced_of_familyFree",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/CanonicalFamily.lean",
+      "line": 138,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.FrameVertex",
+      "kind": "abbrev",
+      "file": "TuranUniversality/StructuralSuspension/CommonFrame.lean",
+      "line": 23,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.frame",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/CommonFrame.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.IsCommonFrame",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/CommonFrame.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.commonFrame_of_avoiding_pinned_difference",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/CommonFrame.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.exists_commonFrame",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/CommonFrame.lean",
+      "line": 83,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.eventually_commonFrame",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/CommonFrame.lean",
+      "line": 104,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.eventually_commonFrame_of_completion_bound",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/CommonFrame.lean",
+      "line": 125,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.edge_data_of_pinned_roots",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DataPinning.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.root_exists_in_edge",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DataPinning.lean",
+      "line": 47,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.data_role_of_edge_pinned_roots",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DataPinning.lean",
+      "line": 57,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.edge_data_role_preserved",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DataPinning.lean",
+      "line": 71,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.data_role_preserved_of_supported_edge",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DataPinning.lean",
+      "line": 93,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataSet",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/DataRestriction.lean",
+      "line": 29,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.DataVertex",
+      "kind": "abbrev",
+      "file": "TuranUniversality/StructuralSuspension/DataRestriction.lean",
+      "line": 32,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.mem_dataSet",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DataRestriction.lean",
+      "line": 35,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataGraph",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/DataRestriction.lean",
+      "line": 39,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataGraph_isEmbedding",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DataRestriction.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.Presents.dataGraph_free",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DataRestriction.lean",
+      "line": 47,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.rootMass_uniform_eq",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DataRestriction.lean",
+      "line": 52,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataMass_uniform_eq",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DataRestriction.lean",
+      "line": 58,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataMass_uniform_mul_card",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DataRestriction.lean",
+      "line": 64,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataMass_uniform_pos_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DataRestriction.lean",
+      "line": 74,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_uniform_eq",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DataRestriction.lean",
+      "line": 89,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_uniform_on_data",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DataRestriction.lean",
+      "line": 102,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_eq_zero_of_not_mem_dataSet",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DataRestriction.lean",
+      "line": 108,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataGraph_polynomial_normalized",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DataRestriction.lean",
+      "line": 114,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataGraph_weightedHomDensity_normalized",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DataRestriction.lean",
+      "line": 125,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataGraph_polynomial_uniform",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DataRestriction.lean",
+      "line": 138,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_weightedHom_eq_dataGraph",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DataRestriction.lean",
+      "line": 150,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataSet_size_tendsto",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DataRestriction.lean",
+      "line": 161,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.freeClass",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/DegreeStability.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.canonicalClass",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/DegreeStability.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.freeClass_homClosed",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DegreeStability.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.canonicalClass_embeddingClosed",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DegreeStability.lean",
+      "line": 39,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.freeClass_polynomialBound",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DegreeStability.lean",
+      "line": 44,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.symmetrized_stable",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DegreeStability.lean",
+      "line": 51,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.output_vertexExtendable",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DegreeStability.lean",
+      "line": 58,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.degree_stable",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DegreeStability.lean",
+      "line": 69,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.eventually_canonical_induced",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DegreeStability.lean",
+      "line": 81,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.retainedRetraction",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/DeletedPresentation.lean",
+      "line": 22,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.retainedRetraction_val",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DeletedPresentation.lean",
+      "line": 26,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.retainedRetraction_isHom",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DeletedPresentation.lean",
+      "line": 30,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.exists_retained_presentation_extension",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DeletedPresentation.lean",
+      "line": 51,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.induced_keepVertices_embedding",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DeletedPresentation.lean",
+      "line": 64,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.retainedSet",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/DeletedPresentation.lean",
+      "line": 75,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.mem_retainedSet",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DeletedPresentation.lean",
+      "line": 79,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.retainedSet_card_le",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DeletedPresentation.lean",
+      "line": 83,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.retainedSet_image",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DeletedPresentation.lean",
+      "line": 93,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.retainedSet_card",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DeletedPresentation.lean",
+      "line": 105,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.commonFrame_of_induced_erase",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DeletedPresentation.lean",
+      "line": 115,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.incident_keepVertices_of_induced",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DeletedPresentation.lean",
+      "line": 156,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.incident_keepVertices_erase",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DeletedPresentation.lean",
+      "line": 164,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.densityFactor",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/DensityBounds.lean",
+      "line": 19,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.densityFactor_pos",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DensityBounds.lean",
+      "line": 22,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.densityFactor_zero",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DensityBounds.lean",
+      "line": 27,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.suspension_factorial_le",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DensityBounds.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.densityFactor_le",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DensityBounds.lean",
+      "line": 41,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.densityFactor_lt_one",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DensityBounds.lean",
+      "line": 54,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.densityFactor_le_one",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DensityBounds.lean",
+      "line": 62,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.outputFamily_density_factor",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DensityBounds.lean",
+      "line": 68,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.outputFamily_density_pos",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DensityBounds.lean",
+      "line": 73,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.outputFamily_density_lt_one",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DensityBounds.lean",
+      "line": 79,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.outputFamily_density_mem_Ioo",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DensityBounds.lean",
+      "line": 89,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.outputFamily_density_zero_roots",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DensityBounds.lean",
+      "line": 96,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.densityFactor_eq_ratCast",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DensityBounds.lean",
+      "line": 102,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.densityFactor_isAlgebraic",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DensityBounds.lean",
+      "line": 107,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.outputFamily_density_isAlgebraic",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DensityBounds.lean",
+      "line": 112,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.canonicalFamily_density_lower",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DensityScaling.lean",
+      "line": 26,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.canonicalFamily_density_eq",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DensityScaling.lean",
+      "line": 70,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.outputFamily_density_eq",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DensityScaling.lean",
+      "line": 83,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.outputFamily_density_formula",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DensityScaling.lean",
+      "line": 88,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.sumGraphHomEquiv",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/DisjointUnion.lean",
+      "line": 29,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.sumGraph_weightedHomDensity",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DisjointUnion.lean",
+      "line": 44,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.NoExactTransversal.sumGraph_left",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DisjointUnion.lean",
+      "line": 64,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.sumGraph_noIsolates",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DisjointUnion.lean",
+      "line": 79,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.recoveryData",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/DisjointUnion.lean",
+      "line": 102,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.recoveryData_noExactTransversal",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DisjointUnion.lean",
+      "line": 105,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.recoveryData_noIsolates",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DisjointUnion.lean",
+      "line": 109,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weightedHomDensity_recoveryData",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/DisjointUnion.lean",
+      "line": 113,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.exactTwoPhases_suspension",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ExactPhaseTransfer.lean",
+      "line": 30,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.stableProfile_suspension_identification",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ExactPhaseTransfer.lean",
+      "line": 66,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.stableProfile_zero_coordinates_suspension",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ExactPhaseTransfer.lean",
+      "line": 90,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.IsExactTransversal",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/ExactTransversal.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.NoExactTransversal",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/ExactTransversal.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.NoExactTransversal.edges_nonempty",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ExactTransversal.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.IsExactTransversal.subsingleton",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ExactTransversal.lean",
+      "line": 40,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.noExactTransversal_of_coversPairs",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ExactTransversal.lean",
+      "line": 50,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.clique_four_noExactTransversal",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ExactTransversal.lean",
+      "line": 60,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.clique_four_incident",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ExactTransversal.lean",
+      "line": 71,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.AdmissibleFamily",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/FamilyAdmissible.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.AdmissibleFamily.edgeless",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FamilyAdmissible.lean",
+      "line": 33,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.AdmissibleFamily.of_embedding",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FamilyAdmissible.lean",
+      "line": 38,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.AdmissibleFamily.pullback",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FamilyAdmissible.lean",
+      "line": 71,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.admissibleFamily_classMonotone",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FamilyAdmissible.lean",
+      "line": 76,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.familyObstructionBound",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/FamilyObstruction.lean",
+      "line": 22,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.FamilyCoreFailure",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/FamilyObstruction.lean",
+      "line": 27,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.exists_familyCoreFailure",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FamilyObstruction.lean",
+      "line": 33,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.small_nonadmissibleFamily_subgraph",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FamilyObstruction.lean",
+      "line": 62,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.bounded_nonadmissibleFamily",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FamilyObstruction.lean",
+      "line": 120,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.admissibleFamilyBasis",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/FamilyObstruction.lean",
+      "line": 138,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.mem_admissibleFamilyBasis",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FamilyObstruction.lean",
+      "line": 142,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.admissibleFamilyBasis_has_edges",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FamilyObstruction.lean",
+      "line": 148,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.admissibleFamilyBasis_spec",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FamilyObstruction.lean",
+      "line": 154,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.admissibleFamilyBasis_spec_finite",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FamilyObstruction.lean",
+      "line": 162,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.extensionWitnessBound",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/FiniteExtension.lean",
+      "line": 30,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.extensionCutoff",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/FiniteExtension.lean",
+      "line": 32,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.exists_all_role_failure_support",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteExtension.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.extensionVertices",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/FiniteExtension.lean",
+      "line": 50,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.extensionVertices_card_le",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteExtension.lean",
+      "line": 53,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.mem_extensionVertices_of_frame",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteExtension.lean",
+      "line": 65,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.subset_extensionVertices",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteExtension.lean",
+      "line": 70,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.noncanonical_extension_induced_of_certificates",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteExtension.lean",
+      "line": 89,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.exists_extension_obstruction_support",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteExtension.lean",
+      "line": 144,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.finite_profile_approximation",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteProfileStability.lean",
+      "line": 50,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.numberedSuspension",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/FiniteProfileStability.lean",
+      "line": 97,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.numberedSuspensionWeight",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/FiniteProfileStability.lean",
+      "line": 101,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.numberedSuspensionWeight_probability",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteProfileStability.lean",
+      "line": 105,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.numberedSuspensionCounts",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/FiniteProfileStability.lean",
+      "line": 109,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.numberedSuspensionCounts_balanced",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteProfileStability.lean",
+      "line": 114,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.stableWithPattern_suspension",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteProfileStability.lean",
+      "line": 123,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.FiniteRolePattern.suspendMultiset",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/FiniteProfileSuspension.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.FiniteRolePattern.suspendMultiset_injective",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteProfileSuspension.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.FiniteRolePattern.count_inl_suspendMultiset",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteProfileSuspension.lean",
+      "line": 34,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.FiniteRolePattern.inl_mem_suspendMultiset",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteProfileSuspension.lean",
+      "line": 42,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.FiniteRolePattern.suspension",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/FiniteProfileSuspension.lean",
+      "line": 46,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.FiniteRolePattern.suspendEdge_multiset_map",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteProfileSuspension.lean",
+      "line": 57,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.FiniteRolePattern.root_fiber_card_of_suspension_pattern",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteProfileSuspension.lean",
+      "line": 68,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.suspensionRole",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/FiniteProfileSuspension.lean",
+      "line": 86,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.suspensionRole_eq_inl",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteProfileSuspension.lean",
+      "line": 90,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.suspensionRole_eq_inr",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteProfileSuspension.lean",
+      "line": 97,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.suspensionRole_root_count",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteProfileSuspension.lean",
+      "line": 117,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.suspensionRole_data_count",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteProfileSuspension.lean",
+      "line": 122,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.suspension_graph_eq_product",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteProfileSuspension.lean",
+      "line": 139,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.massWeights",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/FiniteWeightCoupling.lean",
+      "line": 30,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.massWeights_probability",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteWeightCoupling.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.massWeights_l1_balanced",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteWeightCoupling.lean",
+      "line": 52,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weightedHomDensity_massWeights_abs_sub_le",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteWeightCoupling.lean",
+      "line": 71,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weightedHomDensity_inverseImage_massWeights",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteWeightCoupling.lean",
+      "line": 89,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weightedHomDensity_completion_abs_sub_le",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteWeightCoupling.lean",
+      "line": 102,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weightedHomDensity_completion_sub_tendsto_zero",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteWeightCoupling.lean",
+      "line": 140,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.fixedRootMap",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/FixedRootFrameBound.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.fixedRootMap_injective",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FixedRootFrameBound.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.suspendEdge_image_fixedRootMap",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FixedRootFrameBound.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.fixedRootMap_isHom",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FixedRootFrameBound.lean",
+      "line": 40,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.fixedRootHom",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/FixedRootFrameBound.lean",
+      "line": 50,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.productWeight_fixedRootMap",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FixedRootFrameBound.lean",
+      "line": 57,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weightedHomDensity_suspension_fixedRoot_lower",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FixedRootFrameBound.lean",
+      "line": 68,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weightedHomDensity_tetrahedron_suspension_lower",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FixedRootFrameBound.lean",
+      "line": 100,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weightedHomDensity_tetrahedron_suspension_pos",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FixedRootFrameBound.lean",
+      "line": 110,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weightedHomDensity_tetrahedron_balanced_lower",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FixedRootFrameBound.lean",
+      "line": 124,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weightedHomDensity_tetrahedron_balanced_pos",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FixedRootFrameBound.lean",
+      "line": 137,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weightedHomDensity_clique_lower",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FrameDensity.lean",
+      "line": 69,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weightedHomDensity_tetrahedron_lower",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FrameDensity.lean",
+      "line": 95,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.balancedFrameLower",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/FrameDensity.lean",
+      "line": 104,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.balancedFrameLower_pos",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FrameDensity.lean",
+      "line": 107,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weightedHomDensity_balanced_frame_lower",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FrameDensity.lean",
+      "line": 113,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.balancedFrameLower_pos_and_le",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FrameDensity.lean",
+      "line": 128,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.replacementFrameLower",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/FramePositive.lean",
+      "line": 18,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.replacementFrameLower_pos",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FramePositive.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.eventually_frame_lower_of_profile_approximation",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FramePositive.lean",
+      "line": 27,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.root_mem_suspension_edge",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FrameRigidity.lean",
+      "line": 30,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.suspension_hom_root_preimage",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FrameRigidity.lean",
+      "line": 37,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.suspension_hom_root_permutation",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FrameRigidity.lean",
+      "line": 58,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.suspension_hom_data_of_incident",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FrameRigidity.lean",
+      "line": 76,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.suspension_hom_rigid",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FrameRigidity.lean",
+      "line": 96,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.suspension_hom_rigid_of_noIsolates",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FrameRigidity.lean",
+      "line": 106,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.suspension_hom_data_hom",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FrameRigidity.lean",
+      "line": 119,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.suspension_hom_factorization",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FrameRigidity.lean",
+      "line": 155,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.suspension_coversPairs",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FrameRigidity.lean",
+      "line": 169,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.clique_four_suspension_coversPairs",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FrameRigidity.lean",
+      "line": 196,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.clique_four_suspension_hom_injective",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FrameRigidity.lean",
+      "line": 204,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.clique_four_suspension_hom_rigid",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FrameRigidity.lean",
+      "line": 212,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.clique_four_suspension_hom_factorization",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FrameRigidity.lean",
+      "line": 228,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Canonical.polynomial_cap",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FreePolynomialBound.lean",
+      "line": 26,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.canonical_support_of_coversWeightSupport",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FreePolynomialBound.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.canonicalFamily_free_polynomial_cap",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FreePolynomialBound.lean",
+      "line": 48,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.canonicalFamily_density_upper",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FreePolynomialBound.lean",
+      "line": 67,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Specification",
+      "kind": "structure",
+      "file": "TuranUniversality/StructuralSuspension/Main.lean",
+      "line": 32,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.outputFamily_specification",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Main.lean",
+      "line": 63,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.structural_suspension",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Main.lean",
+      "line": 96,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.MassConvergence.Slot",
+      "kind": "abbrev",
+      "file": "TuranUniversality/StructuralSuspension/MassConvergence.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.MassConvergence.slot_card",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/MassConvergence.lean",
+      "line": 23,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.MassConvergence.cap",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/MassConvergence.lean",
+      "line": 27,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.MassConvergence.cap_pos",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/MassConvergence.lean",
+      "line": 29,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.MassConvergence.cap_nonneg",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/MassConvergence.lean",
+      "line": 33,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.MassConvergence.cap_mul_nonneg",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/MassConvergence.lean",
+      "line": 35,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.MassConvergence.cap_mul_pos",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/MassConvergence.lean",
+      "line": 38,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.MassConvergence.cap_eq_product",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/MassConvergence.lean",
+      "line": 41,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.MassConvergence.factor",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/MassConvergence.lean",
+      "line": 47,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.MassConvergence.massVector",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/MassConvergence.lean",
+      "line": 50,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.MassConvergence.factor_nonneg",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/MassConvergence.lean",
+      "line": 53,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.MassConvergence.factor_le_cap",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/MassConvergence.lean",
+      "line": 57,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.MassConvergence.massVector_probability",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/MassConvergence.lean",
+      "line": 63,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.MassConvergence.factor_product",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/MassConvergence.lean",
+      "line": 76,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.MassConvergence.massVector_tendsto",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/MassConvergence.lean",
+      "line": 85,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.MassConvergence.mass_limits",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/MassConvergence.lean",
+      "line": 106,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.MassConvergence.factor_and_inner_tendsto",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/MassConvergence.lean",
+      "line": 127,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.MassConvergence.near_optimal_limits",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/MassConvergence.lean",
+      "line": 152,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weighted_edge_lower_of_minimum_links",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/MinimumLinks.lean",
+      "line": 20,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.edgePolynomial_tendsto_of_minimum_links",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/MinimumLinks.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.near_extremal_canonical_presentation",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/NearExtremalEdit.lean",
+      "line": 30,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.near_extremal_suspended_product",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/NearExtremalEdit.lean",
+      "line": 90,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.presentation_edgePolynomial_tendsto_of_minimum_links",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/NearOptimalFrames.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.eventually_frame_lower_of_near_optimal",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/NearOptimalFrames.lean",
+      "line": 47,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.eventually_commonFrame_of_minimum_links",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/NearOptimalFrames.lean",
+      "line": 67,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.eventually_commonFrame_of_minimum_degree",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/NearOptimalFrames.lean",
+      "line": 86,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.ordinary_structural_approximation",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/OrdinaryStructure.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.Uniformity.extensionBound_mono",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PairCoveredCanonical.lean",
+      "line": 26,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.admissibleFamily_of_extension_canonical",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PairCoveredCanonical.lean",
+      "line": 38,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.not_canonical_of_nonadmissible_extension",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PairCoveredCanonical.lean",
+      "line": 46,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.extension_mem_canonicalFamily_of_mem_basis",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PairCoveredCanonical.lean",
+      "line": 54,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.admissibleFamilyBasis_free_of_pairCovered_free",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PairCoveredCanonical.lean",
+      "line": 67,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.admissibleFamily_of_pairCovered_free",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PairCoveredCanonical.lean",
+      "line": 79,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.canonical_of_pairCovered_free",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PairCoveredCanonical.lean",
+      "line": 89,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.canonicalFamily_free_iff_canonical_of_pairCovered",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PairCoveredCanonical.lean",
+      "line": 97,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.optimum",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/Parameters.lean",
+      "line": 22,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.optimum_nonneg",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Parameters.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.optimum_pos",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Parameters.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.optimum_eq",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Parameters.lean",
+      "line": 32,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.outputCutoff",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/Parameters.lean",
+      "line": 40,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.extensionCutoff_le_outputCutoff",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Parameters.lean",
+      "line": 44,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.pairCutoff_le_outputCutoff",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Parameters.lean",
+      "line": 48,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.outputFamily",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/Parameters.lean",
+      "line": 54,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.mem_outputFamily",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Parameters.lean",
+      "line": 57,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.outputFamily_has_edges",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Parameters.lean",
+      "line": 62,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.Role",
+      "kind": "abbrev",
+      "file": "TuranUniversality/StructuralSuspension/Partition.lean",
+      "line": 21,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.collapse",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/Partition.lean",
+      "line": 26,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.collapse_eq_inl",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Partition.lean",
+      "line": 32,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.collapse_eq_inr",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Partition.lean",
+      "line": 37,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataOf",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/Partition.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.mem_dataOf",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Partition.lean",
+      "line": 47,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataOf_eq_of_image_eq",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Partition.lean",
+      "line": 50,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.projected",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/Partition.lean",
+      "line": 69,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.mem_projected",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Partition.lean",
+      "line": 73,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.projected_support",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Partition.lean",
+      "line": 78,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.projected_mono",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Partition.lean",
+      "line": 84,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.projected_subset_of_hom",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Partition.lean",
+      "line": 92,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.hom_projected_of_hom",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Partition.lean",
+      "line": 101,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.Presents",
+      "kind": "structure",
+      "file": "TuranUniversality/StructuralSuspension/Partition.lean",
+      "line": 111,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.Presents.of_hom",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Partition.lean",
+      "line": 116,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.completion",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/Partition.lean",
+      "line": 128,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.completion_projection",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Partition.lean",
+      "line": 131,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.subset_completion",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Partition.lean",
+      "line": 135,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.projected_completion_eq",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Partition.lean",
+      "line": 142,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.Presents.completion",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Partition.lean",
+      "line": 150,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.completion_idempotent",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/Partition.lean",
+      "line": 159,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.presentation_limits",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionConvergence.lean",
+      "line": 33,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.presentation_eventually_dataMass_pos",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionConvergence.lean",
+      "line": 71,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.presentation_eventually_normalizedDataWeight_probability",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionConvergence.lean",
+      "line": 84,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.presentation_mass_deviation_tendsto_zero",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionConvergence.lean",
+      "line": 98,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.presentation_coordinate_sub_tendsto_zero",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionConvergence.lean",
+      "line": 122,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.rootMass",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 33,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataWeight",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 37,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataMass",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 41,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 46,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.rootMass_eq_sum",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 59,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataWeight_eq",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 65,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataMass_eq_sum",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 75,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.rootMass_nonneg",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 79,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataWeight_nonneg",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 83,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataMass_nonneg",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 87,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataMass_add_rootMass",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 91,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataMass_le_one",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 98,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_probability",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 105,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.pushforward_eq_massWeights",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 117,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.completion_polynomial",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 130,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.completion_polynomial_normalized",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 139,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.polynomial_le_completion",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 148,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.Presents.poly_le_completion",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 154,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.polynomial_le_mass_factor",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 160,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataWeight_eq_zero_of_dataMass_eq_zero",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 169,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.completion_polynomial_eq_zero_of_dataMass_eq_zero",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 175,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_eq_zero_of_dataMass_eq_zero",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 185,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.completion_polynomial_normalized_of_nonneg",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 193,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataMass_pos_of_polynomial_pos",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 204,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_inner_cap",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 216,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_inner_cap_all",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 225,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.completion_polynomial_cap",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 237,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.Presents.completion_polynomial_cap",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 251,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.Presents.polynomial_cap",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 258,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.singleton_extremalProfiles_suspension",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PhaseTransfer.lean",
+      "line": 23,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.compactPhaseHomeomorph",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/PhaseTransfer.lean",
+      "line": 33,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.twoPhases_suspension",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PhaseTransfer.lean",
+      "line": 50,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.roles_pinned_by_certificate",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PinningCertificate.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.roles_agree_on_certificate",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PinningCertificate.lean",
+      "line": 57,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.exists_normalized_presentation_on_certificate",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PinningCertificate.lean",
+      "line": 84,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.weightedProfile_mem_free",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ProfileExtremal.lean",
+      "line": 25,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_mem_extremal",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ProfileExtremal.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.exists_inner_extremal",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ProfileExtremal.lean",
+      "line": 91,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.extremalProfiles_eq_image",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ProfileExtremal.lean",
+      "line": 153,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.suspensionTest",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/ProfileRecovery.lean",
+      "line": 36,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.frameDataTest",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/ProfileRecovery.lean",
+      "line": 39,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.frameTest",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/ProfileRecovery.lean",
+      "line": 41,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.recoveryTest",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/ProfileRecovery.lean",
+      "line": 45,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_suspension",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ProfileRecovery.lean",
+      "line": 49,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_frame",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ProfileRecovery.lean",
+      "line": 71,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.frameDataTest_lower",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ProfileRecovery.lean",
+      "line": 81,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_frame_pos",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ProfileRecovery.lean",
+      "line": 94,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_recovery",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ProfileRecovery.lean",
+      "line": 105,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_recovery_ratio",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ProfileRecovery.lean",
+      "line": 131,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_injOn",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ProfileRecovery.lean",
+      "line": 148,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.extremal_profileMap_injOn",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ProfileRecovery.lean",
+      "line": 157,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.extremalHomeomorph",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/ProfileTopology.lean",
+      "line": 21,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.extremalHomeomorph_apply",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ProfileTopology.lean",
+      "line": 45,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.extremal_frame_pos",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ProfileTopology.lean",
+      "line": 52,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.extremalHomeomorph_symm_apply_coordinate",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ProfileTopology.lean",
+      "line": 64,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.recoveryProfile",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/ProfileTopology.lean",
+      "line": 83,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.extremalHomeomorph_symm_eq_recoveryProfile",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ProfileTopology.lean",
+      "line": 91,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.EdgeFits",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/RoleFailures.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataOf_congr",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleFailures.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.EdgeFits.congr",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleFailures.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.hom_projected_iff_edgeFits",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleFailures.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.AgreeOnEdges",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/RoleFailures.lean",
+      "line": 57,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.ForcesFailure",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/RoleFailures.lean",
+      "line": 62,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.ForcesFailure.mono",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleFailures.lean",
+      "line": 67,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.exists_lifted_hom_edges",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleFailures.lean",
+      "line": 76,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.failureEdgeBound",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/RoleFailures.lean",
+      "line": 110,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.one_le_failureEdgeBound",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleFailures.lean",
+      "line": 113,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.edges_card_le_failureEdgeBound",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleFailures.lean",
+      "line": 116,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.failureEdgeBound_le",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleFailures.lean",
+      "line": 121,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.exists_failure_edges",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleFailures.lean",
+      "line": 127,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.exists_failure_edges_of_bound",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleFailures.lean",
+      "line": 150,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.exists_all_role_failure_edges",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleFailures.lean",
+      "line": 159,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.exists_all_role_failure_support",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleFailures.lean",
+      "line": 184,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.failure_edge_support_card_le",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleFailures.lean",
+      "line": 211,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.exists_failure_support",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleFailures.lean",
+      "line": 224,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.permuteRole",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/RoleRelabel.lean",
+      "line": 19,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.permuteRole_inl",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleRelabel.lean",
+      "line": 23,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.permuteRole_inr",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleRelabel.lean",
+      "line": 27,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.permuteRole_symm_apply",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleRelabel.lean",
+      "line": 31,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.permuteRole_apply_symm",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleRelabel.lean",
+      "line": 36,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.permuteRole_eq_data",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleRelabel.lean",
+      "line": 41,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.collapse_permuteRole",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleRelabel.lean",
+      "line": 46,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataOf_permuteRole",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleRelabel.lean",
+      "line": 51,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.projected_permuteRole",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleRelabel.lean",
+      "line": 56,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.suspendEdge_image_rootPerm",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleRelabel.lean",
+      "line": 63,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.suspension_rootPerm_isHom",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleRelabel.lean",
+      "line": 86,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.Presents.permute",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleRelabel.lean",
+      "line": 95,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.presents_permute_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RoleRelabel.lean",
+      "line": 108,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.root_replacement_pinned",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RootPinning.lean",
+      "line": 27,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.IsCommonFrame.roots_pinned_by_hom",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RootPinning.lean",
+      "line": 61,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.IsCommonFrame.root_roles_agree",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/RootPinning.lean",
+      "line": 77,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.separatorFactor",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/SeparatorTransfer.lean",
+      "line": 24,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.separatorFactor_pos",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SeparatorTransfer.lean",
+      "line": 27,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weightedHomDensity_suspension_separator",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SeparatorTransfer.lean",
+      "line": 33,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weightedHomDensity_suspension_separator_pos_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SeparatorTransfer.lean",
+      "line": 48,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_separator",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SeparatorTransfer.lean",
+      "line": 65,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_separator_pos_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SeparatorTransfer.lean",
+      "line": 76,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_separator_neg_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SeparatorTransfer.lean",
+      "line": 86,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_separator_eq_zero_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SeparatorTransfer.lean",
+      "line": 102,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_separator_values",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SeparatorTransfer.lean",
+      "line": 114,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_phase_coordinates",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SeparatorTransfer.lean",
+      "line": 127,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.extremalProfile_eq_of_stableWithPattern",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/StabilityProfileUniqueness.lean",
+      "line": 39,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.extremalProfiles_singleton_of_stableWithPattern",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/StabilityProfileUniqueness.lean",
+      "line": 76,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.edgeSymmDifference_pullback",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/StablePatternTransport.lean",
+      "line": 34,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.normalizedEditDistance_pullback_equiv",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/StablePatternTransport.lean",
+      "line": 42,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.FiniteRolePattern.graph_pullback_equiv",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/StablePatternTransport.lean",
+      "line": 59,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.PartitionRounding.fiberSize_precomp_equiv",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/StablePatternTransport.lean",
+      "line": 72,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.stableWithPattern_finite_carrier_of_pos",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/StablePatternTransport.lean",
+      "line": 89,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.balancedCounts_ratio_tendsto",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/StablePatternTransport.lean",
+      "line": 130,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.stableWithPattern_finite_carrier",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/StablePatternTransport.lean",
+      "line": 155,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.RGraph.edgeSymmDifference_suspension",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspendedProduct.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataPlace",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/SuspendedProduct.lean",
+      "line": 45,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataPlace_eq_inl",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspendedProduct.lean",
+      "line": 51,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.dataPlace_eq_inr",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspendedProduct.lean",
+      "line": 57,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.collapse_eq_map_dataPlace",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspendedProduct.lean",
+      "line": 70,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.pushforward_dataPlace",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspendedProduct.lean",
+      "line": 86,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.suspendedProduct",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/SuspendedProduct.lean",
+      "line": 96,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.suspendedProduct_dataGraph_eq_completion",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspendedProduct.lean",
+      "line": 129,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.suspendedProduct_edit_eq",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspendedProduct.lean",
+      "line": 146,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.suspendedProduct_edit_le",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspendedProduct.lean",
+      "line": 168,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.suspendedProduct_edit_tendsto_zero",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspendedProduct.lean",
+      "line": 184,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.sampleVertex",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionProfiles.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.sampleMap",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionProfiles.lean",
+      "line": 40,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.sampleMap_eq_fixedRootMap",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionProfiles.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.sampleMap_eq_inl",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionProfiles.lean",
+      "line": 48,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.sampleMap_image",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionProfiles.lean",
+      "line": 56,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.Fits",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionProfiles.lean",
+      "line": 64,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.isHom_sampleMap_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionProfiles.lean",
+      "line": 69,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.homIndicator_sampleMap",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionProfiles.lean",
+      "line": 107,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.roleWeight",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionProfiles.lean",
+      "line": 120,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.roleWeight_probability",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionProfiles.lean",
+      "line": 123,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.sample_pushforward",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionProfiles.lean",
+      "line": 135,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.coordinate",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionProfiles.lean",
+      "line": 162,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.continuous_coordinate",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionProfiles.lean",
+      "line": 167,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.weightedHomDensity_suspension",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionProfiles.lean",
+      "line": 180,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionProfiles.lean",
+      "line": 197,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.continuous_profileMap",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionProfiles.lean",
+      "line": 201,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_weightedProfile",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionProfiles.lean",
+      "line": 207,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.suspendEdge_image_sumMap",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionRecovery.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.suspension_sumMap_isHom",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionRecovery.lean",
+      "line": 37,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.suspensionHomEquiv",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionRecovery.lean",
+      "line": 48,
+      "column": 15
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.suspensionHomEquiv_apply",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionRecovery.lean",
+      "line": 71,
+      "column": 9
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.productWeight_sumMap",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionRecovery.lean",
+      "line": 77,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weightedHomDensity_suspension_massWeights",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionRecovery.lean",
+      "line": 89,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weightedHomDensity_suspension_balanced",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionRecovery.lean",
+      "line": 112,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weightedHomDensity_tetrahedron_balanced",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionRecovery.lean",
+      "line": 125,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weightedHomDensity_tetrahedron_balanced_pos_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionRecovery.lean",
+      "line": 135,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weightedHomDensity_recovery_suspension",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionRecovery.lean",
+      "line": 145,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weightedHomDensity_recovery_quotient",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionRecovery.lean",
+      "line": 162,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weightedHomDensity_recovery_ratio_of_frame_ne_zero",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionRecovery.lean",
+      "line": 177,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.weightedHomDensity_recovery_ratio",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionRecovery.lean",
+      "line": 199,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.canonical_of_symmetrized_free",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SymmetrizedCanonical.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.eventually_commonFrame_of_minimum_degree_growing",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/UniformFrames.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.UniformCommonFrames",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/UniformReplacement.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.uniform_commonFrames",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/UniformReplacement.lean",
+      "line": 38,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.familyRankSpecification_suspension",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/V5SemanticTransfer.lean",
+      "line": 31,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.vertexExtendable_of_uniform_commonFrames",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/VertexExtension.lean",
+      "line": 28,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.canonicalFamily_vertexExtendable",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/VertexExtension.lean",
+      "line": 101,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.incidentSupport",
+      "kind": "def",
+      "file": "TuranUniversality/StructuralSuspension/WitnessSupport.lean",
+      "line": 24,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.subset_incidentSupport",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/WitnessSupport.lean",
+      "line": 27,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.edge_subset_incidentSupport",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/WitnessSupport.lean",
+      "line": 36,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.incidentSupport_card_le",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/WitnessSupport.lean",
+      "line": 43,
+      "column": 1
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.exists_incidentSupport",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/WitnessSupport.lean",
+      "line": 60,
+      "column": 1
+    }
+  ],
+  "module_entries": [
+    {
+      "module": "TuranUniversality.StructuralSuspension.AdmissibleCanonical",
+      "file": "TuranUniversality/StructuralSuspension/AdmissibleCanonical.lean",
+      "sha256": "9a60b78b53dd4f694a4fc8092b7b813ab7216ffa82879d5f319da77955422e14",
+      "declarations": 4,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.AsymptoticSampling",
+      "file": "TuranUniversality/StructuralSuspension/AsymptoticSampling.lean",
+      "sha256": "6eabf6a226cd57c759b2c3e8e2f2042d84410dce65e2bbea98d05c1fe7e207a3",
+      "declarations": 6,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.Canonical",
+      "file": "TuranUniversality/StructuralSuspension/Canonical.lean",
+      "sha256": "e6536217542abcd7176a11f300bba8258220eda2072b2a3a6ba24a234eb3e34b",
+      "declarations": 15,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.CanonicalFamily",
+      "file": "TuranUniversality/StructuralSuspension/CanonicalFamily.lean",
+      "sha256": "97e30eac4f1e2c41f738886285bb570c5cd0de6380f6fe6777286881c080daef",
+      "declarations": 14,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.CommonFrame",
+      "file": "TuranUniversality/StructuralSuspension/CommonFrame.lean",
+      "sha256": "c03e4b371f2aadd3b50754ca481441afcb77df4a62146c400f40f445fe1d8d0e",
+      "declarations": 7,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.DataPinning",
+      "file": "TuranUniversality/StructuralSuspension/DataPinning.lean",
+      "sha256": "394c737100bece8d18afe8c3081db041abb114b1227eeec20ca14f921299e4ff",
+      "declarations": 5,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.DataRestriction",
+      "file": "TuranUniversality/StructuralSuspension/DataRestriction.lean",
+      "sha256": "b5035d123aa0f2a2fbf6f812750c586dd030a8a3fdddd1e062a926105b1c714f",
+      "declarations": 18,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.DegreeStability",
+      "file": "TuranUniversality/StructuralSuspension/DegreeStability.lean",
+      "sha256": "d585af25508e334c6f917ca65af1f5564d2aeac15e3f25afe276f6e4b507644e",
+      "declarations": 9,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.DeletedPresentation",
+      "file": "TuranUniversality/StructuralSuspension/DeletedPresentation.lean",
+      "sha256": "eba5ce7bd5498427041de932766b27a702372068709a85c9b397ef7e63d45e42",
+      "declarations": 13,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.DensityBounds",
+      "file": "TuranUniversality/StructuralSuspension/DensityBounds.lean",
+      "sha256": "2f411b45633a1fda1e4cdbed92b549295c3d1497f0806a87ecf2f86a6db96fea",
+      "declarations": 15,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.DensityScaling",
+      "file": "TuranUniversality/StructuralSuspension/DensityScaling.lean",
+      "sha256": "47a793dd04635140777e48ddc844fd203d2e41f21ff5833096ab5d3a77ffbced",
+      "declarations": 4,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.DisjointUnion",
+      "file": "TuranUniversality/StructuralSuspension/DisjointUnion.lean",
+      "sha256": "9f73f1f5d87b4787de45840d51286a6d0a6fcf2ae0751890697ee1ef428604b8",
+      "declarations": 8,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.ExactPhaseTransfer",
+      "file": "TuranUniversality/StructuralSuspension/ExactPhaseTransfer.lean",
+      "sha256": "490c0f09ca3896137e05fab8f045b690aaabe8032297369d602fd8dce0ab12f1",
+      "declarations": 3,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.ExactTransversal",
+      "file": "TuranUniversality/StructuralSuspension/ExactTransversal.lean",
+      "sha256": "120617400d3dc8b9f7795752ebf08aeb0bba14bc259048e5da5ba637ee45b3fa",
+      "declarations": 7,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.FamilyAdmissible",
+      "file": "TuranUniversality/StructuralSuspension/FamilyAdmissible.lean",
+      "sha256": "a2bf98278ee09821e85c3850fead8dc0b23741fc7a2f8bef72a236f6d6e0a522",
+      "declarations": 5,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.FamilyObstruction",
+      "file": "TuranUniversality/StructuralSuspension/FamilyObstruction.lean",
+      "sha256": "0cb0611f40d213d116e1ff8114a062a58d167153833ab6094c779c362e002b98",
+      "declarations": 10,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.FiniteExtension",
+      "file": "TuranUniversality/StructuralSuspension/FiniteExtension.lean",
+      "sha256": "4564f29312f07f65ed76a25c29ec4eabfe39df35f36393f9ee9d966836288307",
+      "declarations": 9,
+      "private_declarations": 1
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.FiniteProfileStability",
+      "file": "TuranUniversality/StructuralSuspension/FiniteProfileStability.lean",
+      "sha256": "959f80a859116af19c70e388369c0adaf7f874eb6862720bd4b1454526644cdc",
+      "declarations": 7,
+      "private_declarations": 1
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.FiniteProfileSuspension",
+      "file": "TuranUniversality/StructuralSuspension/FiniteProfileSuspension.lean",
+      "sha256": "c224fa6a43e78a4b803eec6033483ce59c001a185a56553e236fef36fa06b257",
+      "declarations": 13,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.FiniteWeightCoupling",
+      "file": "TuranUniversality/StructuralSuspension/FiniteWeightCoupling.lean",
+      "sha256": "61331fdd87f9190d395f3f781450e786f6904f3b9462def23b77cfefc2f9b43e",
+      "declarations": 7,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.FixedRootFrameBound",
+      "file": "TuranUniversality/StructuralSuspension/FixedRootFrameBound.lean",
+      "sha256": "bb1efeb95e719bea58d0865fbbb0d03f3bd387d33afd543682b9df531883a253",
+      "declarations": 11,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.FrameDensity",
+      "file": "TuranUniversality/StructuralSuspension/FrameDensity.lean",
+      "sha256": "dcb6db861f269d7d037fcd5b4e8438b780eb1d8027f605c0911f875a39cbf0d3",
+      "declarations": 6,
+      "private_declarations": 1
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.FramePositive",
+      "file": "TuranUniversality/StructuralSuspension/FramePositive.lean",
+      "sha256": "b062c14e21f29f17a2260d15da1121410aaf8e25fddd821727d50814567ced8c",
+      "declarations": 3,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.FrameRigidity",
+      "file": "TuranUniversality/StructuralSuspension/FrameRigidity.lean",
+      "sha256": "cc66092b8ce8ba2df1f5a04a61dfc5ee241e425f781984a67fbb18879201aed6",
+      "declarations": 13,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.FreePolynomialBound",
+      "file": "TuranUniversality/StructuralSuspension/FreePolynomialBound.lean",
+      "sha256": "e7c8935df09f92fea0da86ffbe7890014655af6db58b2281b553f59528a3aeec",
+      "declarations": 4,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.Main",
+      "file": "TuranUniversality/StructuralSuspension/Main.lean",
+      "sha256": "b3757218516992dbf36a496d4bcdd5888f262ec51fe11c90fcc16f699e52f91d",
+      "declarations": 3,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.MassConvergence",
+      "file": "TuranUniversality/StructuralSuspension/MassConvergence.lean",
+      "sha256": "bb1ce1b899cf735bf3bba9c150239f6cc6d077731fbad56057dac4ec3d0914b3",
+      "declarations": 18,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.MinimumLinks",
+      "file": "TuranUniversality/StructuralSuspension/MinimumLinks.lean",
+      "sha256": "017b19c6f44b4f33aa7065db59adbaf9b527516e16842654896de16a69da0a73",
+      "declarations": 2,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.NearExtremalEdit",
+      "file": "TuranUniversality/StructuralSuspension/NearExtremalEdit.lean",
+      "sha256": "b0dd71da8dc26b633f4fa15a6f01a82ed3df1e228c60ce1fd9edfb19c1ddb02c",
+      "declarations": 2,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.NearOptimalFrames",
+      "file": "TuranUniversality/StructuralSuspension/NearOptimalFrames.lean",
+      "sha256": "673afe72d30f272ddd62f1c9f1241692af51ac9c43985b0fbda40bc3a05da99b",
+      "declarations": 4,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.OrdinaryStructure",
+      "file": "TuranUniversality/StructuralSuspension/OrdinaryStructure.lean",
+      "sha256": "3569eb2091b3a98894d2646f4aae31549704de7c1e2aed99d62059b0ad35f03a",
+      "declarations": 1,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.PairCoveredCanonical",
+      "file": "TuranUniversality/StructuralSuspension/PairCoveredCanonical.lean",
+      "sha256": "f7085874f7379c5d811e0f1d31464583044fa65effd4585ea916a0d4b65e844a",
+      "declarations": 8,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.Parameters",
+      "file": "TuranUniversality/StructuralSuspension/Parameters.lean",
+      "sha256": "8e00753be98e79b64301af59d7f0f0f67be229c6e4df8edb63c41a77f73d6a29",
+      "declarations": 10,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.Partition",
+      "file": "TuranUniversality/StructuralSuspension/Partition.lean",
+      "sha256": "24fb999591a5968f1f884c4dc0498fa0ca5032778d472dcb79f96d5b38c122bf",
+      "declarations": 21,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.PartitionConvergence",
+      "file": "TuranUniversality/StructuralSuspension/PartitionConvergence.lean",
+      "sha256": "2e78ca827f97812da7a0d1c4264ca19dc3a595537bd3437ffd3bcc788b703999",
+      "declarations": 5,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.PartitionWeights",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "sha256": "7d9b226cf2ccae343cfb41b50398ac970f843915c920d33ece6cc2a0fdc7f053",
+      "declarations": 29,
+      "private_declarations": 1
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.PhaseTransfer",
+      "file": "TuranUniversality/StructuralSuspension/PhaseTransfer.lean",
+      "sha256": "e3cebdcbdd987c003ff169ffeb67cf6a18e01e7c1bbe76e1f8de7f953efa61d5",
+      "declarations": 3,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.PinningCertificate",
+      "file": "TuranUniversality/StructuralSuspension/PinningCertificate.lean",
+      "sha256": "767f6999adc75930daa531dda980a13ac8f433a8d557bdf08565a1fcbfb33406",
+      "declarations": 3,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.ProfileExtremal",
+      "file": "TuranUniversality/StructuralSuspension/ProfileExtremal.lean",
+      "sha256": "fb832f286e805a847280faa4c323fc5cfd5291aabd0f4b6c381c476e5910917c",
+      "declarations": 4,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.ProfileRecovery",
+      "file": "TuranUniversality/StructuralSuspension/ProfileRecovery.lean",
+      "sha256": "63e68763e5464ad86fb33a830cb9213c06aaad4c5705c2184a670e19e734557f",
+      "declarations": 12,
+      "private_declarations": 1
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.ProfileTopology",
+      "file": "TuranUniversality/StructuralSuspension/ProfileTopology.lean",
+      "sha256": "88c20ae0bc9d5f098661c3004015dbe01dd6e5c07f618d580cd7126be1fc23e9",
+      "declarations": 6,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.RoleFailures",
+      "file": "TuranUniversality/StructuralSuspension/RoleFailures.lean",
+      "sha256": "bcc427c55f2a45b7ee37120777832cefd1f467efa48f030a557d30667247cf7d",
+      "declarations": 18,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.RoleRelabel",
+      "file": "TuranUniversality/StructuralSuspension/RoleRelabel.lean",
+      "sha256": "fb4d362b6af3bdd8ee06027772317df966e225a6f5633392c469588b25bb92d9",
+      "declarations": 13,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.RootPinning",
+      "file": "TuranUniversality/StructuralSuspension/RootPinning.lean",
+      "sha256": "488e7d1e7606efe26408b6b75244f7da46377c8e4e339009228e299b6c23466e",
+      "declarations": 3,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.SeparatorTransfer",
+      "file": "TuranUniversality/StructuralSuspension/SeparatorTransfer.lean",
+      "sha256": "65801ad42dfd8f314ab7020c058ca5e57098edad8167c4b5f329fc44afe0d7a7",
+      "declarations": 10,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.StabilityProfileUniqueness",
+      "file": "TuranUniversality/StructuralSuspension/StabilityProfileUniqueness.lean",
+      "sha256": "40d199e802b1606332391a9339a9ef01e2a1b1f8e8b838bbacbf98190eadaa42",
+      "declarations": 2,
+      "private_declarations": 2
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.StablePatternTransport",
+      "file": "TuranUniversality/StructuralSuspension/StablePatternTransport.lean",
+      "sha256": "e370af10b2df2998785ebd3c58cfccd0c1264966311b29c2405017045df44859",
+      "declarations": 7,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.SuspendedProduct",
+      "file": "TuranUniversality/StructuralSuspension/SuspendedProduct.lean",
+      "sha256": "9478f316d3e72d714abb33e7710ee2f1d5c7d4e114e4ff04a07bf6b9f1d9ef35",
+      "declarations": 11,
+      "private_declarations": 3
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.SuspensionProfiles",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionProfiles.lean",
+      "sha256": "5db5cb171504868269dda2d0b0f48b59994c82bfdf9d40a1e5ecdc399eb3555e",
+      "declarations": 17,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.SuspensionRecovery",
+      "file": "TuranUniversality/StructuralSuspension/SuspensionRecovery.lean",
+      "sha256": "2e3b79bb568d93649ca876e958e7c672faae5010dfc9a7d37925b996b2db3114",
+      "declarations": 13,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.SymmetrizedCanonical",
+      "file": "TuranUniversality/StructuralSuspension/SymmetrizedCanonical.lean",
+      "sha256": "db59e49ec682873b2798b857a8183574865c063bd977ab8ad53ec3713f9addf1",
+      "declarations": 1,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.UniformFrames",
+      "file": "TuranUniversality/StructuralSuspension/UniformFrames.lean",
+      "sha256": "7e3a883a7c9dc4f8a7b1aae11ba23ce931db1c4191e4ed60aeab14bb3bff764e",
+      "declarations": 1,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.UniformReplacement",
+      "file": "TuranUniversality/StructuralSuspension/UniformReplacement.lean",
+      "sha256": "9c0922b8c2e782e52ec554a41fc05589d6f1f73405d190e2a313a3e6606c7e1b",
+      "declarations": 2,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.V5SemanticTransfer",
+      "file": "TuranUniversality/StructuralSuspension/V5SemanticTransfer.lean",
+      "sha256": "407229f8452204ecc2427f8a072ee25b3b081485e2e96c6859a59ea7ee8fc547",
+      "declarations": 1,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.VertexExtension",
+      "file": "TuranUniversality/StructuralSuspension/VertexExtension.lean",
+      "sha256": "291a7986dea1bdf3023f18ee8a3c80ee63b2355dd98c96db65693d507bbb3d0f",
+      "declarations": 2,
+      "private_declarations": 0
+    },
+    {
+      "module": "TuranUniversality.StructuralSuspension.WitnessSupport",
+      "file": "TuranUniversality/StructuralSuspension/WitnessSupport.lean",
+      "sha256": "a553538e2eb8be8cffd482a8470f77c8690d4750056aaddf5f3512d0a4ce3096",
+      "declarations": 5,
+      "private_declarations": 0
+    }
+  ],
+  "skipped_private": [
+    {
+      "name": "TuranUniversality.StructuralSuspension.hom_keepVertices_of_range",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteExtension.lean",
+      "line": 76,
+      "column": 9,
+      "reason": "private"
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.suspensionRole_data_fraction",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FiniteProfileStability.lean",
+      "line": 31,
+      "column": 9,
+      "reason": "private"
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.clique_homIndicator_lower",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/FrameDensity.lean",
+      "line": 29,
+      "column": 9,
+      "reason": "private"
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.pushforward_collapse_eq_sum",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/PartitionWeights.lean",
+      "line": 49,
+      "column": 9,
+      "reason": "private"
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.SuspensionProfiles.closed_property_of_limit",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/ProfileRecovery.lean",
+      "line": 24,
+      "column": 9,
+      "reason": "private"
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.uniform_pushforward",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/StabilityProfileUniqueness.lean",
+      "line": 26,
+      "column": 9,
+      "reason": "private"
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.uniform_squared_sum",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/StabilityProfileUniqueness.lean",
+      "line": 30,
+      "column": 9,
+      "reason": "private"
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.pushforward_dataPlace_sum",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspendedProduct.lean",
+      "line": 77,
+      "column": 9,
+      "reason": "private"
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.suspension_induced_mem_iff",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspendedProduct.lean",
+      "line": 99,
+      "column": 9,
+      "reason": "private"
+    },
+    {
+      "name": "TuranUniversality.StructuralSuspension.Partition.data_graphs_eq_of_empty",
+      "kind": "theorem",
+      "file": "TuranUniversality/StructuralSuspension/SuspendedProduct.lean",
+      "line": 136,
+      "column": 9,
+      "reason": "private"
+    }
+  ],
+  "names_sha256": "58a664572ad54c9dc0d17e7de653cb3051805f09816b426db720875f7ca3ea59",
+  "baseline": {
+    "commit": "1cb677a87cb4806f36169f5bf32f9e971f281f2d",
+    "modules": 53,
+    "count": 447,
+    "theorems": 370,
+    "names": [
+      "TuranUniversality.FiniteRolePattern.count_inl_suspendMultiset",
+      "TuranUniversality.FiniteRolePattern.graph_pullback_equiv",
+      "TuranUniversality.FiniteRolePattern.inl_mem_suspendMultiset",
+      "TuranUniversality.FiniteRolePattern.root_fiber_card_of_suspension_pattern",
+      "TuranUniversality.FiniteRolePattern.suspendEdge_multiset_map",
+      "TuranUniversality.FiniteRolePattern.suspendMultiset",
+      "TuranUniversality.FiniteRolePattern.suspendMultiset_injective",
+      "TuranUniversality.FiniteRolePattern.suspension",
+      "TuranUniversality.PartitionRounding.fiberSize_precomp_equiv",
+      "TuranUniversality.RGraph.IsExactTransversal",
+      "TuranUniversality.RGraph.IsExactTransversal.subsingleton",
+      "TuranUniversality.RGraph.NoExactTransversal",
+      "TuranUniversality.RGraph.NoExactTransversal.edges_nonempty",
+      "TuranUniversality.RGraph.NoExactTransversal.sumGraph_left",
+      "TuranUniversality.RGraph.clique_four_incident",
+      "TuranUniversality.RGraph.clique_four_noExactTransversal",
+      "TuranUniversality.RGraph.clique_four_suspension_coversPairs",
+      "TuranUniversality.RGraph.clique_four_suspension_hom_factorization",
+      "TuranUniversality.RGraph.clique_four_suspension_hom_injective",
+      "TuranUniversality.RGraph.clique_four_suspension_hom_rigid",
+      "TuranUniversality.RGraph.edgeSymmDifference_pullback",
+      "TuranUniversality.RGraph.edgeSymmDifference_suspension",
+      "TuranUniversality.RGraph.noExactTransversal_of_coversPairs",
+      "TuranUniversality.RGraph.normalizedEditDistance_pullback_equiv",
+      "TuranUniversality.RGraph.root_mem_suspension_edge",
+      "TuranUniversality.RGraph.sumGraphHomEquiv",
+      "TuranUniversality.RGraph.sumGraph_noIsolates",
+      "TuranUniversality.RGraph.sumGraph_weightedHomDensity",
+      "TuranUniversality.RGraph.suspension_coversPairs",
+      "TuranUniversality.RGraph.suspension_hom_data_hom",
+      "TuranUniversality.RGraph.suspension_hom_data_of_incident",
+      "TuranUniversality.RGraph.suspension_hom_factorization",
+      "TuranUniversality.RGraph.suspension_hom_rigid",
+      "TuranUniversality.RGraph.suspension_hom_rigid_of_noIsolates",
+      "TuranUniversality.RGraph.suspension_hom_root_permutation",
+      "TuranUniversality.RGraph.suspension_hom_root_preimage",
+      "TuranUniversality.StructuralSuspension.AdmissibleFamily",
+      "TuranUniversality.StructuralSuspension.AdmissibleFamily.canonical",
+      "TuranUniversality.StructuralSuspension.AdmissibleFamily.edgeless",
+      "TuranUniversality.StructuralSuspension.AdmissibleFamily.of_embedding",
+      "TuranUniversality.StructuralSuspension.AdmissibleFamily.pullback",
+      "TuranUniversality.StructuralSuspension.Canonical",
+      "TuranUniversality.StructuralSuspension.Canonical.blowup",
+      "TuranUniversality.StructuralSuspension.Canonical.edgeless",
+      "TuranUniversality.StructuralSuspension.Canonical.familyFree",
+      "TuranUniversality.StructuralSuspension.Canonical.familyHomFree",
+      "TuranUniversality.StructuralSuspension.Canonical.induced",
+      "TuranUniversality.StructuralSuspension.Canonical.inverseImage",
+      "TuranUniversality.StructuralSuspension.Canonical.of_embedding",
+      "TuranUniversality.StructuralSuspension.Canonical.of_hom",
+      "TuranUniversality.StructuralSuspension.Canonical.polynomial_cap",
+      "TuranUniversality.StructuralSuspension.Canonical.pullback",
+      "TuranUniversality.StructuralSuspension.Canonical.suspension",
+      "TuranUniversality.StructuralSuspension.FamilyCoreFailure",
+      "TuranUniversality.StructuralSuspension.FrameVertex",
+      "TuranUniversality.StructuralSuspension.MassConvergence.Slot",
+      "TuranUniversality.StructuralSuspension.MassConvergence.cap",
+      "TuranUniversality.StructuralSuspension.MassConvergence.cap_eq_product",
+      "TuranUniversality.StructuralSuspension.MassConvergence.cap_mul_nonneg",
+      "TuranUniversality.StructuralSuspension.MassConvergence.cap_mul_pos",
+      "TuranUniversality.StructuralSuspension.MassConvergence.cap_nonneg",
+      "TuranUniversality.StructuralSuspension.MassConvergence.cap_pos",
+      "TuranUniversality.StructuralSuspension.MassConvergence.factor",
+      "TuranUniversality.StructuralSuspension.MassConvergence.factor_and_inner_tendsto",
+      "TuranUniversality.StructuralSuspension.MassConvergence.factor_le_cap",
+      "TuranUniversality.StructuralSuspension.MassConvergence.factor_nonneg",
+      "TuranUniversality.StructuralSuspension.MassConvergence.factor_product",
+      "TuranUniversality.StructuralSuspension.MassConvergence.massVector",
+      "TuranUniversality.StructuralSuspension.MassConvergence.massVector_probability",
+      "TuranUniversality.StructuralSuspension.MassConvergence.massVector_tendsto",
+      "TuranUniversality.StructuralSuspension.MassConvergence.mass_limits",
+      "TuranUniversality.StructuralSuspension.MassConvergence.near_optimal_limits",
+      "TuranUniversality.StructuralSuspension.MassConvergence.slot_card",
+      "TuranUniversality.StructuralSuspension.Partition.AgreeOnEdges",
+      "TuranUniversality.StructuralSuspension.Partition.DataVertex",
+      "TuranUniversality.StructuralSuspension.Partition.EdgeFits",
+      "TuranUniversality.StructuralSuspension.Partition.EdgeFits.congr",
+      "TuranUniversality.StructuralSuspension.Partition.ForcesFailure",
+      "TuranUniversality.StructuralSuspension.Partition.ForcesFailure.mono",
+      "TuranUniversality.StructuralSuspension.Partition.IsCommonFrame",
+      "TuranUniversality.StructuralSuspension.Partition.IsCommonFrame.root_roles_agree",
+      "TuranUniversality.StructuralSuspension.Partition.IsCommonFrame.roots_pinned_by_hom",
+      "TuranUniversality.StructuralSuspension.Partition.Presents",
+      "TuranUniversality.StructuralSuspension.Partition.Presents.completion",
+      "TuranUniversality.StructuralSuspension.Partition.Presents.completion_polynomial_cap",
+      "TuranUniversality.StructuralSuspension.Partition.Presents.dataGraph_free",
+      "TuranUniversality.StructuralSuspension.Partition.Presents.of_hom",
+      "TuranUniversality.StructuralSuspension.Partition.Presents.permute",
+      "TuranUniversality.StructuralSuspension.Partition.Presents.poly_le_completion",
+      "TuranUniversality.StructuralSuspension.Partition.Presents.polynomial_cap",
+      "TuranUniversality.StructuralSuspension.Partition.Presents.precomp",
+      "TuranUniversality.StructuralSuspension.Partition.Role",
+      "TuranUniversality.StructuralSuspension.Partition.UniformCommonFrames",
+      "TuranUniversality.StructuralSuspension.Partition.collapse",
+      "TuranUniversality.StructuralSuspension.Partition.collapse_eq_inl",
+      "TuranUniversality.StructuralSuspension.Partition.collapse_eq_inr",
+      "TuranUniversality.StructuralSuspension.Partition.collapse_eq_map_dataPlace",
+      "TuranUniversality.StructuralSuspension.Partition.collapse_image_of_roots",
+      "TuranUniversality.StructuralSuspension.Partition.collapse_permuteRole",
+      "TuranUniversality.StructuralSuspension.Partition.commonFrame_of_avoiding_pinned_difference",
+      "TuranUniversality.StructuralSuspension.Partition.commonFrame_of_induced_erase",
+      "TuranUniversality.StructuralSuspension.Partition.completion",
+      "TuranUniversality.StructuralSuspension.Partition.completion_idempotent",
+      "TuranUniversality.StructuralSuspension.Partition.completion_polynomial",
+      "TuranUniversality.StructuralSuspension.Partition.completion_polynomial_cap",
+      "TuranUniversality.StructuralSuspension.Partition.completion_polynomial_eq_zero_of_dataMass_eq_zero",
+      "TuranUniversality.StructuralSuspension.Partition.completion_polynomial_normalized",
+      "TuranUniversality.StructuralSuspension.Partition.completion_polynomial_normalized_of_nonneg",
+      "TuranUniversality.StructuralSuspension.Partition.completion_projection",
+      "TuranUniversality.StructuralSuspension.Partition.dataGraph",
+      "TuranUniversality.StructuralSuspension.Partition.dataGraph_isEmbedding",
+      "TuranUniversality.StructuralSuspension.Partition.dataGraph_polynomial_normalized",
+      "TuranUniversality.StructuralSuspension.Partition.dataGraph_polynomial_uniform",
+      "TuranUniversality.StructuralSuspension.Partition.dataGraph_weightedHomDensity_normalized",
+      "TuranUniversality.StructuralSuspension.Partition.dataMass",
+      "TuranUniversality.StructuralSuspension.Partition.dataMass_add_rootMass",
+      "TuranUniversality.StructuralSuspension.Partition.dataMass_eq_sum",
+      "TuranUniversality.StructuralSuspension.Partition.dataMass_le_one",
+      "TuranUniversality.StructuralSuspension.Partition.dataMass_nonneg",
+      "TuranUniversality.StructuralSuspension.Partition.dataMass_pos_of_polynomial_pos",
+      "TuranUniversality.StructuralSuspension.Partition.dataMass_uniform_eq",
+      "TuranUniversality.StructuralSuspension.Partition.dataMass_uniform_mul_card",
+      "TuranUniversality.StructuralSuspension.Partition.dataMass_uniform_pos_iff",
+      "TuranUniversality.StructuralSuspension.Partition.dataOf",
+      "TuranUniversality.StructuralSuspension.Partition.dataOf_card_of_presentationHom",
+      "TuranUniversality.StructuralSuspension.Partition.dataOf_congr",
+      "TuranUniversality.StructuralSuspension.Partition.dataOf_eq_of_image_eq",
+      "TuranUniversality.StructuralSuspension.Partition.dataOf_image",
+      "TuranUniversality.StructuralSuspension.Partition.dataOf_permuteRole",
+      "TuranUniversality.StructuralSuspension.Partition.dataPlace",
+      "TuranUniversality.StructuralSuspension.Partition.dataPlace_eq_inl",
+      "TuranUniversality.StructuralSuspension.Partition.dataPlace_eq_inr",
+      "TuranUniversality.StructuralSuspension.Partition.dataSet",
+      "TuranUniversality.StructuralSuspension.Partition.dataSet_size_tendsto",
+      "TuranUniversality.StructuralSuspension.Partition.dataWeight",
+      "TuranUniversality.StructuralSuspension.Partition.dataWeight_eq",
+      "TuranUniversality.StructuralSuspension.Partition.dataWeight_eq_zero_of_dataMass_eq_zero",
+      "TuranUniversality.StructuralSuspension.Partition.dataWeight_nonneg",
+      "TuranUniversality.StructuralSuspension.Partition.data_role_of_edge_pinned_roots",
+      "TuranUniversality.StructuralSuspension.Partition.data_role_preserved_of_supported_edge",
+      "TuranUniversality.StructuralSuspension.Partition.edge_data_role_preserved",
+      "TuranUniversality.StructuralSuspension.Partition.edges_card_le_failureEdgeBound",
+      "TuranUniversality.StructuralSuspension.Partition.eventually_commonFrame",
+      "TuranUniversality.StructuralSuspension.Partition.eventually_commonFrame_of_completion_bound",
+      "TuranUniversality.StructuralSuspension.Partition.eventually_commonFrame_of_minimum_degree",
+      "TuranUniversality.StructuralSuspension.Partition.eventually_commonFrame_of_minimum_degree_growing",
+      "TuranUniversality.StructuralSuspension.Partition.eventually_commonFrame_of_minimum_links",
+      "TuranUniversality.StructuralSuspension.Partition.eventually_frame_lower_of_near_optimal",
+      "TuranUniversality.StructuralSuspension.Partition.exists_all_role_failure_edges",
+      "TuranUniversality.StructuralSuspension.Partition.exists_all_role_failure_support",
+      "TuranUniversality.StructuralSuspension.Partition.exists_commonFrame",
+      "TuranUniversality.StructuralSuspension.Partition.exists_failure_edges",
+      "TuranUniversality.StructuralSuspension.Partition.exists_failure_edges_of_bound",
+      "TuranUniversality.StructuralSuspension.Partition.exists_failure_support",
+      "TuranUniversality.StructuralSuspension.Partition.exists_lifted_hom_edges",
+      "TuranUniversality.StructuralSuspension.Partition.exists_normalized_presentation_on_certificate",
+      "TuranUniversality.StructuralSuspension.Partition.exists_retained_presentation_extension",
+      "TuranUniversality.StructuralSuspension.Partition.failureEdgeBound",
+      "TuranUniversality.StructuralSuspension.Partition.failureEdgeBound_le",
+      "TuranUniversality.StructuralSuspension.Partition.failure_edge_support_card_le",
+      "TuranUniversality.StructuralSuspension.Partition.hom_projected_comp_of_hom",
+      "TuranUniversality.StructuralSuspension.Partition.hom_projected_iff_edgeFits",
+      "TuranUniversality.StructuralSuspension.Partition.hom_projected_of_hom",
+      "TuranUniversality.StructuralSuspension.Partition.incident_keepVertices_erase",
+      "TuranUniversality.StructuralSuspension.Partition.incident_keepVertices_of_induced",
+      "TuranUniversality.StructuralSuspension.Partition.induced_keepVertices_embedding",
+      "TuranUniversality.StructuralSuspension.Partition.mem_dataOf",
+      "TuranUniversality.StructuralSuspension.Partition.mem_dataSet",
+      "TuranUniversality.StructuralSuspension.Partition.mem_projected",
+      "TuranUniversality.StructuralSuspension.Partition.mem_retainedSet",
+      "TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight",
+      "TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_eq_zero_of_dataMass_eq_zero",
+      "TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_eq_zero_of_not_mem_dataSet",
+      "TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_inner_cap",
+      "TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_inner_cap_all",
+      "TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_probability",
+      "TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_uniform_eq",
+      "TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_uniform_on_data",
+      "TuranUniversality.StructuralSuspension.Partition.normalizedDataWeight_weightedHom_eq_dataGraph",
+      "TuranUniversality.StructuralSuspension.Partition.one_le_failureEdgeBound",
+      "TuranUniversality.StructuralSuspension.Partition.permuteRole",
+      "TuranUniversality.StructuralSuspension.Partition.permuteRole_apply_symm",
+      "TuranUniversality.StructuralSuspension.Partition.permuteRole_eq_data",
+      "TuranUniversality.StructuralSuspension.Partition.permuteRole_inl",
+      "TuranUniversality.StructuralSuspension.Partition.permuteRole_inr",
+      "TuranUniversality.StructuralSuspension.Partition.permuteRole_symm_apply",
+      "TuranUniversality.StructuralSuspension.Partition.polynomial_le_completion",
+      "TuranUniversality.StructuralSuspension.Partition.polynomial_le_mass_factor",
+      "TuranUniversality.StructuralSuspension.Partition.presentation_coordinate_sub_tendsto_zero",
+      "TuranUniversality.StructuralSuspension.Partition.presentation_edgePolynomial_tendsto_of_minimum_links",
+      "TuranUniversality.StructuralSuspension.Partition.presentation_eventually_dataMass_pos",
+      "TuranUniversality.StructuralSuspension.Partition.presentation_eventually_normalizedDataWeight_probability",
+      "TuranUniversality.StructuralSuspension.Partition.presentation_limits",
+      "TuranUniversality.StructuralSuspension.Partition.presentation_mass_deviation_tendsto_zero",
+      "TuranUniversality.StructuralSuspension.Partition.presents_permute_iff",
+      "TuranUniversality.StructuralSuspension.Partition.projected",
+      "TuranUniversality.StructuralSuspension.Partition.projected_completion_eq",
+      "TuranUniversality.StructuralSuspension.Partition.projected_hom_comp_of_hom",
+      "TuranUniversality.StructuralSuspension.Partition.projected_mono",
+      "TuranUniversality.StructuralSuspension.Partition.projected_permuteRole",
+      "TuranUniversality.StructuralSuspension.Partition.projected_subset_of_hom",
+      "TuranUniversality.StructuralSuspension.Partition.projected_support",
+      "TuranUniversality.StructuralSuspension.Partition.pushforward_dataPlace",
+      "TuranUniversality.StructuralSuspension.Partition.pushforward_eq_massWeights",
+      "TuranUniversality.StructuralSuspension.Partition.retainedRetraction",
+      "TuranUniversality.StructuralSuspension.Partition.retainedRetraction_isHom",
+      "TuranUniversality.StructuralSuspension.Partition.retainedRetraction_val",
+      "TuranUniversality.StructuralSuspension.Partition.retainedSet",
+      "TuranUniversality.StructuralSuspension.Partition.retainedSet_card",
+      "TuranUniversality.StructuralSuspension.Partition.retainedSet_card_le",
+      "TuranUniversality.StructuralSuspension.Partition.retainedSet_image",
+      "TuranUniversality.StructuralSuspension.Partition.roles_agree_on_certificate",
+      "TuranUniversality.StructuralSuspension.Partition.roles_pinned_by_certificate",
+      "TuranUniversality.StructuralSuspension.Partition.rootMass",
+      "TuranUniversality.StructuralSuspension.Partition.rootMass_eq_sum",
+      "TuranUniversality.StructuralSuspension.Partition.rootMass_nonneg",
+      "TuranUniversality.StructuralSuspension.Partition.rootMass_uniform_eq",
+      "TuranUniversality.StructuralSuspension.Partition.root_exists_in_edge",
+      "TuranUniversality.StructuralSuspension.Partition.subset_completion",
+      "TuranUniversality.StructuralSuspension.Partition.suspendEdge_image_rootPerm",
+      "TuranUniversality.StructuralSuspension.Partition.suspendedProduct",
+      "TuranUniversality.StructuralSuspension.Partition.suspendedProduct_dataGraph_eq_completion",
+      "TuranUniversality.StructuralSuspension.Partition.suspendedProduct_edit_eq",
+      "TuranUniversality.StructuralSuspension.Partition.suspendedProduct_edit_le",
+      "TuranUniversality.StructuralSuspension.Partition.suspendedProduct_edit_tendsto_zero",
+      "TuranUniversality.StructuralSuspension.Partition.suspensionRole",
+      "TuranUniversality.StructuralSuspension.Partition.suspensionRole_data_count",
+      "TuranUniversality.StructuralSuspension.Partition.suspensionRole_eq_inl",
+      "TuranUniversality.StructuralSuspension.Partition.suspensionRole_eq_inr",
+      "TuranUniversality.StructuralSuspension.Partition.suspensionRole_root_count",
+      "TuranUniversality.StructuralSuspension.Partition.suspension_graph_eq_product",
+      "TuranUniversality.StructuralSuspension.Partition.suspension_rootPerm_isHom",
+      "TuranUniversality.StructuralSuspension.Partition.uniform_commonFrames",
+      "TuranUniversality.StructuralSuspension.Specification",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.Fits",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.compactPhaseHomeomorph",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.continuous_coordinate",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.continuous_profileMap",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.coordinate",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.exists_inner_extremal",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.extremalHomeomorph",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.extremalHomeomorph_apply",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.extremalHomeomorph_symm_apply_coordinate",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.extremalHomeomorph_symm_eq_recoveryProfile",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.extremalProfiles_eq_image",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.extremal_frame_pos",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.extremal_profileMap_injOn",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.frameDataTest",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.frameDataTest_lower",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.frameTest",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.homIndicator_sampleMap",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.isHom_sampleMap_iff",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_frame",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_frame_pos",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_injOn",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_mem_extremal",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_phase_coordinates",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_recovery",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_recovery_ratio",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_separator",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_separator_eq_zero_iff",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_separator_neg_iff",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_separator_pos_iff",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_separator_values",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_suspension",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.profileMap_weightedProfile",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.recoveryProfile",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.recoveryTest",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.roleWeight",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.roleWeight_probability",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.sampleMap",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.sampleMap_eq_fixedRootMap",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.sampleMap_eq_inl",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.sampleMap_image",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.sampleVertex",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.sample_pushforward",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.singleton_extremalProfiles_suspension",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.suspensionTest",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.twoPhases_suspension",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.weightedHomDensity_suspension",
+      "TuranUniversality.StructuralSuspension.SuspensionProfiles.weightedProfile_mem_free",
+      "TuranUniversality.StructuralSuspension.admissibleFamilyBasis",
+      "TuranUniversality.StructuralSuspension.admissibleFamilyBasis_free_of_pairCovered_free",
+      "TuranUniversality.StructuralSuspension.admissibleFamilyBasis_has_edges",
+      "TuranUniversality.StructuralSuspension.admissibleFamilyBasis_spec",
+      "TuranUniversality.StructuralSuspension.admissibleFamilyBasis_spec_finite",
+      "TuranUniversality.StructuralSuspension.admissibleFamily_classMonotone",
+      "TuranUniversality.StructuralSuspension.admissibleFamily_of_extension_canonical",
+      "TuranUniversality.StructuralSuspension.admissibleFamily_of_pairCovered_free",
+      "TuranUniversality.StructuralSuspension.admissibleFamily_suspension",
+      "TuranUniversality.StructuralSuspension.balancedCounts_ratio_tendsto",
+      "TuranUniversality.StructuralSuspension.balancedFrameLower",
+      "TuranUniversality.StructuralSuspension.balancedFrameLower_pos",
+      "TuranUniversality.StructuralSuspension.balancedFrameLower_pos_and_le",
+      "TuranUniversality.StructuralSuspension.bounded_nonadmissibleFamily",
+      "TuranUniversality.StructuralSuspension.canonicalClass",
+      "TuranUniversality.StructuralSuspension.canonicalClass_embeddingClosed",
+      "TuranUniversality.StructuralSuspension.canonicalFamily",
+      "TuranUniversality.StructuralSuspension.canonicalFamily_blowup_free",
+      "TuranUniversality.StructuralSuspension.canonicalFamily_closed_under_homomorphicImage",
+      "TuranUniversality.StructuralSuspension.canonicalFamily_density_eq",
+      "TuranUniversality.StructuralSuspension.canonicalFamily_density_lower",
+      "TuranUniversality.StructuralSuspension.canonicalFamily_density_upper",
+      "TuranUniversality.StructuralSuspension.canonicalFamily_free_iff_canonical_of_card_le",
+      "TuranUniversality.StructuralSuspension.canonicalFamily_free_iff_canonical_of_pairCovered",
+      "TuranUniversality.StructuralSuspension.canonicalFamily_free_iff_homFree",
+      "TuranUniversality.StructuralSuspension.canonicalFamily_free_of_hom",
+      "TuranUniversality.StructuralSuspension.canonicalFamily_free_polynomial_cap",
+      "TuranUniversality.StructuralSuspension.canonicalFamily_has_edges",
+      "TuranUniversality.StructuralSuspension.canonicalFamily_vertexExtendable",
+      "TuranUniversality.StructuralSuspension.canonical_classMonotone",
+      "TuranUniversality.StructuralSuspension.canonical_induced_of_familyFree",
+      "TuranUniversality.StructuralSuspension.canonical_of_familyFree_of_card_le",
+      "TuranUniversality.StructuralSuspension.canonical_of_pairCovered_free",
+      "TuranUniversality.StructuralSuspension.canonical_of_symmetrized_free",
+      "TuranUniversality.StructuralSuspension.canonical_support_of_coversWeightSupport",
+      "TuranUniversality.StructuralSuspension.degree_stable",
+      "TuranUniversality.StructuralSuspension.densityFactor",
+      "TuranUniversality.StructuralSuspension.densityFactor_eq_ratCast",
+      "TuranUniversality.StructuralSuspension.densityFactor_isAlgebraic",
+      "TuranUniversality.StructuralSuspension.densityFactor_le",
+      "TuranUniversality.StructuralSuspension.densityFactor_le_one",
+      "TuranUniversality.StructuralSuspension.densityFactor_lt_one",
+      "TuranUniversality.StructuralSuspension.densityFactor_pos",
+      "TuranUniversality.StructuralSuspension.densityFactor_zero",
+      "TuranUniversality.StructuralSuspension.edgePolynomial_tendsto_of_minimum_links",
+      "TuranUniversality.StructuralSuspension.edge_data_of_pinned_roots",
+      "TuranUniversality.StructuralSuspension.edge_subset_incidentSupport",
+      "TuranUniversality.StructuralSuspension.eventually_canonical_induced",
+      "TuranUniversality.StructuralSuspension.eventually_embedding_avoiding_pinned_difference_and_vertices",
+      "TuranUniversality.StructuralSuspension.eventually_frame_lower_of_profile_approximation",
+      "TuranUniversality.StructuralSuspension.eventually_hom_avoiding_pinned_difference_and_vertices",
+      "TuranUniversality.StructuralSuspension.eventually_hom_avoiding_pinned_difference_and_vertices_uniform",
+      "TuranUniversality.StructuralSuspension.eventually_hom_avoiding_pinned_difference_of_completion",
+      "TuranUniversality.StructuralSuspension.eventually_hom_avoiding_pinned_edges_and_vertices",
+      "TuranUniversality.StructuralSuspension.exists_all_role_failure_support",
+      "TuranUniversality.StructuralSuspension.exists_canonicalFamily_embedding_of_not_canonical",
+      "TuranUniversality.StructuralSuspension.exists_coreLink_suspension_embedding",
+      "TuranUniversality.StructuralSuspension.exists_extension_obstruction_support",
+      "TuranUniversality.StructuralSuspension.exists_familyCoreFailure",
+      "TuranUniversality.StructuralSuspension.exists_incidentSupport",
+      "TuranUniversality.StructuralSuspension.extensionCutoff",
+      "TuranUniversality.StructuralSuspension.extensionCutoff_le_outputCutoff",
+      "TuranUniversality.StructuralSuspension.extensionVertices",
+      "TuranUniversality.StructuralSuspension.extensionVertices_card_le",
+      "TuranUniversality.StructuralSuspension.extensionWitnessBound",
+      "TuranUniversality.StructuralSuspension.extension_mem_canonicalFamily_of_mem_basis",
+      "TuranUniversality.StructuralSuspension.familyObstructionBound",
+      "TuranUniversality.StructuralSuspension.finite_profile_approximation",
+      "TuranUniversality.StructuralSuspension.fixedRootHom",
+      "TuranUniversality.StructuralSuspension.fixedRootMap",
+      "TuranUniversality.StructuralSuspension.fixedRootMap_injective",
+      "TuranUniversality.StructuralSuspension.fixedRootMap_isHom",
+      "TuranUniversality.StructuralSuspension.frame",
+      "TuranUniversality.StructuralSuspension.freeClass",
+      "TuranUniversality.StructuralSuspension.freeClass_homClosed",
+      "TuranUniversality.StructuralSuspension.freeClass_polynomialBound",
+      "TuranUniversality.StructuralSuspension.homomorphicClosure_canonicalFamily",
+      "TuranUniversality.StructuralSuspension.incidentSupport",
+      "TuranUniversality.StructuralSuspension.incidentSupport_card_le",
+      "TuranUniversality.StructuralSuspension.massWeights",
+      "TuranUniversality.StructuralSuspension.massWeights_l1_balanced",
+      "TuranUniversality.StructuralSuspension.massWeights_probability",
+      "TuranUniversality.StructuralSuspension.mem_admissibleFamilyBasis",
+      "TuranUniversality.StructuralSuspension.mem_canonicalFamily",
+      "TuranUniversality.StructuralSuspension.mem_extensionVertices_of_frame",
+      "TuranUniversality.StructuralSuspension.mem_outputFamily",
+      "TuranUniversality.StructuralSuspension.near_extremal_canonical_presentation",
+      "TuranUniversality.StructuralSuspension.near_extremal_suspended_product",
+      "TuranUniversality.StructuralSuspension.noncanonical_extension_induced_of_certificates",
+      "TuranUniversality.StructuralSuspension.not_canonical_of_nonadmissible_extension",
+      "TuranUniversality.StructuralSuspension.numberedSuspension",
+      "TuranUniversality.StructuralSuspension.numberedSuspensionCounts",
+      "TuranUniversality.StructuralSuspension.numberedSuspensionCounts_balanced",
+      "TuranUniversality.StructuralSuspension.numberedSuspensionWeight",
+      "TuranUniversality.StructuralSuspension.numberedSuspensionWeight_probability",
+      "TuranUniversality.StructuralSuspension.optimum",
+      "TuranUniversality.StructuralSuspension.optimum_eq",
+      "TuranUniversality.StructuralSuspension.optimum_nonneg",
+      "TuranUniversality.StructuralSuspension.optimum_pos",
+      "TuranUniversality.StructuralSuspension.ordinary_structural_approximation",
+      "TuranUniversality.StructuralSuspension.outputCutoff",
+      "TuranUniversality.StructuralSuspension.outputFamily",
+      "TuranUniversality.StructuralSuspension.outputFamily_density_eq",
+      "TuranUniversality.StructuralSuspension.outputFamily_density_factor",
+      "TuranUniversality.StructuralSuspension.outputFamily_density_formula",
+      "TuranUniversality.StructuralSuspension.outputFamily_density_isAlgebraic",
+      "TuranUniversality.StructuralSuspension.outputFamily_density_lt_one",
+      "TuranUniversality.StructuralSuspension.outputFamily_density_mem_Ioo",
+      "TuranUniversality.StructuralSuspension.outputFamily_density_pos",
+      "TuranUniversality.StructuralSuspension.outputFamily_density_zero_roots",
+      "TuranUniversality.StructuralSuspension.outputFamily_has_edges",
+      "TuranUniversality.StructuralSuspension.outputFamily_specification",
+      "TuranUniversality.StructuralSuspension.output_vertexExtendable",
+      "TuranUniversality.StructuralSuspension.pairCutoff_le_outputCutoff",
+      "TuranUniversality.StructuralSuspension.productWeight_fixedRootMap",
+      "TuranUniversality.StructuralSuspension.productWeight_sumMap",
+      "TuranUniversality.StructuralSuspension.recoveryData",
+      "TuranUniversality.StructuralSuspension.recoveryData_noExactTransversal",
+      "TuranUniversality.StructuralSuspension.recoveryData_noIsolates",
+      "TuranUniversality.StructuralSuspension.replacementFrameLower",
+      "TuranUniversality.StructuralSuspension.replacementFrameLower_pos",
+      "TuranUniversality.StructuralSuspension.root_replacement_pinned",
+      "TuranUniversality.StructuralSuspension.separatorFactor",
+      "TuranUniversality.StructuralSuspension.separatorFactor_pos",
+      "TuranUniversality.StructuralSuspension.small_nonadmissibleFamily_subgraph",
+      "TuranUniversality.StructuralSuspension.stableWithPattern_finite_carrier",
+      "TuranUniversality.StructuralSuspension.stableWithPattern_finite_carrier_of_pos",
+      "TuranUniversality.StructuralSuspension.stableWithPattern_suspension",
+      "TuranUniversality.StructuralSuspension.structural_suspension",
+      "TuranUniversality.StructuralSuspension.subset_extensionVertices",
+      "TuranUniversality.StructuralSuspension.subset_incidentSupport",
+      "TuranUniversality.StructuralSuspension.suspendEdge_image_fixedRootMap",
+      "TuranUniversality.StructuralSuspension.suspendEdge_image_sumMap",
+      "TuranUniversality.StructuralSuspension.suspensionHomEquiv",
+      "TuranUniversality.StructuralSuspension.suspensionHomEquiv_apply",
+      "TuranUniversality.StructuralSuspension.suspension_factorial_le",
+      "TuranUniversality.StructuralSuspension.suspension_sumMap_isHom",
+      "TuranUniversality.StructuralSuspension.symmetrized_stable",
+      "TuranUniversality.StructuralSuspension.uniform_mass_tendsto_zero_of_card_bounded",
+      "TuranUniversality.StructuralSuspension.vertexExtendable_of_uniform_commonFrames",
+      "TuranUniversality.StructuralSuspension.weightedHomDensity_balanced_frame_lower",
+      "TuranUniversality.StructuralSuspension.weightedHomDensity_clique_lower",
+      "TuranUniversality.StructuralSuspension.weightedHomDensity_completion_abs_sub_le",
+      "TuranUniversality.StructuralSuspension.weightedHomDensity_completion_sub_tendsto_zero",
+      "TuranUniversality.StructuralSuspension.weightedHomDensity_inverseImage_massWeights",
+      "TuranUniversality.StructuralSuspension.weightedHomDensity_massWeights_abs_sub_le",
+      "TuranUniversality.StructuralSuspension.weightedHomDensity_recoveryData",
+      "TuranUniversality.StructuralSuspension.weightedHomDensity_recovery_quotient",
+      "TuranUniversality.StructuralSuspension.weightedHomDensity_recovery_ratio",
+      "TuranUniversality.StructuralSuspension.weightedHomDensity_recovery_ratio_of_frame_ne_zero",
+      "TuranUniversality.StructuralSuspension.weightedHomDensity_recovery_suspension",
+      "TuranUniversality.StructuralSuspension.weightedHomDensity_suspension_balanced",
+      "TuranUniversality.StructuralSuspension.weightedHomDensity_suspension_fixedRoot_lower",
+      "TuranUniversality.StructuralSuspension.weightedHomDensity_suspension_massWeights",
+      "TuranUniversality.StructuralSuspension.weightedHomDensity_suspension_separator",
+      "TuranUniversality.StructuralSuspension.weightedHomDensity_suspension_separator_pos_iff",
+      "TuranUniversality.StructuralSuspension.weightedHomDensity_tetrahedron_balanced",
+      "TuranUniversality.StructuralSuspension.weightedHomDensity_tetrahedron_balanced_lower",
+      "TuranUniversality.StructuralSuspension.weightedHomDensity_tetrahedron_balanced_pos",
+      "TuranUniversality.StructuralSuspension.weightedHomDensity_tetrahedron_balanced_pos_iff",
+      "TuranUniversality.StructuralSuspension.weightedHomDensity_tetrahedron_lower",
+      "TuranUniversality.StructuralSuspension.weightedHomDensity_tetrahedron_suspension_lower",
+      "TuranUniversality.StructuralSuspension.weightedHomDensity_tetrahedron_suspension_pos",
+      "TuranUniversality.StructuralSuspension.weighted_edge_lower_of_minimum_links",
+      "TuranUniversality.Uniformity.extensionBound_mono"
+    ],
+    "names_sha256": "93cb4ac16e7b4daa065faf8f90b023c0fb52b6087bd4e6abf39d275923bcff1a",
+    "inventory_file": "docs/verification/structural-suspension-2026-12-09/v5-suspension-audit-expected.json",
+    "inventory_sha256": "076b37b81706a128ee60539c4a1e2180a71e13e8297dfb75340a0863f3f74877",
+    "driver_file": "V5StructuralAxioms.lean",
+    "driver_sha256": "be9ddfcd2a62696427c363be3d8fb2fcefae2e4a8d4e1a25678c4680391086ef"
+  },
+  "baseline_covered": 447,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "explicitly named public declarations; target specification is not a proof",
+  "generator_sha256": "4ea8cff2d8442bb28158d427ea20f11a36aef3afa98058f24fbd4cf046c6745a",
+  "parser_file": "docs/verification/v5-time-energy-phase-2026-12-10/prepare-v5-time-energy-phase-audit.py",
+  "parser_sha256": "33bd09f97c9916bbf3e8a726cc81ee7604239fba63d790efec227b2dbc8546d1",
+  "preservation_sha256": "15135191526f3eedc5829674495ceffcb75680280d85930cbda30036c21f55a2",
+  "driver": {
+    "file": "V5StructuralAxioms.lean",
+    "sha256": "efa5fb64de4a9da07e738c9f0f764aa9d9be9656749f44a117920e156d2b2d78"
+  }
+}

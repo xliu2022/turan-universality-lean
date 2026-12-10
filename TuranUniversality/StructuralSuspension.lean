@@ -54,5 +54,10 @@ public import TuranUniversality.StructuralSuspension.UniformReplacement
 public import TuranUniversality.StructuralSuspension.VertexExtension
 public import TuranUniversality.StructuralSuspension.WitnessSupport
 
+public import TuranUniversality.StructuralSuspension.ExactPhaseTransfer
+public import TuranUniversality.StructuralSuspension.StabilityProfileUniqueness
+public import TuranUniversality.StructuralSuspension.V5SemanticTransfer
 /-! V5 structural suspension: all four conclusions are proved in `Main`.
-The remaining V5 three-uniform structural base is a separate construction. -/
+Exact phase coordinates and the independent V5 fixed-rank specification are
+now transferred from explicit three-uniform base data by `V5SemanticTransfer`.
+Constructing that base and proving encoded effectivity remain separate obligations. -/

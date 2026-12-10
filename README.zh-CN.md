@@ -1,5 +1,19 @@
 # Turing Universality in Hypergraph Turán Theory
 
+
+## 最新接续：实际评分与合法计算圆柱（2026-12-10）
+
+验证结果：三个 V5 入口构建通过（3,700 jobs），全部 3,654 项公开声明通过标准公理审计；741 个 Lean 源文件扫描通过，新模块无警告、无新增证明空洞；700 个受保护旧 Lean 文件逐字节保留。构建范围与未重跑的项目见详细报告。
+
+
+**加强版 Theorem 1.3 仍未完整形式化。** 现已把原图真实分数、七项实际缺陷、完整有效网络、嵌入原图的等宽初始到终端圆柱以及有限窗口表的合法性接成一条经过 Lean 编译的推导链。实际竖直六倍估计、总八倍估计、真实端口存在与质量下界都已证明。最高入口是 `StructuralScoreCylinder.phase_and_legal_cylinder_of_positive_score`；它继续明确保留全声明、宏观上界、内层立方上界和根块质量等条件。
+
+交换方块、水平边界标志、一般有限转移窗口及所有截断输入前缀都已经实际编译。新 `StructuralInputCylinder` 从真实初始行读取输入，并证明行宽严格大于输入长度加二。指定通用机器与同步器的正确性、规范历史及停机等价尚缺。
+
+独立 V5 目标现准确涵盖所有 `r ≥ 3`、内层有理阈值、外层代数阈值、两个测试的精确坐标及原顶点编辑稳定性；完整三均匀语义结论向所有更高秩的转移也已接通。三均匀完整数值/极值分类、稳定性及编码原始递归性质仍需完成。
+
+详见[本轮详细报告](docs/v5-causal-cylinder-2026-12-10.md)、[独立范围审查](docs/v5-causal-cylinder-scope-2026-12-10.md)和[统一验证记录](docs/verification/v5-causal-cylinder-2026-12-10/)。以下旧进展属于各历史检查点，不代表本轮仍有相同缺口。
+
 本项目把论文 **Theorems 1.1、1.2、1.3** 整理为一个独立的 Palomar 提交项目。
 形式化作者及维护者为 **Xizhi Liu**；数学原论文作者为 **Heng Li、Xizhi Liu**。
 公开仓库：[xliu2022/turan-universality-lean](https://github.com/xliu2022/turan-universality-lean)。
@@ -26,7 +40,7 @@ hypergraph Turán theory*，采用所提供的 2026 年 11 月 8 日 V4 稿件�
 
 该检查点统一构建 3,617 jobs 通过；三均匀部分 2,229 项、升阶部分 447 项公开声明的公理审计全部通过，新增模块无警告。上轮 179 个三均匀模块和 53 个升阶模块逐字节不变。此前几个阶段的完整报告分别见[实际根图编译](docs/v5-rooted-compiler-2026-12-10.md)及[内层禁图与普通根消去](docs/v5-complete-rooted-2026-12-10.md)。
 
-**当前已验证更新（2026-12-10）：** 本轮新增 27 个模块、356 条 theorem 声明和 519 项公开声明，将具体物理局部规则接到真实 H/V 箭头、相位匹配和四点结构。相位实际缺陷小于 `a³/(8v)` 时，从真实禁图避免推出四点组件及严格半质量界；零相位缺陷时，整个相位域的非零权重集中在这四点。两个真实 `Fin 4` 模板、带根块权重的实际缺陷公式及交换对称也已构造和证明。见[本轮物理规则、相位与终止路径报告](docs/v5-physical-grammar-phase-2026-12-10.md)和[独立范围审查](docs/v5-physical-grammar-phase-scope-2026-12-10.md)。
+**上轮已验证更新（2026-12-10，`1cb677a`）：** 当轮新增 27 个模块、356 条 theorem 声明和 519 项公开声明，将具体物理局部规则接到真实 H/V 箭头、相位匹配和四点结构。相位实际缺陷小于 `a³/(8v)` 时，从真实禁图避免推出四点组件及严格半质量界；零相位缺陷时，整个相位域的非零权重集中在这四点。两个真实 `Fin 4` 模板、带根块权重的实际缺陷公式及交换对称也已构造和证明。见[本轮物理规则、相位与终止路径报告](docs/v5-physical-grammar-phase-2026-12-10.md)和[独立范围审查](docs/v5-physical-grammar-phase-scope-2026-12-10.md)。
 
 实际有效网络的 forward gate 已完成：能量小于 `a³/(8v)` 时，全部可达点权重超过 `a/2`，必需关联不缺失，也没有含向前时间边的可达有向圈。`StructuralCausalTermination.phase_and_terminal_of_small_defect` 将真实根图避免、相位阈值和有效能量阈值接到一条从实际 seed 到真正 terminal master 的简单时间路径，每一步都有原图完整四边时间证书。`StructuralHorizontalEnergy.horizontal_defect_le` 从实际编译图提取准确类型域的 Jc/Rc，证明完整水平能量界；派生 attachment 的完整缺陷估计也已证明。
 
