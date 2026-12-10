@@ -23,7 +23,7 @@ namespace TuranUniversality.StructuralThree.GuardedRootClone
 
 universe u v
 variable {Roots : Type u} {Data : Type v}
-  [Fintype Roots] [Fintype Data] [DecidableEq Roots] [DecidableEq Data]
+  [DecidableEq Data]
 
 /-- Collapse the chosen endpoint set, fixing every named root. -/
 def collapse (U : Finset Data) (picked : Data) : Roots ⊕ Data → Roots ⊕ Data
@@ -34,12 +34,14 @@ def collapse (U : Finset Data) (picked : Data) : Roots ⊕ Data → Roots ⊕ Da
     collapse U picked (Sum.inl i) = Sum.inl i := rfl
 
 @[simp] theorem collapse_data_mem (U : Finset Data) (picked a : Data)
-    (ha : a ∈ U) : collapse U picked (Sum.inr a) = Sum.inr picked := by
+    (ha : a ∈ U) : collapse (Roots := Roots) U picked (Sum.inr a) = Sum.inr picked := by
   simp [collapse, ha]
 
 @[simp] theorem collapse_data_not_mem (U : Finset Data) (picked a : Data)
-    (ha : a ∉ U) : collapse U picked (Sum.inr a) = Sum.inr a := by
+    (ha : a ∉ U) : collapse (Roots := Roots) U picked (Sum.inr a) = Sum.inr a := by
   simp [collapse, ha]
+
+variable [Fintype Roots] [Fintype Data] [DecidableEq Roots]
 
 /-- Every new edge is the exact pullback of one actual outer edge. -/
 noncomputable def graph (G : RGraph (Roots ⊕ Data) 3)
@@ -79,7 +81,8 @@ theorem graph_atMostOne (G : RGraph (Roots ⊕ Data) 3)
   obtain ⟨a', ha', rfl⟩ := Finset.mem_image.mp haU
   obtain ⟨b', hb', rfl⟩ := Finset.mem_image.mp hbU
   have hinj := (graph_hom G U picked).injOn_edge he
-  have hsame : collapse U picked (Sum.inr a') = collapse U picked (Sum.inr b') := by
+  have hsame : collapse (Roots := Roots) U picked (Sum.inr a') =
+      collapse U picked (Sum.inr b') := by
     simp [collapse, ha', hb']
   exact hinj ha hb hsame
 

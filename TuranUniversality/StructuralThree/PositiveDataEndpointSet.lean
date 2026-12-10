@@ -7,9 +7,10 @@ public import TuranUniversality.StructuralThree.CleanedProtectedReduction
 /-!
 # The exact data endpoint set for cleaned protected sampling
 
-The code of an inner endpoint must have a positive inner-edge certificate
-with two private partners.  This module extracts precisely that set as
-an actual finite set of data vertices, for use by the typed root-row clone.
+The auxiliary positive-weight witness predicate requires an inner-edge
+certificate with two positive-weight private partners. This module extracts
+precisely those endpoints as an actual finite set of data vertices for the
+typed root-row clone. Unweighted inner-edge certificates need no cleaning.
 It also proves the exact membership equivalence: no extra certificate
 assumption is needed once the carrier comes from this set.
 -/
@@ -57,6 +58,25 @@ theorem cleaned_edge_subset
           ⟨e, he, hv⟩)
     exact hva.symm ▸ hvpos
   exact Finset.mem_image.mpr ⟨a, (mem_endpoints_iff J x a).mpr hpos, hva⟩
+
+/-- The data presentation of the cleaned endpoint set has exactly the
+same vertices as the original sum-type endpoint set.  The assumption that
+inner edges contain only data vertices rules out any missing root endpoint. -/
+theorem image_endpoints
+    (J : RGraph (Roots ⊕ Data) 3) (x : Roots ⊕ Data → ℝ)
+    (U : Finset Data) (hJ : ∀ e ∈ J.edges, e ⊆ U.image Sum.inr) :
+    (endpoints J x).image Sum.inr =
+      InnerEndpoints.endpoints (PositiveInnerCleaning.graph J x) := by
+  classical
+  ext v
+  constructor
+  · intro hv
+    obtain ⟨a, ha, rfl⟩ := Finset.mem_image.mp hv
+    simpa only [endpoints, Finset.mem_toRight] using ha
+  · intro hv
+    obtain ⟨e, he, hve⟩ :=
+      (InnerEndpoints.mem_endpoints (PositiveInnerCleaning.graph J x) v).mp hv
+    exact cleaned_edge_subset J x U hJ e he hve
 
 /-- The cleaned positive endpoint set is contained in the original
 allowed data set, so outer independence is inherited. -/

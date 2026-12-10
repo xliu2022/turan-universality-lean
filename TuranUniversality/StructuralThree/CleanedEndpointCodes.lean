@@ -23,8 +23,9 @@ variable {Roots : Type u} {Data : Type v} {Kind : Type w}
   [Fintype Roots] [Fintype Data]
 
 /-- Every cleaned inner endpoint has exactly the selected endpoint's
-entire candidate set after row cloning.  No declaration is arbitrarily
-assigned to an ambiguous endpoint. -/
+entire candidate set after row cloning.  This set is determined by the
+selected endpoint's actual root links.  It need not equal the old candidate
+set of the endpoint being overwritten. -/
 theorem candidates_after_cloning
     [Fintype Kind] [DecidableEq Kind]
     (E : Kind → Finset (Finset Roots))

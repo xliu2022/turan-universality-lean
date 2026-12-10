@@ -23,20 +23,6 @@ public import TuranUniversality.StructuralThree.ProtectedActiveRigidity
 public import TuranUniversality.StructuralThree.InnerEndpoints
 public import TuranUniversality.StructuralThree.GuardedReductionBridge
 public import TuranUniversality.StructuralThree.GuardedRootCode
-
-/-! Verified finite codes, actual declared/ambiguous graph scores, root
-averaging, explicit fine localization, the unique positive macro maximizer,
-its actual second-derivative bound, quantitative macro stability, algebraicity,
-executable rational approximations with prescribed dyadic error, actual
-ambiguity deletion with logarithmic gain for both inner support branches,
-global mass deficits, and the physical equality structure in the V5
-three-uniform base. Finite random endpoint selection and uncovered-pair
-merging now retain the actual normalized inner graph, preserve outer-score
-and category expectations, and transfer linear and cubic deficits. Active-first
-merging has an exact third-moment gain. The concrete guarded grammar, its
-legality under these operations, the limiting passage, and the final structural
-classification remain separate obligations. -/
-
 public import TuranUniversality.StructuralThree.GuardedOneEndpoint
 public import TuranUniversality.StructuralThree.PositiveInnerEndpoint
 public import TuranUniversality.StructuralThree.PositiveInnerCleaning
@@ -48,11 +34,32 @@ public import TuranUniversality.StructuralThree.GuardedRowCloneScore
 public import TuranUniversality.StructuralThree.CleanedEndpointCodes
 public import TuranUniversality.StructuralThree.RootShadowEndpointBridge
 public import TuranUniversality.StructuralThree.RootedCleanedReduction
-
-/-! Draft continuation (pending compilation): exact fiber weights for literal
-row cloning, expected outer score with actual cloned edges, preserved cleaned
-inner hom-freeness and endpoint legality, and the elementary two-phase
-four-port matching dichotomy. -/
 public import TuranUniversality.StructuralThree.GuardedFiberWeights
 public import TuranUniversality.StructuralThree.GuardedCloneExpectation
 public import TuranUniversality.StructuralThree.FourPortPhase
+
+public import TuranUniversality.StructuralThree.ProtectedWeightExpansion
+public import TuranUniversality.StructuralThree.ProtectedTerminalExpansion
+public import TuranUniversality.StructuralThree.GuardedReducedSupport
+public import TuranUniversality.StructuralThree.EndpointPatternLegality
+public import TuranUniversality.StructuralThree.EndpointUnmarkedReduction
+public import TuranUniversality.StructuralThree.EndpointProtectedReduction
+
+/-! Finite codes, actual declared/ambiguous graph scores, root averaging,
+fine localization, macro uniqueness, algebraicity, rational approximation,
+ambiguity deletion, and physical equality structure in the V5 three-uniform
+base. Finite endpoint selection and uncovered-pair merging retain the inner
+decoration and preserve outer-score and coordinate expectations.
+
+The guarded continuation connects actual row-clone graphs to the pooled
+weights, proves positive outer/marked-endpoint pattern closure and cleaning,
+and identifies the exact expected polynomial of the actual union graph.
+Weight-independent endpoint legality now permits the entire original inner
+graph to be retained. Each terminal coarse state has an actual legal
+expansion with the same score; reducedness holds after pooling the payload.
+The four-port result classifies complete two-by-two matchings. It does not
+establish that small physical deficit forces completion.
+
+The concrete rooted/typed causal grammar, the limiting passage, computational
+core extraction, completed-profile uniqueness, and final structural
+classification remain separate obligations. -/

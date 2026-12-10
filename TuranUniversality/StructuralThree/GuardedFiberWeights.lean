@@ -62,7 +62,7 @@ theorem carrier_weight (x : Roots ⊕ Data → ℝ) (U : Finset Data)
   calc
     _ = ∑ a ∈ U, x (Sum.inr a) := by
       rw [fiber_sum_ite, Fintype.sum_sum_type]
-      simp [GuardedRootClone.collapse, hmem, Finset.sum_filter]
+      simp [GuardedRootClone.collapse, hmem]
     _ = RandomClone.mass x (U.image Sum.inr) := by
       unfold RandomClone.mass
       rw [Finset.sum_image (fun a _ b _ h => Sum.inr.inj h)]
@@ -126,7 +126,7 @@ theorem pushforward_eq_cloneWeights (x : Roots ⊕ Data → ℝ)
             (Finset.mem_image.mpr ⟨b, hb, rfl⟩)
             (by exact fun h => hbp (Sum.inr.inj h))).symm
       · rw [exterior_weight x U picked b hp hb]
-        have hnot : Sum.inr b ∉ U.image Sum.inr := by
+        have hnot : (Sum.inr b : Roots ⊕ Data) ∉ U.image Sum.inr := by
           intro h
           obtain ⟨a, ha, hab⟩ := Finset.mem_image.mp h
           exact hb ((Sum.inr.inj hab) ▸ ha)

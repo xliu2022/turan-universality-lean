@@ -61,8 +61,9 @@ noncomputable def candidates [Fintype Kind] [DecidableEq Kind]
   classical
   exact Finset.univ.filter (CodeCompatible E G a)
 
-/-- In particular, copying a row does not convert an ambiguous code into a
-singleton declaration or introduce an illegal code. -/
+/-- Every copied endpoint has exactly the candidate set of the selected old
+row. In particular, ambiguity is preserved when the selected row is ambiguous.
+The candidate set need not agree with the endpoint's own pre-cloning code. -/
 theorem candidateSets_cloned [Fintype Kind] [DecidableEq Kind]
     (E : Kind → Finset (Finset Roots))
     (G : RGraph (Roots ⊕ Data) 3) (U : Finset Data)

@@ -9,6 +9,10 @@ public import TuranUniversality.StructuralThree.GuardedOneEndpoint
 /-!
 # Positive private inner-edge certificates
 
+Here positivity refers to vertex weights. This is an auxiliary weighted
+witness predicate; the manuscript's positive forbidden patterns only
+specify present edges and do not require positive vertex weights.
+
 An outer forbidden core may have one distinguished position which is
 certified to be an inner endpoint by an additional inner edge.  The two
 other vertices of this inner edge are PRIVATE partners, not guarded
@@ -72,6 +76,7 @@ theorem PositiveEndpointFree.of_support_subset
 
 namespace GuardedRootClone
 
+omit [Fintype Roots] [Fintype Data] [DecidableEq Roots] in
 /-- All core positions keep positive mass under the collapse, provided
 its chosen endpoint already has positive mass. -/
 theorem collapse_positive (x : Roots ⊕ Data → ℝ)

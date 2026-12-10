@@ -9,10 +9,13 @@ public import TuranUniversality.StructuralThree.FiniteDecoratedReduction
 /-!
 # Positive forbidden witnesses on a weighted finite model
 
-The forbidden core of V5 is a *positive* pattern: failure can be witnessed
-by a finite set of present edges on positive-mass vertices.  The family is
-understood homomorphically (equivalently, all overlap quotients are included
-in its ordinary forbidden basis).
+This auxiliary predicate tests finite present-edge patterns only on vertices
+of positive weight. The family is understood homomorphically (equivalently,
+all overlap quotients are included in its ordinary forbidden basis).
+
+In the manuscript, a positive pattern means a pattern witnessed by present
+edges, regardless of vertex weights. The separate `EndpointPatternLegality`
+module uses that weight-independent finite interpretation.
 
 The following assertions do not silently cover forbidden nonedges.  Guarded
 nonedges in the readback signature must be handled separately.

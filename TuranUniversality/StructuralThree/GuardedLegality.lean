@@ -9,10 +9,11 @@ public import TuranUniversality.StructuralThree.ProtectedRandomReduction
 /-!
 # Actual positive-grammar closure for protected sampling and merging
 
-Every positive forbidden witness is a finite edge-preserving map whose
-vertices all have positive mass. The guarded V5 grammar must be encoded as
-such positive forbidden witnesses (including its overlap quotients) before
-this theorem yields closure of the concrete family.
+In this auxiliary weighted predicate, a forbidden witness is a finite
+edge-preserving map whose image vertices all have positive mass. The results
+prove closure on that positive support, with all overlap quotients included.
+They do not themselves rule out witnesses through zero-weight vertices;
+`EndpointPatternLegality` treats the weight-independent finite rules.
 
 Unlike an analytic inequality, these statements concern the *actual*
 forbidden patterns on the weighted finite host, without assuming that

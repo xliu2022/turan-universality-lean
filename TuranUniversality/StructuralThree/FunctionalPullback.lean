@@ -72,7 +72,7 @@ theorem functionalPullback_fixed_edge_iff (G : RGraph V r)
   have himage : e.image f = e := by
     calc
       e.image f = e.image id := Finset.image_congr (fun v hv => hfix v hv)
-      _ = e := Finset.image_id
+      _ = e := by simp
   rw [G.mem_functionalPullback f e, himage]
   exact ⟨fun h => h.2, fun he => ⟨G.uniform e he, he⟩⟩
 

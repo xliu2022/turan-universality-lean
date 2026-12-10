@@ -11,8 +11,9 @@ public import TuranUniversality.StructuralThree.GuardedLegality
 The finite forbidden list is an arbitrary input F.  Its *ordinary* finite
 basis is the homomorphic closure Q(F), and legality is ordinary avoidance
 on the actual strictly-positive support graph.  This formulation is
-intended for the positive guarded grammar once its finite patterns are
-explicitly generated.  It does not by itself generate the V5 grammar.
+an auxiliary weighted-support formulation. It does not by itself generate
+the V5 grammar or exclude forbidden witnesses through zero-weight vertices.
+`EndpointPatternLegality` supplies the weight-independent finite predicate.
 -/
 
 namespace TuranUniversality.StructuralThree.GuardedReductionBridge

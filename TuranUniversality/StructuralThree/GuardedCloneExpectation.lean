@@ -64,6 +64,7 @@ theorem outer_score_expectation_of_shadow
     ((RootShadowEndpointBridge.shadowIndependent_iff_atMostOne G houter U).1 hind)
     hmass
 
+omit [Fintype Roots] [Fintype Data] in
 /-- Actual hom-free inner graphs remain hom-free when zero-weight inner
 edges are removed: the inclusion map on the *same* vertex set is a hom. -/
 theorem homFree_clean_inner
@@ -78,6 +79,7 @@ theorem homFree_clean_inner
   rintro ⟨f, hf⟩
   exact h ⟨f, hi.comp hf⟩
 
+omit [Fintype Roots] [Fintype Data] in
 /-- The cleaned inner endpoint set inherits the original root-shadow
 independence.  This is the exact `AtMostOne` premise for the sampler. -/
 theorem cleaned_endpoint_shadowIndependent

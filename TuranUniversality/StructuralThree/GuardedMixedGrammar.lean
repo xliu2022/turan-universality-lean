@@ -8,10 +8,12 @@ public import TuranUniversality.StructuralThree.GuardedLegality
 /-!
 # Two positive classes of forbidden patterns: outer and marked-endpoint
 
-The usual positive grammar forbids maps of finite outer graphs.  The V5
-protected construction also uses an outer core with ONE inner endpoint
-certificate, whose private partners may lie outside the fully guarded
-outer core.  These are separate kinds of positive witnesses.
+This auxiliary weighted grammar forbids maps supported on vertices with
+strictly positive weights. The protected construction also uses an outer
+core with ONE inner endpoint certificate, whose private partners may lie
+outside the fully guarded outer core. These are separate kinds of witnesses.
+The manuscript's term "positive pattern" instead means a pattern specifying
+present edges; it does not impose strict positivity of vertex weights.
 
 `PositiveMixedLegal` is their exact finite semantic combination.  Unlike
 an arbitrary homomorphism into `G ∪ J`, it respects the outer/inner edge

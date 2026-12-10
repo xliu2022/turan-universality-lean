@@ -1,6 +1,6 @@
 module
 
-public import TuranUniversality.StructuralThree.GuardedCloneExpectation
+public import Mathlib.Data.Bool.Basic
 
 @[expose] public section
 

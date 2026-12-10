@@ -22,6 +22,9 @@ public import TuranUniversality.StructuralThree.AmbiguousScore
 public import TuranUniversality.StructuralThree.AmbiguousSubgraphDeletion
 public import TuranUniversality.StructuralThree.CappedCoarse
 public import TuranUniversality.StructuralThree.CappedFineLocalization
+public import TuranUniversality.StructuralThree.CleanGuardedCloning
+public import TuranUniversality.StructuralThree.CleanedEndpointCodes
+public import TuranUniversality.StructuralThree.CleanedProtectedReduction
 public import TuranUniversality.StructuralThree.CoarseEnvelope
 public import TuranUniversality.StructuralThree.CodeCandidates
 public import TuranUniversality.StructuralThree.CorrectionBounds
@@ -32,6 +35,9 @@ public import TuranUniversality.StructuralThree.DeclaredInnerSupport
 public import TuranUniversality.StructuralThree.DecoratedMerge
 public import TuranUniversality.StructuralThree.DeletionBarrier
 public import TuranUniversality.StructuralThree.EdgeLoss
+public import TuranUniversality.StructuralThree.EndpointPatternLegality
+public import TuranUniversality.StructuralThree.EndpointProtectedReduction
+public import TuranUniversality.StructuralThree.EndpointUnmarkedReduction
 public import TuranUniversality.StructuralThree.FineLocalization
 public import TuranUniversality.StructuralThree.FiniteCloneLaw
 public import TuranUniversality.StructuralThree.FiniteDecoratedReduction
@@ -39,9 +45,22 @@ public import TuranUniversality.StructuralThree.FiniteLawAttach
 public import TuranUniversality.StructuralThree.FiniteLawConstruction
 public import TuranUniversality.StructuralThree.FiniteLawTransfer
 public import TuranUniversality.StructuralThree.FiniteReductionLaw
+public import TuranUniversality.StructuralThree.FourPortPhase
+public import TuranUniversality.StructuralThree.FunctionalPullback
 public import TuranUniversality.StructuralThree.GeneralAmbiguityDeficit
 public import TuranUniversality.StructuralThree.GeneralAmbiguityDeletion
 public import TuranUniversality.StructuralThree.GraphDeletionDerivative
+public import TuranUniversality.StructuralThree.GuardedCloneExpectation
+public import TuranUniversality.StructuralThree.GuardedCore
+public import TuranUniversality.StructuralThree.GuardedFiberWeights
+public import TuranUniversality.StructuralThree.GuardedLegality
+public import TuranUniversality.StructuralThree.GuardedMixedGrammar
+public import TuranUniversality.StructuralThree.GuardedOneEndpoint
+public import TuranUniversality.StructuralThree.GuardedReducedSupport
+public import TuranUniversality.StructuralThree.GuardedReductionBridge
+public import TuranUniversality.StructuralThree.GuardedRootClone
+public import TuranUniversality.StructuralThree.GuardedRootCode
+public import TuranUniversality.StructuralThree.GuardedRowCloneScore
 public import TuranUniversality.StructuralThree.InnerEndpoints
 public import TuranUniversality.StructuralThree.InnerGapEnvelope
 public import TuranUniversality.StructuralThree.InnerNormalization
@@ -80,12 +99,19 @@ public import TuranUniversality.StructuralThree.PhysicalLocalization
 public import TuranUniversality.StructuralThree.PhysicalScore
 public import TuranUniversality.StructuralThree.PhysicalZeroDefect
 public import TuranUniversality.StructuralThree.PolynomialCalculus
+public import TuranUniversality.StructuralThree.PositiveDataEndpointSet
+public import TuranUniversality.StructuralThree.PositiveInnerCleaning
+public import TuranUniversality.StructuralThree.PositiveInnerEndpoint
+public import TuranUniversality.StructuralThree.PositivePatternLegality
+public import TuranUniversality.StructuralThree.PositiveSupportBasis
 public import TuranUniversality.StructuralThree.PrecisionBudget
 public import TuranUniversality.StructuralThree.ProtectedActiveNonneighbors
 public import TuranUniversality.StructuralThree.ProtectedActiveRigidity
 public import TuranUniversality.StructuralThree.ProtectedPayload
 public import TuranUniversality.StructuralThree.ProtectedPayloadGraph
 public import TuranUniversality.StructuralThree.ProtectedRandomReduction
+public import TuranUniversality.StructuralThree.ProtectedTerminalExpansion
+public import TuranUniversality.StructuralThree.ProtectedWeightExpansion
 public import TuranUniversality.StructuralThree.RandomClonePolynomial
 public import TuranUniversality.StructuralThree.RandomMergeArithmetic
 public import TuranUniversality.StructuralThree.RandomMergePolynomial
@@ -99,6 +125,8 @@ public import TuranUniversality.StructuralThree.ReferenceTrial
 public import TuranUniversality.StructuralThree.RootAveraging
 public import TuranUniversality.StructuralThree.RootScalar
 public import TuranUniversality.StructuralThree.RootShadow
+public import TuranUniversality.StructuralThree.RootShadowEndpointBridge
+public import TuranUniversality.StructuralThree.RootedCleanedReduction
 public import TuranUniversality.StructuralThree.RootedRandomReduction
 public import TuranUniversality.StructuralThree.SaturationLoss
 public import TuranUniversality.StructuralThree.SimplexGrid
@@ -112,7 +140,7 @@ public import TuranUniversality.StructuralThree.TypedDeclarations
 public import TuranUniversality.StructuralThree.TypedModel
 
 /-! Public declaration audit for all V5 StructuralThree source modules.
-Generated by prepare-v5-random-reduction-audit.py; preserves the 891-name baseline.
+Generated by prepare-v5-guarded-clone-audit.py; preserves the 1216-name baseline.
 -/
 
 
@@ -375,6 +403,20 @@ Generated by prepare-v5-random-reduction-audit.py; preserves the 891-name baseli
 #print axioms TuranUniversality.StructuralThree.ScalarData.coeffA_le_of_near_reference
 #print axioms TuranUniversality.StructuralThree.ScalarData.fine_localization_near_reference
 
+-- TuranUniversality/StructuralThree/CleanGuardedCloning.lean
+#print axioms TuranUniversality.StructuralThree.HasPositiveInnerEdge.of_edge_subset
+#print axioms TuranUniversality.StructuralThree.PositiveMixedLegal.of_inner_subgraph
+#print axioms TuranUniversality.StructuralThree.PositiveMixedLegal.clean
+#print axioms TuranUniversality.StructuralThree.PositiveMixedLegal.cleaned_clone
+
+-- TuranUniversality/StructuralThree/CleanedEndpointCodes.lean
+#print axioms TuranUniversality.StructuralThree.CleanedEndpointCodes.candidates_after_cloning
+#print axioms TuranUniversality.StructuralThree.CleanedEndpointCodes.endpoint_code_preserved
+#print axioms TuranUniversality.StructuralThree.CleanedEndpointCodes.cleaned_endpoints_shadow_independent
+
+-- TuranUniversality/StructuralThree/CleanedProtectedReduction.lean
+#print axioms TuranUniversality.StructuralThree.CleanedProtectedReduction.exists_positive_endpoint_certificate
+
 -- TuranUniversality/StructuralThree/CoarseEnvelope.lean
 #print axioms TuranUniversality.StructuralThree.CoarseEnvelope.pairLink_bound
 #print axioms TuranUniversality.StructuralThree.CoarseEnvelope.code_sum_bound
@@ -511,6 +553,34 @@ Generated by prepare-v5-random-reduction-audit.py; preserves the 891-name baseli
 #print axioms TuranUniversality.RGraph.edges_eq_of_edgePolynomial_eq
 #print axioms TuranUniversality.RGraph.eq_of_edgePolynomial_eq
 
+-- TuranUniversality/StructuralThree/EndpointPatternLegality.lean
+#print axioms TuranUniversality.StructuralThree.EndpointPatternLegality.HasInnerEdge
+#print axioms TuranUniversality.StructuralThree.EndpointPatternLegality.hasInnerEdge_iff_mem_endpoints
+#print axioms TuranUniversality.StructuralThree.EndpointPatternLegality.EndpointWitness
+#print axioms TuranUniversality.StructuralThree.EndpointPatternLegality.EndpointFree
+#print axioms TuranUniversality.StructuralThree.EndpointPatternLegality.MarkedFree
+#print axioms TuranUniversality.StructuralThree.EndpointPatternLegality.MixedLegal
+#print axioms TuranUniversality.StructuralThree.EndpointPatternLegality.HasInnerEdge.of_edge_subset
+#print axioms TuranUniversality.StructuralThree.EndpointPatternLegality.MixedLegal.of_inner_subgraph
+#print axioms TuranUniversality.StructuralThree.EndpointPatternLegality.EndpointFree.positive
+#print axioms TuranUniversality.StructuralThree.EndpointPatternLegality.MixedLegal.positive
+#print axioms TuranUniversality.StructuralThree.EndpointPatternLegality.EndpointFree.clone
+#print axioms TuranUniversality.StructuralThree.EndpointPatternLegality.MixedLegal.clone
+#print axioms TuranUniversality.StructuralThree.EndpointPatternLegality.MixedLegal.clone_of_mem_endpoints
+
+-- TuranUniversality/StructuralThree/EndpointProtectedReduction.lean
+#print axioms TuranUniversality.StructuralThree.EndpointProtectedReduction.certificate_terminals
+#print axioms TuranUniversality.StructuralThree.EndpointProtectedReduction.exists_reduction
+#print axioms TuranUniversality.StructuralThree.EndpointProtectedReduction.score_le_of_reduced_bound
+#print axioms TuranUniversality.StructuralThree.EndpointProtectedReduction.exists_reduction_all_masses
+
+-- TuranUniversality/StructuralThree/EndpointUnmarkedReduction.lean
+#print axioms TuranUniversality.StructuralThree.EndpointUnmarkedReduction.zero_on_of_mass_zero
+#print axioms TuranUniversality.StructuralThree.EndpointUnmarkedReduction.inner_score_zero
+#print axioms TuranUniversality.StructuralThree.EndpointUnmarkedReduction.certificate_zero_endpoints
+#print axioms TuranUniversality.StructuralThree.EndpointUnmarkedReduction.certificate_expected_actual_score
+#print axioms TuranUniversality.StructuralThree.EndpointUnmarkedReduction.exists_reduction
+
 -- TuranUniversality/StructuralThree/FineLocalization.lean
 #print axioms TuranUniversality.StructuralThree.ScalarData.phi_le_cappedScore_zero
 #print axioms TuranUniversality.StructuralThree.ScalarData.fine_localization_near_maximum
@@ -629,6 +699,25 @@ Generated by prepare-v5-random-reduction-audit.py; preserves the 891-name baseli
 #print axioms TuranUniversality.StructuralThree.FiniteLaw.expect_map
 #print axioms TuranUniversality.StructuralThree.FiniteLaw.all_map
 
+-- TuranUniversality/StructuralThree/FourPortPhase.lean
+#print axioms TuranUniversality.StructuralThree.FourPortPhase.J
+#print axioms TuranUniversality.StructuralThree.FourPortPhase.F
+#print axioms TuranUniversality.StructuralThree.FourPortPhase.injective_two_ports
+#print axioms TuranUniversality.StructuralThree.FourPortPhase.CompleteMatching
+#print axioms TuranUniversality.StructuralThree.FourPortPhase.complete_matching_is_J_or_F
+#print axioms TuranUniversality.StructuralThree.FourPortPhase.J_complete
+#print axioms TuranUniversality.StructuralThree.FourPortPhase.F_complete
+#print axioms TuranUniversality.StructuralThree.FourPortPhase.same_phase_of_common_payload_edge
+
+-- TuranUniversality/StructuralThree/FunctionalPullback.lean
+#print axioms TuranUniversality.RGraph.functionalPullback
+#print axioms TuranUniversality.RGraph.mem_functionalPullback
+#print axioms TuranUniversality.RGraph.functionalPullback_isHom
+#print axioms TuranUniversality.RGraph.homFree_functionalPullback
+#print axioms TuranUniversality.RGraph.familyHomFree_functionalPullback
+#print axioms TuranUniversality.RGraph.familyFree_homomorphicClosure_functionalPullback
+#print axioms TuranUniversality.RGraph.functionalPullback_fixed_edge_iff
+
 -- TuranUniversality/StructuralThree/GeneralAmbiguityDeficit.lean
 #print axioms TuranUniversality.StructuralThree.ScalarData.controlled_cubic_lt_one_of_high_score
 #print axioms TuranUniversality.StructuralThree.ScalarData.controlled_cubic_deficit
@@ -663,6 +752,87 @@ Generated by prepare-v5-random-reduction-audit.py; preserves the 891-name baseli
 #print axioms TuranUniversality.StructuralThree.GraphDeletionDerivative.marginal_nonneg
 #print axioms TuranUniversality.StructuralThree.GraphDeletionDerivative.value_mono
 #print axioms TuranUniversality.StructuralThree.GraphDeletionDerivative.marginal_mono
+
+-- TuranUniversality/StructuralThree/GuardedCloneExpectation.lean
+#print axioms TuranUniversality.StructuralThree.GuardedCloneExpectation.outer_score_expectation
+#print axioms TuranUniversality.StructuralThree.GuardedCloneExpectation.outer_score_expectation_of_shadow
+#print axioms TuranUniversality.StructuralThree.GuardedCloneExpectation.homFree_clean_inner
+#print axioms TuranUniversality.StructuralThree.GuardedCloneExpectation.cleaned_endpoint_shadowIndependent
+#print axioms TuranUniversality.StructuralThree.GuardedCloneExpectation.cleaned_clone_legal_and_expected
+#print axioms TuranUniversality.StructuralThree.GuardedCloneExpectation.full_cleaned_score_expectation
+#print axioms TuranUniversality.StructuralThree.GuardedCloneExpectation.actual_cloned_union_score_expectation
+
+-- TuranUniversality/StructuralThree/GuardedCore.lean
+#print axioms TuranUniversality.StructuralThree.GuardedCore.PairGuarded
+#print axioms TuranUniversality.StructuralThree.GuardedCore.CoreHomFree
+#print axioms TuranUniversality.StructuralThree.GuardedCore.PairGuarded.injOn
+#print axioms TuranUniversality.StructuralThree.GuardedCore.CoreHomFree.of_hom
+#print axioms TuranUniversality.StructuralThree.GuardedCore.coreHomFree_iff_homFree
+
+-- TuranUniversality/StructuralThree/GuardedFiberWeights.lean
+#print axioms TuranUniversality.StructuralThree.GuardedFiberWeights.fiber_sum_ite
+#print axioms TuranUniversality.StructuralThree.GuardedFiberWeights.root_weight
+#print axioms TuranUniversality.StructuralThree.GuardedFiberWeights.carrier_weight
+#print axioms TuranUniversality.StructuralThree.GuardedFiberWeights.noncarrier_weight
+#print axioms TuranUniversality.StructuralThree.GuardedFiberWeights.exterior_weight
+#print axioms TuranUniversality.StructuralThree.GuardedFiberWeights.pushforward_eq_cloneWeights
+#print axioms TuranUniversality.StructuralThree.GuardedFiberWeights.literal_clone_score
+
+-- TuranUniversality/StructuralThree/GuardedLegality.lean
+#print axioms TuranUniversality.StructuralThree.cloneWeights_positiveHomFree
+#print axioms TuranUniversality.StructuralThree.mergeWeights_positiveHomFree
+#print axioms TuranUniversality.StructuralThree.ProtectedRandomReduction.Certificate.all_positiveHomFree
+#print axioms TuranUniversality.StructuralThree.guardedClone_positiveHomFree
+#print axioms TuranUniversality.StructuralThree.exists_positiveLegal_terminal
+
+-- TuranUniversality/StructuralThree/GuardedMixedGrammar.lean
+#print axioms TuranUniversality.StructuralThree.MarkedOuterPattern
+#print axioms TuranUniversality.StructuralThree.PositiveMarkedFree
+#print axioms TuranUniversality.StructuralThree.PositiveMixedLegal
+#print axioms TuranUniversality.StructuralThree.PositiveMixedLegal.of_support_subset
+#print axioms TuranUniversality.StructuralThree.PositiveMixedLegal.clone
+#print axioms TuranUniversality.StructuralThree.PositiveMixedLegal.clean_score
+
+-- TuranUniversality/StructuralThree/GuardedOneEndpoint.lean
+#print axioms TuranUniversality.StructuralThree.GuardedCore.atMostOne_innerEndpoint
+
+-- TuranUniversality/StructuralThree/GuardedReducedSupport.lean
+#print axioms TuranUniversality.StructuralThree.GuardedReducedSupport.collapse_fixes_positive
+#print axioms TuranUniversality.StructuralThree.GuardedReducedSupport.adjacent_clone_iff_of_positive
+#print axioms TuranUniversality.StructuralThree.GuardedReducedSupport.shadowReduced_clone
+#print axioms TuranUniversality.StructuralThree.GuardedReducedSupport.reduced_clone
+
+-- TuranUniversality/StructuralThree/GuardedReductionBridge.lean
+#print axioms TuranUniversality.StructuralThree.GuardedReductionBridge.legal_reduction_law
+#print axioms TuranUniversality.StructuralThree.GuardedReductionBridge.exists_legal_reduced_ge
+#print axioms TuranUniversality.StructuralThree.GuardedReductionBridge.cloned_outer_supported_free
+#print axioms TuranUniversality.StructuralThree.GuardedReductionBridge.exists_legal_reduced_ge_actual_inner
+
+-- TuranUniversality/StructuralThree/GuardedRootClone.lean
+#print axioms TuranUniversality.StructuralThree.GuardedRootClone.collapse
+#print axioms TuranUniversality.StructuralThree.GuardedRootClone.collapse_root
+#print axioms TuranUniversality.StructuralThree.GuardedRootClone.collapse_data_mem
+#print axioms TuranUniversality.StructuralThree.GuardedRootClone.collapse_data_not_mem
+#print axioms TuranUniversality.StructuralThree.GuardedRootClone.graph
+#print axioms TuranUniversality.StructuralThree.GuardedRootClone.mem_graph
+#print axioms TuranUniversality.StructuralThree.GuardedRootClone.graph_hom
+#print axioms TuranUniversality.StructuralThree.GuardedRootClone.graph_isOuter
+#print axioms TuranUniversality.StructuralThree.GuardedRootClone.graph_atMostOne
+#print axioms TuranUniversality.StructuralThree.GuardedRootClone.adjacent_cloned_iff
+#print axioms TuranUniversality.StructuralThree.GuardedRootClone.shadow_independent
+#print axioms TuranUniversality.StructuralThree.GuardedRootClone.familyFree_cloned
+
+-- TuranUniversality/StructuralThree/GuardedRootCode.lean
+#print axioms TuranUniversality.StructuralThree.GuardedRootCode.twoRoot_edge_iff
+#print axioms TuranUniversality.StructuralThree.GuardedRootCode.CodeCompatible
+#print axioms TuranUniversality.StructuralThree.GuardedRootCode.compatible_cloned_iff
+#print axioms TuranUniversality.StructuralThree.GuardedRootCode.candidates
+#print axioms TuranUniversality.StructuralThree.GuardedRootCode.candidateSets_cloned
+
+-- TuranUniversality/StructuralThree/GuardedRowCloneScore.lean
+#print axioms TuranUniversality.StructuralThree.GuardedRowCloneScore.graph_eq_inverseImage
+#print axioms TuranUniversality.StructuralThree.GuardedRowCloneScore.cloned_outer_score_pushforward
+#print axioms TuranUniversality.StructuralThree.GuardedRowCloneScore.cloned_outer_score_of_fiber_weights
 
 -- TuranUniversality/StructuralThree/InnerEndpoints.lean
 #print axioms TuranUniversality.StructuralThree.InnerEndpoints.endpoints
@@ -1112,6 +1282,49 @@ Generated by prepare-v5-random-reduction-audit.py; preserves the 891-name baseli
 #print axioms TuranUniversality.StructuralThree.PolynomialCalculus.hessian_det_ne_zero_of_negative_curvature
 #print axioms TuranUniversality.StructuralThree.PolynomialCalculus.pderiv_aeval_eq_zero_of_isLocalMax
 
+-- TuranUniversality/StructuralThree/PositiveDataEndpointSet.lean
+#print axioms TuranUniversality.StructuralThree.PositiveDataEndpointSet.endpoints
+#print axioms TuranUniversality.StructuralThree.PositiveDataEndpointSet.mem_endpoints_iff
+#print axioms TuranUniversality.StructuralThree.PositiveDataEndpointSet.cleaned_edge_subset
+#print axioms TuranUniversality.StructuralThree.PositiveDataEndpointSet.image_endpoints
+#print axioms TuranUniversality.StructuralThree.PositiveDataEndpointSet.subset_original
+#print axioms TuranUniversality.StructuralThree.PositiveDataEndpointSet.positive_clone_legal
+
+-- TuranUniversality/StructuralThree/PositiveInnerCleaning.lean
+#print axioms TuranUniversality.StructuralThree.PositiveInnerCleaning.graph
+#print axioms TuranUniversality.StructuralThree.PositiveInnerCleaning.mem_graph
+#print axioms TuranUniversality.StructuralThree.PositiveInnerCleaning.graph_edges_subset
+#print axioms TuranUniversality.StructuralThree.PositiveInnerCleaning.edgePolynomial_eq
+#print axioms TuranUniversality.StructuralThree.PositiveInnerCleaning.endpoint_has_positive_edge
+#print axioms TuranUniversality.StructuralThree.PositiveInnerCleaning.endpoints_subset
+#print axioms TuranUniversality.StructuralThree.PositiveInnerCleaning.graph_idempotent
+#print axioms TuranUniversality.StructuralThree.PositiveInnerCleaning.preserves_actual_inner_score
+
+-- TuranUniversality/StructuralThree/PositiveInnerEndpoint.lean
+#print axioms TuranUniversality.StructuralThree.HasPositiveInnerEdge
+#print axioms TuranUniversality.StructuralThree.HasPositiveInnerEdge.vertex_positive
+#print axioms TuranUniversality.StructuralThree.HasPositiveInnerEdge.of_support_subset
+#print axioms TuranUniversality.StructuralThree.PositiveEndpointWitness
+#print axioms TuranUniversality.StructuralThree.PositiveEndpointFree
+#print axioms TuranUniversality.StructuralThree.PositiveEndpointFree.of_support_subset
+#print axioms TuranUniversality.StructuralThree.GuardedRootClone.collapse_positive
+#print axioms TuranUniversality.StructuralThree.PositiveEndpointFree.clone
+
+-- TuranUniversality/StructuralThree/PositivePatternLegality.lean
+#print axioms TuranUniversality.StructuralThree.PositiveHomFree
+#print axioms TuranUniversality.StructuralThree.PositiveHomFree.of_hom
+#print axioms TuranUniversality.StructuralThree.PositiveHomFree.of_support_subset
+#print axioms TuranUniversality.StructuralThree.PositiveHomFree.of_familyHomFree
+#print axioms TuranUniversality.StructuralThree.PositiveSupport.clone_positive_subset
+#print axioms TuranUniversality.StructuralThree.PositiveSupport.merge_positive_subset
+#print axioms TuranUniversality.StructuralThree.FiniteDecoratedReduction.Certificate.all_positiveHomFree
+
+-- TuranUniversality/StructuralThree/PositiveSupportBasis.lean
+#print axioms TuranUniversality.StructuralThree.positiveSupportGraph
+#print axioms TuranUniversality.StructuralThree.positiveSupportGraph_hom
+#print axioms TuranUniversality.StructuralThree.positiveHomFree_iff_supported_homFree
+#print axioms TuranUniversality.StructuralThree.positiveHomFree_iff_supported_free
+
 -- TuranUniversality/StructuralThree/PrecisionBudget.lean
 #print axioms TuranUniversality.StructuralThree.PrecisionBudget.denominator
 #print axioms TuranUniversality.StructuralThree.PrecisionBudget.denominator_pos
@@ -1197,6 +1410,31 @@ Generated by prepare-v5-random-reduction-audit.py; preserves the 891-name baseli
 #print axioms TuranUniversality.StructuralThree.ProtectedRandomReduction.Certificate.active_cubic_deficit
 #print axioms TuranUniversality.StructuralThree.ProtectedRandomReduction.Certificate.score_le
 #print axioms TuranUniversality.StructuralThree.ProtectedRandomReduction.exists_certificate_with_inner
+
+-- TuranUniversality/StructuralThree/ProtectedTerminalExpansion.lean
+#print axioms TuranUniversality.StructuralThree.ProtectedTerminalExpansion.pushforward_weights
+#print axioms TuranUniversality.StructuralThree.ProtectedTerminalExpansion.outer_score
+#print axioms TuranUniversality.StructuralThree.ProtectedTerminalExpansion.actual_score
+#print axioms TuranUniversality.StructuralThree.ProtectedTerminalExpansion.positive_mixed_legal
+#print axioms TuranUniversality.StructuralThree.ProtectedTerminalExpansion.certificate_actual_terminals
+#print axioms TuranUniversality.StructuralThree.ProtectedTerminalExpansion.expected_score_le_of_actual_bound
+#print axioms TuranUniversality.StructuralThree.ProtectedTerminalExpansion.exists_actual_legal_reduction
+#print axioms TuranUniversality.StructuralThree.ProtectedTerminalExpansion.exists_cleaned_actual_legal_reduction
+
+-- TuranUniversality/StructuralThree/ProtectedWeightExpansion.lean
+#print axioms TuranUniversality.StructuralThree.ProtectedWeightExpansion.weights
+#print axioms TuranUniversality.StructuralThree.ProtectedWeightExpansion.weights_mem
+#print axioms TuranUniversality.StructuralThree.ProtectedWeightExpansion.weights_not_mem
+#print axioms TuranUniversality.StructuralThree.ProtectedWeightExpansion.nonneg
+#print axioms TuranUniversality.StructuralThree.ProtectedWeightExpansion.normalized_mass
+#print axioms TuranUniversality.StructuralThree.ProtectedWeightExpansion.mass
+#print axioms TuranUniversality.StructuralThree.ProtectedWeightExpansion.pooled_eq
+#print axioms TuranUniversality.StructuralThree.ProtectedWeightExpansion.positive_support
+#print axioms TuranUniversality.StructuralThree.ProtectedWeightExpansion.sum_weights
+#print axioms TuranUniversality.StructuralThree.ProtectedWeightExpansion.probability
+#print axioms TuranUniversality.StructuralThree.ProtectedWeightExpansion.normalized_weights
+#print axioms TuranUniversality.StructuralThree.ProtectedWeightExpansion.erased
+#print axioms TuranUniversality.StructuralThree.ProtectedWeightExpansion.inner_score
 
 -- TuranUniversality/StructuralThree/RandomClonePolynomial.lean
 #print axioms TuranUniversality.StructuralThree.RandomClone.mass
@@ -1430,6 +1668,13 @@ Generated by prepare-v5-random-reduction-audit.py; preserves the 891-name baseli
 #print axioms TuranUniversality.StructuralThree.RootShadow.adjacent_irrefl
 #print axioms TuranUniversality.StructuralThree.RootShadow.adjacent_iff_pair_covered
 #print axioms TuranUniversality.StructuralThree.RootShadow.adjacent_outerGraph_iff
+
+-- TuranUniversality/StructuralThree/RootShadowEndpointBridge.lean
+#print axioms TuranUniversality.StructuralThree.RootShadowEndpointBridge.ShadowIndependent
+#print axioms TuranUniversality.StructuralThree.RootShadowEndpointBridge.shadowIndependent_iff_atMostOne
+
+-- TuranUniversality/StructuralThree/RootedCleanedReduction.lean
+#print axioms TuranUniversality.StructuralThree.RootedCleanedReduction.exists_positive_endpoint_certificate_of_root_shadow
 
 -- TuranUniversality/StructuralThree/RootedRandomReduction.lean
 #print axioms TuranUniversality.StructuralThree.RootedRandomReduction.dataVertices

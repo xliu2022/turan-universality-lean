@@ -9,8 +9,9 @@ public import TuranUniversality.StructuralThree.InnerEndpoints
 # Remove zero-weight inner edges before protected endpoint sampling
 
 A vertex which has positive weight but whose incident inner edges all have
-zero weight must NOT be used to reconstruct a positive private-partner
-certificate.  Removing all inner edges touching zero-weight vertices
+zero weight cannot reconstruct a strictly positive-weight private-partner
+certificate. This restriction belongs to the auxiliary weighted witness
+predicate, not to the manuscript's edge-positive forbidden patterns.  Removing all inner edges touching zero-weight vertices
 leaves the exact edge polynomial unchanged and makes every endpoint of
 the retained inner graph a *positive* endpoint.
 
@@ -51,13 +52,12 @@ theorem edgePolynomial_eq (J : RGraph V 3) (x : V → ℝ)
   apply Finset.sum_congr rfl
   intro e he
   by_cases hpos : ∀ v ∈ e, 0 < x v
-  · simp [hpos]
+  · simp only [ite_eq_left hpos]
   · have hz : ∏ v ∈ e, x v = 0 := by
-      have hbad : ∃ v ∈ e, x v ≤ 0 := by
-        simpa only [not_forall, not_imp, not_lt] using hpos
-      obtain ⟨v, hv, hvle⟩ := hbad
+      push Not at hpos
+      obtain ⟨v, hv, hvle⟩ := hpos
       exact Finset.prod_eq_zero hv (le_antisymm hvle (hx v))
-    simp [hpos, hz]
+    simp only [ite_eq_right hpos, hz]
 
 /-- Every endpoint of the cleaned graph has an old positive inner-edge
 certificate, including two genuinely positive private partners. -/
