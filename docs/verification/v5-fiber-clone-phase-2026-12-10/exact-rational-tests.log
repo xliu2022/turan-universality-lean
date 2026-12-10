@@ -1,0 +1,1 @@
+PASS exact rational checks: {'fiber': 10011, 'cloned_score': 10011, 'expected_outer': 2342, 'cleaned_legality': 6000, 'two_phase': 2, 'actual_union_expected': 1076}

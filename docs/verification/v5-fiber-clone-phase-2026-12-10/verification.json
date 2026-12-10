@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-10",
+  "base": "be96d7e6db4882554c5838f381288fc38e9b68e6",
+  "lean_version_required": "4.35.0-rc2",
+  "mathlib_revision": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "new_modules": 3,
+  "new_public_theorem_declarations": 19,
+  "new_declarations_kernel_verified": 0,
+  "audit_driver_print_axioms_count": 19,
+  "source_policy": "passed",
+  "exhaustive_and_random_finite_tests": "passed",
+  "lean_compilation": "not run; toolchain unavailable",
+  "palomar_comparator": "not run",
+  "remote_push": false,
+  "paths": [
+    {
+      "path": "TuranUniversality/StructuralThree/GuardedFiberWeights.lean",
+      "sha256": "107bdbaaa936dc5b5a3765c80236b65536d02c6614990866545ad703769cc345",
+      "size_bytes": 5764
+    },
+    {
+      "path": "TuranUniversality/StructuralThree/GuardedCloneExpectation.lean",
+      "sha256": "be0c50be9e317a5fa7f6303deea7c6dadfcfa4f7d4c4a7e4420a555e9d210309",
+      "size_bytes": 10150
+    },
+    {
+      "path": "TuranUniversality/StructuralThree/FourPortPhase.lean",
+      "sha256": "bdf8a06d976a9039ff843f4a7d93a5f64b3ab0bef1f8d6aa5ad942352da866bd",
+      "size_bytes": 4086
+    },
+    {
+      "path": "V5FiberPhaseAxioms.lean",
+      "sha256": "6940f34a27ca5ba65f47b727ec9b93cfc90bd091989ec3ad81b8e557ff7f3c05",
+      "size_bytes": 2021
+    },
+    {
+      "path": "scripts/check-v5-clone-fiber-and-phase.py",
+      "sha256": "654f5d59fa08011e3c22330e98784ae00258ad2441e06cea847fbf3030d55b9d",
+      "size_bytes": 3619
+    }
+  ],
+  "test_log": "PASS exact rational checks: {'fiber': 10011, 'cloned_score': 10011, 'expected_outer': 2342, 'cleaned_legality': 6000, 'two_phase': 2, 'actual_union_expected': 1076}",
+  "remaining": [
+    "compile earlier unverified guarded modules and these three modules",
+    "finite STAR/phase/causal-window positive grammar equivalence",
+    "terminals are legal reduced presentations",
+    "full Turing-machine core, complete two-phase classification and edit stability"
+  ]
+}

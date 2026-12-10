@@ -31,6 +31,8 @@ The strengthened V5 Theorem 1.3 remains incomplete: the concrete root-code famil
 
 **Uncompiled continuation (2026-12-09):** the local `v5-guarded-positive-bridge` checkpoint drafts a finite positive-pattern legality bridge for arbitrary-map outer-row cloning and the existing two-stage weighted reduction. It adds eight modules and a positive-support invariant to the actual reduction certificate. See [the scope and verification boundary](docs/v5-guarded-legality-bridge-2026-12-09.md). This checkpoint has only passed source-policy and small-model semantic tests; **Lean/Lake compilation and kernel/audit checks have not been run on these changes**. It does not certify the full V5 guarded grammar or Theorem 1.3.
 
+**Further uncompiled continuation (2026-12-10):** `GuardedFiberWeights`, `GuardedCloneExpectation` and `FourPortPhase` now draft exact identification of literal row-clone fiber weights with the randomized concentrated weights; expected score preservation for the actual cloned outer graph and cleaned inner graph; cleaned inner hom-freeness; and the finite two-phase dichotomy/one-edge phase-overlap rigidity. See [the mathematical and verification report](docs/v5-fiber-clone-phase-2026-12-10.md). These 19 additional theorem declarations, like the preceding positive-grammar drafts, are **pending Lean compilation and kernel verification**. The concrete causal grammar, guarded terminal legality and strengthened Theorem 1.3 are still incomplete.
+
 ## Results
 
 | Paper result | Formal theorem in `Solution.lean` | Mathematical content |

@@ -48,3 +48,11 @@ public import TuranUniversality.StructuralThree.GuardedRowCloneScore
 public import TuranUniversality.StructuralThree.CleanedEndpointCodes
 public import TuranUniversality.StructuralThree.RootShadowEndpointBridge
 public import TuranUniversality.StructuralThree.RootedCleanedReduction
+
+/-! Draft continuation (pending compilation): exact fiber weights for literal
+row cloning, expected outer score with actual cloned edges, preserved cleaned
+inner hom-freeness and endpoint legality, and the elementary two-phase
+four-port matching dichotomy. -/
+public import TuranUniversality.StructuralThree.GuardedFiberWeights
+public import TuranUniversality.StructuralThree.GuardedCloneExpectation
+public import TuranUniversality.StructuralThree.FourPortPhase

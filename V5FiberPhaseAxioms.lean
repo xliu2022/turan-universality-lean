@@ -1,0 +1,32 @@
+module
+
+public import TuranUniversality.StructuralThree
+
+/-!
+Audit driver for the new cloned-graph expectation and finite phase lemma.
+These commands are intended for Lean 4.35.0-rc2 after compilation of the
+whole dependency graph. They are not a substitute for actual compilation.
+-/
+
+#print axioms TuranUniversality.StructuralThree.GuardedFiberWeights.fiber_sum_ite
+#print axioms TuranUniversality.StructuralThree.GuardedFiberWeights.root_weight
+#print axioms TuranUniversality.StructuralThree.GuardedFiberWeights.carrier_weight
+#print axioms TuranUniversality.StructuralThree.GuardedFiberWeights.noncarrier_weight
+#print axioms TuranUniversality.StructuralThree.GuardedFiberWeights.exterior_weight
+#print axioms TuranUniversality.StructuralThree.GuardedFiberWeights.pushforward_eq_cloneWeights
+#print axioms TuranUniversality.StructuralThree.GuardedFiberWeights.literal_clone_score
+#print axioms TuranUniversality.StructuralThree.GuardedCloneExpectation.outer_score_expectation
+#print axioms TuranUniversality.StructuralThree.GuardedCloneExpectation.outer_score_expectation_of_shadow
+#print axioms TuranUniversality.StructuralThree.GuardedCloneExpectation.homFree_clean_inner
+#print axioms TuranUniversality.StructuralThree.GuardedCloneExpectation.cleaned_endpoint_shadowIndependent
+#print axioms TuranUniversality.StructuralThree.GuardedCloneExpectation.cleaned_clone_legal_and_expected
+#print axioms TuranUniversality.StructuralThree.FourPortPhase.injective_two_ports
+#print axioms TuranUniversality.StructuralThree.FourPortPhase.complete_matching_is_J_or_F
+#print axioms TuranUniversality.StructuralThree.FourPortPhase.J_complete
+#print axioms TuranUniversality.StructuralThree.FourPortPhase.F_complete
+
+#print axioms TuranUniversality.StructuralThree.GuardedCloneExpectation.full_cleaned_score_expectation
+
+#print axioms TuranUniversality.StructuralThree.FourPortPhase.same_phase_of_common_payload_edge
+
+#print axioms TuranUniversality.StructuralThree.GuardedCloneExpectation.actual_cloned_union_score_expectation
