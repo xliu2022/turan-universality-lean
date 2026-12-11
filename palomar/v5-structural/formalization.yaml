@@ -1,0 +1,93 @@
+version: v0.4
+project:
+  name: Structural universality in hypergraph Turán theory for every uniformity at least three
+  description: >-
+    For each uniformity r at least three, a binary word determines a finite family
+    of forbidden simple r-uniform hypergraphs. If the fixed universal evaluator
+    runs forever on the word, the family's Turán density equals a fixed algebraic
+    number, and every nearly extremal free hypergraph sequence approaches one
+    finite profile in edge-edit distance. If it halts, the density is strictly
+    larger and the extremal space splits into two disjoint nonempty compact
+    phases. Each phase is homeomorphic to the entire extremal space for a single
+    forbidden three-graph constructed from the same word. Two fixed test graphs
+    distinguish the phases by their individual homomorphism densities. The
+    construction is computable jointly in the uniformity and the word, and
+    primitive recursive in the word for each fixed uniformity.
+  authors: [Xizhi Liu]
+  responsible_maintainers: [Xizhi Liu]
+  license: Apache-2.0
+classification:
+  arxiv: [math.CO, math.LO]
+  msc2020: [05C65, 05C35, 03D35]
+sources:
+  - title: Turing universality, computability, and incompleteness in hypergraph Turán theory
+    authors: [Heng Li, Xizhi Liu]
+    type: paper
+    location: "V5 manuscript of 8 December 2026, Theorem 1.3 (thm:structural), source/turan_universality_V5.tex"
+    relationship: formalizes
+    note: The source at this path is the manuscript used for the all-rank statement.
+    license: The manuscript authors retain their rights to the text.
+related_formalizations:
+  - id: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000033&version=1"
+    relationship: builds-on
+    note: >-
+      The registered V4 development supplies the inner singleton theorem and the
+      definitions of ordinary extremal profiles and stability. Its structural
+      result applies above an existential rank threshold. V5 includes rank
+      three, gives an algebraic density threshold, and specifies both test
+      densities. The V4 snapshot is 173becc4c553aaa344e7890b31d088533cd36db8
+      in xliu2022/turan-universality-lean.
+  - id: https://github.com/xliu2022/improved-sidorenko-lean/tree/ba6f109bf01436ca15e55fdf5d35dbea85ffd9c9
+    relationship: adapts
+    note: The hypergraph and extremal-density definitions inherited from V4 adapt this source. See NOTICE.
+status:
+  scope: >-
+    V5 Theorem 1.3 for finite forbidden families, including the shared inner
+    singleton compiler. The recorded proof build and axiom audit are in
+    docs/verification/v5-complete-theorem-1-3-2026-12-10/verification.json.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: TuranUniversality.Registry.structural_v5_main_theorem
+      file: TuranUniversality/RegistryStructuralV5.lean
+      comparator_config: palomar/v5-structural/comparator.json
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      literature_dependencies: []
+fidelity:
+  divergences: >-
+    Halting refers to the binary evaluator specified in the Challenge. The Lean
+    proof simulates Mathlib's partial-recursive programs on a two-sided tape.
+    The correspondence with the manuscript's one-sided machine is at the level
+    of universal computability, without word-for-word identity of their codes.
+    Numbered finite vertex sets represent unlabeled hypergraphs. Extremal
+    limits are identified by all finite homomorphism densities. Stability
+    compares graphs on the original vertices with class sizes obtained by
+    balanced rounding of the fixed proportions. The common positive test
+    value in the two phases may depend on both r and the input. The recorded
+    claim ends with the numbered theorem. The subsequent halting-case edit
+    description, the single-forbidden-graph structural transfer and the
+    logical independence theorem are separate results.
+automation:
+  methods:
+    - method: agent
+      framework: ChatGPT
+      tool_setup: >-
+        The Lean development used GPT assistance for proof construction and
+        statement review. The archived run records Lake builds and axiom
+        dependencies for the final proof. Codex prepared the independent
+        Challenge and the submission configuration from those sources.
+review:
+  status: agent-reviewed
+  notes: >-
+    The statement-by-statement review is recorded in
+    docs/new-final-audit-2026-12-10.md. The prior registration concerns V4.
+    The December 10 logs cover the Lean proof and its axioms. At preparation
+    the new V5 entry is pending Palomar mechanical and editorial review.
+alignment:
+  statements:
+    - source: V5 Theorem 1.3
+      lean: TuranUniversality.Registry.structural_v5_main_theorem
+      module: TuranUniversality.RegistryStructuralV5
+      status: Proved in the archived Lean build of 10 December 2026.

@@ -1,4 +1,4 @@
-name: Lean and combined statement verification
+name: Lean and statement verification
 
 on:
   push:
@@ -20,15 +20,15 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - name: Check source policy and the three deliberate Challenge placeholders
+      - name: Check sources and declared Challenge placeholders
         run: python3 scripts/check-lean-sources.py
       - name: Validate metadata against the upstream schema
         run: |
           python3 -m pip install --disable-pip-version-check check-jsonschema
-          check-jsonschema --schemafile https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json formalization.yaml
+          check-jsonschema --schemafile https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json formalization.yaml palomar/v5-structural/formalization.yaml
 
   proof:
-    name: Theorems 1.1–1.3 build, comparison, and Lean/NanoDa replay
+    name: V4 Theorems 1.1–1.3 comparison and Lean/NanoDa replay
     runs-on: ubuntu-24.04
     timeout-minutes: 360
     steps:
@@ -47,3 +47,16 @@ jobs:
           sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
       - name: Compare all three statements and verify the combined proof
         run: ./scripts/verify-comparator.sh comparator.json
+
+  v5:
+    name: Build V5 Theorem 1.3 and its independent statement
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+        with:
+          build: false
+      - run: lake build ChallengeV5 TuranUniversality.RegistryStructuralV5

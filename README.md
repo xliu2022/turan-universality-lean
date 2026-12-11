@@ -20,6 +20,26 @@ lake build TuranUniversality.RegistryStructuralV5 TuranUniversality.StructuralTh
 lake env lean docs/verification/v5-complete-theorem-1-3-2026-12-10/axioms.lean
 ```
 
+## Palomar configuration for V5 Theorem 1.3
+
+The [independent Challenge](ChallengeV5.lean) states the theorem for every
+uniformity at least three. Its [Solution](TuranUniversality/RegistryStructuralV5.lean)
+is the module that proves it. The new result builds on
+[Palomar entry 000033, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000033&version=1),
+which records V4 Theorems 1.1–1.3.
+
+| Result | Comparator configuration | Metadata |
+| --- | --- | --- |
+| V5 Theorem 1.3 | [palomar/v5-structural/comparator.json](palomar/v5-structural/comparator.json) | [palomar/v5-structural/formalization.yaml](palomar/v5-structural/formalization.yaml) |
+| V4 Theorems 1.1–1.3 | [comparator.json](comparator.json) | [formalization.yaml](formalization.yaml) |
+
+Both use the repository root as the Lake project. To check both sides of
+the V5 comparison locally, run `lake build ChallengeV5 TuranUniversality.RegistryStructuralV5`.
+On Linux, `lake comparator --config palomar/v5-structural/comparator.json`
+compares the single selected declaration. The repository's **Palomar full
+mechanical preflight** workflow offers the **V5 structural theorem** selection.
+The official preflight uses the revision selected for the run.
+
 ## Preserved earlier README
 
 The text below records earlier versions and checkpoints. Its statements that V5 was incomplete are historical; the completion record above and the new verification directory give the current status.

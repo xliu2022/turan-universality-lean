@@ -1,6 +1,6 @@
 name = "turanUniversality"
 version = "0.1.0"
-defaultTargets = ["TuranUniversality", "Challenge", "Solution"]
+defaultTargets = ["TuranUniversality", "Challenge", "Solution", "ChallengeV5"]
 
 [[lean_lib]]
 name = "TuranUniversality"
@@ -10,6 +10,9 @@ name = "Challenge"
 
 [[lean_lib]]
 name = "Solution"
+
+[[lean_lib]]
+name = "ChallengeV5"
 
 [[require]]
 name = "mathlib"

@@ -15,6 +15,20 @@ lake build TuranUniversality.RegistryStructuralV5 TuranUniversality.StructuralTh
 lake env lean docs/verification/v5-complete-theorem-1-3-2026-12-10/axioms.lean
 ```
 
+## V5 定理 1.3 的 Palomar 入口
+
+[独立陈述](ChallengeV5.lean)涵盖所有 `r ≥ 3)，[证明模块](TuranUniversality/RegistryStructuralV5.lean)给出同名定理。
+新条目沿用 V4 的内层三均匀构造，并关联[已登记的 V4 结果](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000033&version=1)。
+两份配置都以仓库根目录为 Lake 项目。
+
+| 结果 | Comparator 配置 | 元数据 |
+| --- | --- | --- |
+| V5 定理 1.3 | [palomar/v5-structural/comparator.json](palomar/v5-structural/comparator.json) | [palomar/v5-structural/formalization.yaml](palomar/v5-structural/formalization.yaml) |
+| V4 定理 1.1–1.3 | [comparator.json](comparator.json) | [formalization.yaml](formalization.yaml) |
+
+本地可运行 `lake build ChallengeV5 TuranUniversality.RegistryStructuralV5` 编译陈述和证明。
+仓库的 Palomar 完整机械预检工作流中，选择 **V5 structural theorem** 即可检查指定提交中的加强版定理。
+
 ## 保留的旧版说明
 
 下文逐字保留此前说明，记录历史版本和检查点。其中“V5 尚未完成”是当时的状态；当前完成状态以上述入口及新验证目录为准。

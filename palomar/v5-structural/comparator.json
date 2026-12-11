@@ -1,0 +1,6 @@
+{
+  "challenge_module": "ChallengeV5",
+  "solution_module": "TuranUniversality.RegistryStructuralV5",
+  "theorem_names": ["TuranUniversality.Registry.structural_v5_main_theorem"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

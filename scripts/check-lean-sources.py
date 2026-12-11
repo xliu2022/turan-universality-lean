@@ -2,9 +2,9 @@
 """Check source requirements before builds; full Palomar verification is still required.
 
 Header and file-size scanners follow PalomarSubmission/source_requirements.py.
-The project additionally permits exactly three deliberate statement holes in the merged
-independent Challenge file, and rejects proof holes or custom trust
-commands elsewhere. Comparator remains responsible for the dependency audit.
+Each independent Challenge permits one placeholder per selected theorem.
+The proof sources reject proof holes and custom trust commands.
+Comparator checks the theorem dependencies.
 """
 import os
 import re
@@ -31,6 +31,7 @@ DECLARATION = re.compile(
 )
 CHALLENGE_HOLES = {
     "Challenge.lean": ["main_theorem", "numerical_main_theorem", "structural_main_theorem"],
+    "ChallengeV5.lean": ["structural_v5_main_theorem"],
 }
 
 

@@ -1,4 +1,4 @@
-name: Palomar full mechanical preflight
+name: Palomar full mechanical preflight (V4 or V5)
 
 # Predictive mechanical verification only. This workflow does not submit or
 # register a result. The verifier is intentionally pinned; uses and
@@ -6,6 +6,14 @@ name: Palomar full mechanical preflight
 on:
   workflow_dispatch:
     inputs:
+      result:
+        description: Result to verify at the selected revision
+        required: false
+        type: choice
+        default: V5 structural theorem
+        options:
+          - V5 structural theorem
+          - V4 Theorems 1.1–1.3
       authorization_relationship:
         description: Choose the truthful relationship to this formalization
         required: true
@@ -21,7 +29,7 @@ permissions:
 
 jobs:
   request:
-    name: Prepare combined Theorems 1.1–1.3 preflight
+    name: Select the result and its metadata
     runs-on: ubuntu-24.04
     outputs:
       request_id: ${{ steps.inputs.outputs.request_id }}
@@ -31,6 +39,7 @@ jobs:
         id: inputs
         env:
           PALOMAR_RELATIONSHIP: ${{ inputs.authorization_relationship }}
+          PALOMAR_RESULT: ${{ inputs.result || 'V5 structural theorem' }}
           PALOMAR_REPOSITORY: ${{ github.repository }}
           PALOMAR_COMMIT: ${{ github.sha }}
           PALOMAR_RUN_ID: ${{ github.run_id }}
@@ -56,27 +65,36 @@ jobs:
               "PALOMAR_REPOSITORY", "PALOMAR_COMMIT", "PALOMAR_RUN_ID", "PALOMAR_RUN_ATTEMPT"
           ))
           request_id = hashlib.sha256(identity.encode()).hexdigest()[:12]
+          paths = {
+              "V5 structural theorem": ("palomar/v5-structural/comparator.json",
+                                        "palomar/v5-structural/formalization.yaml"),
+              "V4 Theorems 1.1–1.3": ("comparator.json", "formalization.yaml"),
+          }
+          result = os.environ["PALOMAR_RESULT"]
+          comparator, metadata = paths[result]
           options = json.dumps({
-              "comparator_config_path": "comparator.json",
+              "comparator_config_path": comparator,
+              "formalization_metadata_path": metadata,
               "authorization_relationship": relationship,
           }, separators=(",", ":"))
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
               output.write(f"request_id={request_id}\noptions={options}\n")
           print("Repository:", os.environ["PALOMAR_REPOSITORY"])
           print("Commit:", commit)
-          print("Selected result: Theorems 1.1, 1.2, and 1.3")
-          print("Comparator configuration: comparator.json")
+          print("Selected result:", result)
+          print("Comparator configuration:", comparator)
+          print("Formalization metadata:", metadata)
           print("Declared relationship:", relationship)
           PY
 
   verify:
-    name: Official combined full mechanical preflight
+    name: Run the official mechanical preflight
     needs: request
-    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@14aa8d6b3c2f14a8540605e37144560b9a00e7e7
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
     with:
       repository: ${{ github.repository }}
       commit: ${{ github.sha }}
-      pipeline_commit: 14aa8d6b3c2f14a8540605e37144560b9a00e7e7
+      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
       request_id: ${{ needs.request.outputs.request_id }}
       mode: full
       execution_profile: palomar-standard-v1
